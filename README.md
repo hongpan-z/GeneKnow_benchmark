@@ -1,6 +1,7 @@
 # GeneKnow Benchmark Evaluation
 
 Supporting material for GeneKnow.
+The original benchmark was conducted in February 2026.
 This repository contains workflows, scripts, test cases, and evaluation results for benchmarking GeneKnow against other methods on biomedical literature retrieval and claim verification tasks.
 
 ## Repository Structure
