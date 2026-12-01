@@ -1,0 +1,14 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+9,RUNX2 regulates osteogenic differentiation by mediating autophagy-related and osteoblast differentiation-related genes/proteins and the p38MAPK signaling pathway.,[4],Idk,ambiguous_or_inconclusive,The passage proposes the mechanism but does not establish it.
+10,RUNX2 regulates autophagy by mediating autophagy-related and osteoblast differentiation-related genes/proteins and the p38MAPK signaling pathway.,[4],Idk,ambiguous_or_inconclusive,The passage proposes the mechanism but does not establish it.
+14,RUNX2 regulation of the BMP4 signaling pathway by inhibiting CHRDL1 transcription is essential for osteogenic differentiation.,[2],Idk,overstated,"The paper addresses RUNX2 and BMP4, but does not establish the specific CHRDL1 mechanism as essential."
+31,"FXR inhibits the interaction between RUNX2 and Thoc6, leading to RUNX2 stabilization.",[6],Idk,overstated,"The paper reports FXR suppressing Thoc6 expression, but does not establish inhibition of the RUNX2–Thoc6 interaction."
+32,FXR inhibition of the interaction between RUNX2 and Thoc6 promotes osteogenic activity in BMSCs.,[6],Idk,overstated,The paper does not establish that FXR inhibits the RUNX2–Thoc6 interaction.
+36,RUNX2 serves as the best therapeutic model gene for studying bone and bone-related diseases.,[7],Idk,overstated,The paper discusses RUNX2 regulation but does not support calling it the best therapeutic model gene.
+42,RUNX2 degradation can be regulated by glutathione (GSH) biosynthesis.,[4],Idk,evidence_absent,The passage does not discuss glutathione biosynthesis or RUNX2 degradation.
+43,Oxidative stress caused by ROS can negatively impact osteoblast differentiation.,[4],Idk,evidence_absent,The passage does not address oxidative stress effects on osteoblast differentiation.
+44,Oxidative stress caused by ROS can negatively impact bone formation.,[4],Idk,evidence_absent,The passage does not address oxidative stress effects on bone formation.
+46,RUNX2 dysregulation can lead to osteoporosis.,[6],Idk,overstated,The paper concerns RUNX2 and bone loss but does not establish that RUNX2 dysregulation directly causes osteoporosis.
+48,The CK2/HAUSP pathway can be targeted to stabilize RUNX2 and promote osteoblast differentiation and bone formation.,[5],Idk,overstated,The paper describes the pathway but does not establish targeting it to enhance RUNX2 stabilization.
+52,The study of RUNX2's role in osteoblasts has far-reaching implications for understanding bone biology.,[1],Idk,overstated,The paper concerns RUNX2 in bone biology but does not characterize the implications as far-reaching.
+53,The study of RUNX2's role in osteoblasts has far-reaching implications for developing novel therapeutic strategies for bone-related diseases.,[1],Idk,overstated,The paper studies RUNX2 in bone biology but does not discuss developing therapies for bone-related diseases.

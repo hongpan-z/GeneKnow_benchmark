@@ -1,0 +1,19 @@
+I'll verify each candidate paper and its DOI before writing.
+
+**SOX9–astrocyte synopsis**
+
+SOX9 is needed to generate astrocytes during development. When Sox9 was removed from neural stem cells in mice, astrocyte numbers were severely reduced and did not recover at later stages of spinal cord development (Stolt et al., 2003). In the gliogenesis study, induction of the transcription factor NFIA is regulated by Sox9, and this relationship mediates the start of gliogenesis. Sox9 and NFIA then form a complex and co-regulate genes, including Apcdd1 and Mmd2, which perform migratory and metabolic roles during astro-gliogenesis (Kang et al., 2012). In adult mouse and human brain, SOX9 is expressed almost exclusively by astrocytes, except in ependymal cells and in neurogenic regions, where neural progenitors also express it. Its expression did not decrease with aging, and reactive astrocytes upregulated it in models of ALS, middle cerebral artery occlusion and ministrokes (Sun et al., 2017). In adult mouse olfactory bulb, deleting Sox9 only in astrocytes changed odor detection thresholds and discrimination and impaired the electrophysiology of mitral and tufted neurons. It also caused widespread changes in astrocyte gene expression, including lower GLT-1 expression and altered glutamate transport (Ung et al., 2021). After spinal cord injury, conditional Sox9 knockout mice had lower levels of CSPG biosynthetic enzymes, CSPG core proteins, collagens and Gfap, and improved hind limb function and locomotor recovery (McKillop et al., 2013). These sources show adult astrocytic SOX9 function only in the olfactory bulb. I found no direct evidence for such a role in other adult brain regions.
+
+**References**
+
+Kang, P., Lee, H. K., Glasgow, S. M., Finley, M., Donti, T., Gaber, Z. B., Graham, B. H., Foster, A. E., Novitch, B. G., Gronostajski, R. M., & Deneen, B. (2012). Sox9 and NFIA coordinate a transcriptional regulatory cascade during the initiation of gliogenesis. *Neuron, 74*(1), 79–94. https://doi.org/10.1016/j.neuron.2012.01.024
+
+McKillop, W. M., Dragan, M., Schedl, A., & Brown, A. (2013). Conditional Sox9 ablation reduces chondroitin sulfate proteoglycan levels and improves motor function following spinal cord injury. *Glia, 61*(2), 164–177. https://doi.org/10.1002/glia.22424
+
+Stolt, C. C., Lommes, P., Sock, E., Chaboissier, M.-C., Schedl, A., & Wegner, M. (2003). The Sox9 transcription factor determines glial fate choice in the developing spinal cord. *Genes & Development, 17*(13), 1677–1689. https://doi.org/10.1101/gad.259003
+
+Sun, W., Cornwell, A., Li, J., Peng, S., Osorio, M. J., Aalling, N., Wang, S., Benraiss, A., Lou, N., Goldman, S. A., & Nedergaard, M. (2017). SOX9 is an astrocyte-specific nuclear marker in the adult brain outside the neurogenic regions. *The Journal of Neuroscience, 37*(17), 4493–4507. https://doi.org/10.1523/JNEUROSCI.3199-16.2017
+
+Ung, K., Huang, T.-W., Lozzi, B., Woo, J., Hanson, E., Pekarek, B., Tepe, B., Sardar, D., Cheng, Y.-T., Liu, G., Deneen, B., & Arenkiel, B. R. (2021). Olfactory bulb astrocytes mediate sensory circuit processing through Sox9 in the mouse brain. *Nature Communications, 12*, Article 5230. https://doi.org/10.1038/s41467-021-25444-3
+
+**How this was checked:** I matched each claim and DOI against the paper's abstract or indexing record (PubMed/PMC, the publisher or a repository), not the full text. I worded the spinal cord injury claim carefully because I couldn't confirm from the sources that McKillop et al. deleted Sox9 only in astrocytes. So the paragraph doesn't call it an astrocyte-specific result.

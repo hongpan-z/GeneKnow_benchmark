@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,PU.1 is encoded by SPI1.,"(DeKoter & Singh, 2000)",Idk,evidence_absent,The passage does not mention SPI1 or provide evidence that it encodes PU.1.
+5,PU.1 regulates macrophage immune function.,"(DeKoter & Singh, 2000)",Idk,evidence_absent,"The passage discusses macrophage development, not regulation of macrophage immune function."

@@ -1,0 +1,61 @@
+### **SOX9 and astrocytes**
+
+SOX9 is a transcription factor expressed predominantly in astrocytic nuclei in the adult brain, with additional expression in ependymal cells and neural progenitors within neurogenic regions (Sun et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;During development, SOX9 directly induces nuclear factor IA (NFIA) expression to initiate gliogenesis and subsequently cooperates with NFIA to regulate genes involved in astroglial precursor migration and energy metabolism (Kang et al., 2012).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+ScienceDirect
+
+&#x20;SOX9 overexpression in human pluripotent stem cell-derived neural progenitors generates functional astrocytes exhibiting glutamate uptake, calcium responses, and cytokine secretion, as well as supporting neuronal electrophysiological maturation in vitro (Neyrinck et al., 2021).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;SOX9 also regulates GABA-B receptor expression and morphological development in astrocytes in a brain region-dependent manner (Cheng et al., 2023).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;In primary astrocyte cultures, SOX9 overexpression increases the expression of chondroitin sulfate proteoglycan biosynthetic genes, whereas SOX9 knockdown decreases their expression and increases laminin and fibronectin mRNA levels (Gris et al., 2007).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Increased SOX9 expression has been documented in reactive astrocytes in mouse models of amyotrophic lateral sclerosis and cerebral ischemia (Sun et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Furthermore, astrocyte-specific Sox9 deletion in the adult mouse cerebral cortex alters immune response-related gene expression and produces non-cell-autonomous transcriptional changes predominantly affecting microglia (Natarajan et al., 2025).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+
+
+### **References**
+
+Cheng, Y.-T., Luna-Figueroa, E., Woo, J., Chen, H.-C., Lee, Z.-F., Harmanci, A. S., & Deneen, B. (2023). Inhibitory input directs astrocyte morphogenesis through glial GABA₍B₎R. *Nature, 617*(7960), 369–376. [https://doi.org/10.1038/s41586-023-06010-x](https://doi.org/10.1038/s41586-023-06010-x?utm_source=chatgpt.com)
+
+Gris, P., Tighe, A., Levin, D., Sharma, R., & Brown, A. (2007). Transcriptional regulation of scar gene expression in primary astrocytes. *Glia, 55*(11), 1145–1155. [https://doi.org/10.1002/glia.20537](https://doi.org/10.1002/glia.20537?utm_source=chatgpt.com)
+
+Kang, P., Lee, H. K., Glasgow, S. M., Finley, M., Donti, T., Gaber, Z. B., Graham, B. H., Foster, A. E., Novitch, B. G., Gronostajski, R. M., & Deneen, B. (2012). Sox9 and NFIA coordinate a transcriptional regulatory cascade during the initiation of gliogenesis. *Neuron, 74*(1), 79–94. [https://doi.org/10.1016/j.neuron.2012.01.024](https://doi.org/10.1016/j.neuron.2012.01.024?utm_source=chatgpt.com)
+
+Natarajan, P., Koupourtidou, C., de Resseguier, T., Thorwirth, M., Bocchi, R., Fischer-Sternjak, J., Gleiss, S., Rodrigues, D., Myoga, M. H., Ninkovic, J., Masserdotti, G., & Götz, M. (2025). Single cell deletion of the transcription factors Trps1 and Sox9 in astrocytes reveals novel functions in the adult cerebral cortex. *Glia, 73*(4), 737–758. [https://doi.org/10.1002/glia.24645](https://doi.org/10.1002/glia.24645?utm_source=chatgpt.com)
+
+Neyrinck, K., Van Den Daele, J., Vervliet, T., De Smedt, J., Wierda, K., Nijs, M., Vanbokhoven, T., D'hondt, A., Planque, M., Fendt, S.-M., Shih, P.-Y., Seibt, F., Pita Almenar, J., Kreir, M., Kumar, D., Broccoli, V., Bultynck, G., Ebneth, A., Cabrera-Socorro, A., & Verfaillie, C. (2021). SOX9-induced generation of functional astrocytes supporting neuronal maturation in an all-human system. *Stem Cell Reviews and Reports, 17*(5), 1855–1873. [https://doi.org/10.1007/s12015-021-10179-x](https://doi.org/10.1007/s12015-021-10179-x?utm_source=chatgpt.com)
+
+Sun, W., Cornwell, A., Li, J., Peng, S., Osorio, M. J., Aalling, N., Wang, S., Benraiss, A., Lou, N., Goldman, S. A., & Nedergaard, M. (2017). SOX9 is an astrocyte-specific nuclear marker in the adult brain outside the neurogenic regions. *The Journal of Neuroscience, 37*(17), 4493–4507. [https://doi.org/10.1523/JNEUROSCI.3199-16.2017](https://doi.org/10.1523/JNEUROSCI.3199-16.2017?utm_source=chatgpt.com)
+
+**Evidence limitation:** These findings are restricted to the reported experimental systems. Direct evidence for equivalent causal functions of SOX9 in mature human astrocytes in vivo was not identified in the reviewed publications.

@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,CEBPA targets the nuclear long noncoding transcript LSP1P5.,[5],Idk,wrong_fact,"The passage describes LSP1P5 targeting CEBPA, the reverse of the claimed direction."
+9,Neutrophils play a crucial role in COVID-19 progression and severity.,[7],Idk,overstated,The paper associates neutrophils with severity but does not establish a crucial causal role.
+14,Low-density granulocytes play a role in disease progression.,[8],Idk,ambiguous_or_inconclusive,The passage suggests a role in disease progression but does not establish it.
+28,CEBPA regulates granulocytic function.,[0],Idk,evidence_absent,The passage concerns CEBPE and does not provide evidence that CEBPA regulates granulocytic function.

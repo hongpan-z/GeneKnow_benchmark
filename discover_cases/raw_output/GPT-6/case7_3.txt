@@ -1,0 +1,31 @@
+### **Synopsis**
+
+NKX2-1 (thyroid transcription factor 1) regulates alveolar type 2 (AT2) cell identity, differentiation, and chromatin accessibility in the mouse lung. Chromatin immunoprecipitation sequencing demonstrated AT2-specific NKX2-1 binding near *Lamp3* and *Sftpb*, with distinct binding patterns established during alveolar epithelial differentiation (Little et al., 2021). Conditional deletion of *Nkx2-1* in mature AT2 cells reduced chromatin accessibility at AT2-specific regulatory regions and induced acquisition of gastrointestinal cellular identity (Little et al., 2021).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;During perinatal lung development, PRDM3 and PRDM16 regulated chromatin accessibility at NKX2-1 transcriptional targets associated with AT2 differentiation and surfactant homeostasis; combined deletion of these regulators resulted in impaired AT2 differentiation and respiratory failure in mice (He et al., 2024).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;NKX2-1 also regulates the maintenance of Wnt-responsive alveolar epithelial progenitors (AEPs), a subset of AT2 cells. Experimental deletion of *Nkx2-1* in AEP-derived organoids induced a proliferative, stressed KRT8-positive transitional state, whereas AEP-specific deletion in adult mice resulted in loss of progenitor identity and uncontrolled expansion of KRT8-positive cells (Toth et al., 2023).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Collectively, these experimental findings establish requirements for NKX2-1 in maintaining AT2-specific chromatin accessibility, pulmonary epithelial identity, and AEP progenitor function in murine models (Little et al., 2021; Toth et al., 2023). These findings are restricted to the investigated experimental models rather than extrapolated to human AT2 cells.
+
+
+
+### **References (APA 7th edition)**
+
+He, H., Bell, S. M., Davis, A. K., Zhao, S., Sridharan, A., Na, C.-L., Guo, M., Xu, Y., Snowball, J., Swarr, D. T., Zacharias, W. J., & Whitsett, J. A. (2024). PRDM3/16 regulate chromatin accessibility required for NKX2-1 mediated alveolar epithelial differentiation and function. *Nature Communications, 15*, Article 8112. [https://doi.org/10.1038/s41467-024-52154-3](https://doi.org/10.1038/s41467-024-52154-3?utm_source=chatgpt.com)
+
+Little, D. R., Lynch, A. M., Yan, Y., Akiyama, H., Kimura, S., & Chen, J. (2021). Differential chromatin binding of the lung lineage transcription factor NKX2-1 resolves opposing murine alveolar cell fates in vivo. *Nature Communications, 12*, Article 2509. [https://doi.org/10.1038/s41467-021-22817-6](https://doi.org/10.1038/s41467-021-22817-6?utm_source=chatgpt.com)
+
+Toth, A., Kannan, P., Snowball, J., Kofron, M., Wayman, J. A., Bridges, J. P., Miraldi, E. R., Swarr, D., & Zacharias, W. J. (2023). Alveolar epithelial progenitor cells require Nkx2-1 to maintain progenitor-specific epigenomic state during lung homeostasis and regeneration. *Nature Communications, 14*, Article 8452. [https://doi.org/10.1038/s41467-023-44184-0](https://doi.org/10.1038/s41467-023-44184-0?utm_source=chatgpt.com)

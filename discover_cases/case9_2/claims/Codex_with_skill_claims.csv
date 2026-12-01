@@ -1,0 +1,11 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,OLIG2 is a lineage regulator rather than only a cell marker.,[1];[2],Is OLIG2 a lineage regulator rather than merely a cell marker?,Yes,Yes,
+2,OLIG2 is required for oligodendrocyte precursor development in the embryonic mouse spinal cord.,[1];[2],Is OLIG2 required for oligodendrocyte precursor development in the embryonic mouse spinal cord?,Yes,Yes,
+3,Stage-resolved mouse data show OLIG2 binding genes whose changing expression is associated with lineage formation and differentiation.,[1];[2],Do stage-resolved mouse data show OLIG2 binding genes whose changing expression is associated with lineage formation and differentiation?,Yes,Yes,
+4,OLIG2 activity is context dependent.,[1];[3],Is OLIG2 activity context dependent?,Yes,Yes,
+5,"In embryonic fate choice, OLIG2 phosphorylation at S147 is associated with motor-neuron production.",[1];[3],Is OLIG2 phosphorylation at S147 associated with motor-neuron production in embryonic fate choice?,Yes,Yes,
+6,"In embryonic fate choice, OLIG2 dephosphorylation favors oligodendrocyte precursor genesis.",[1];[3],Does OLIG2 dephosphorylation favor oligodendrocyte precursor genesis in embryonic fate choice?,Yes,Yes,
+7,An oligodendrocyte-lineage enhancer contributes to Olig2 expression in OPCs.,[1];[3],Does an oligodendrocyte-lineage enhancer contribute to Olig2 expression in OPCs?,Yes,Yes,
+8,"The evidence spans mouse, chick, cultured-cell, and rat OPC systems.",,"Does the evidence span mouse, chick, cultured-cell, and rat OPC systems?",Yes,,
+9,Stage-resolved binding plus expression association does not establish direct regulation of every OLIG2-bound gene.,,Does stage-resolved binding plus expression association fail to establish direct regulation of every OLIG2-bound gene?,Yes,,
+10,The Olig2-E1 study notes that conditional in vivo deletion remains to be tested.,,Does the Olig2-E1 study note that conditional in vivo deletion remains to be tested?,Yes,,

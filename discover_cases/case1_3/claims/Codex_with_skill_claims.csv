@@ -1,0 +1,15 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"During mouse neocortical astrocyte specification, SOX9 promotes glial differentiation.",[1],Does SOX9 promote glial differentiation during mouse neocortical astrocyte specification?,Yes,Yes,
+2,"During mouse neocortical astrocyte specification, SOX9 works in a cooperative regulatory program with NFIA and ZBTB20.",[1],Does SOX9 work cooperatively with NFIA and ZBTB20 during mouse neocortical astrocyte specification?,Yes,Yes,
+3,"In a human NT2/D1-derived astrocyte-like model, SOX9 gain of function increased cell migration.",[2];[3],Did SOX9 gain of function increase cell migration in a human NT2/D1-derived astrocyte-like model?,Yes,Yes,
+4,"In a human NT2/D1-derived astrocyte-like model, SOX9 gain of function increased NFIA expression.",[2];[3],Did SOX9 gain of function increase NFIA expression in a human NT2/D1-derived astrocyte-like model?,Yes,Yes,
+5,"In a human NT2/D1-derived astrocyte-like model, SOX9 gain of function increased APCDD1 expression.",[2];[3],Did SOX9 gain of function increase APCDD1 expression in a human NT2/D1-derived astrocyte-like model?,Yes,Yes,
+6,"In a human NT2/D1-derived astrocyte-like model, SOX9 gain of function increased glutamate uptake.",[2];[3],Did SOX9 gain of function increase glutamate uptake in a human NT2/D1-derived astrocyte-like model?,Yes,Yes,
+7,Adult mouse cortical deletion studies link astrocytic SOX9 to synapse-related gene programs.,[2];[3],Do adult mouse cortical deletion studies link astrocytic SOX9 to synapse-related gene programs?,Yes,Yes,
+8,Adult mouse cortical deletion studies link astrocytic SOX9 to immune gene programs.,[2];[3],Do adult mouse cortical deletion studies link astrocytic SOX9 to immune gene programs?,Yes,Yes,
+9,Adult mouse cortical deletion studies link astrocytic SOX9 to neighboring cell responses.,[2];[3],Do adult mouse cortical deletion studies link astrocytic SOX9 to neighboring cell responses?,Yes,Yes,
+10,SOX9 disease effects are context dependent.,[4];[5],Are SOX9 disease effects context dependent?,Yes,Yes,
+11,"In a rat neuropathic-pain model, injury-associated SOX9 phosphorylation drove HK1-linked glycolysis.",[4];[5],Did injury-associated SOX9 phosphorylation drive HK1-linked glycolysis in a rat neuropathic-pain model?,Yes,Yes,
+12,"In a rat neuropathic-pain model, injury-associated SOX9 phosphorylation drove neuroinflammatory astrocyte states.",[4];[5],Did injury-associated SOX9 phosphorylation drive neuroinflammatory astrocyte states in a rat neuropathic-pain model?,Yes,Yes,
+13,Human stem-cell differentiation studies show SOX9 induction during astroglial progression.,[4];[5],Do human stem-cell differentiation studies show SOX9 induction during astroglial progression?,Yes,Yes,
+14,Human stem-cell differentiation studies did not test the causal role of SOX9 in the astroglial differentiation protocol.,[4];[5],Did human stem-cell differentiation studies leave SOX9’s causal role in the astroglial differentiation protocol untested?,Yes,Idk,The passage does not explicitly state whether SOX9’s causal role was tested.

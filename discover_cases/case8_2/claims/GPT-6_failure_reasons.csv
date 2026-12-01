@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,RUNX2 regulates bone formation.,"(Ducy et al., 1997)",Idk,overstated,The passage concerns osteoblast differentiation but does not establish a direct effect on bone formation.
+5,Ducy et al. (1997) demonstrated that RUNX2 binds to a regulatory element in the osteocalcin promoter.,"(Ducy et al., 1997)",Idk,evidence_absent,The passage reports the finding but does not identify Ducy et al. (1997) as its source.
+6,Ducy et al. (1997) demonstrated that forced expression of RUNX2 in nonosteoblastic cells induces expression of osteoblast-associated genes.,"(Ducy et al., 1997)",Idk,evidence_absent,The passage reports the finding but does not identify Ducy et al. (1997) as its source.

@@ -1,0 +1,15 @@
+The transcription factor OLIG2 serves as a foundational master regulator in the specification, differentiation, and functional maturation of oligodendrocytes. Direct overexpression of OLIG2 is sufficient to induce the differentiation of neural stem cells into mature, functional oligodendrocytes *in vitro*. As a core lineage determinant, OLIG2 operates within a complex regulatory network alongside other transcription factors, such as Sox10, to continuously direct the transcriptional programs required throughout oligodendrocyte development. Beyond initial cell specification, OLIG2 actively orchestrates myelinogenesis by associating with epigenetic modifiers like SETDB1 to mediate targeted transcriptional repression in oligodendrocyte progenitor cells (OPCs). Furthermore, the upregulation of OLIG2 function in OPCs enhances their migratory capacity and differentiation efficiency. This specific gain of function not only drives precocious myelination during early prenatal development but also significantly promotes and accelerates remyelination in adult lesions, underscoring its critical ongoing role in myelin repair.
+
+**References**
+
+Copray, S., Balasubramaniyan, V., Levenga, J., et al. (2006). Olig2 Overexpression Induces the In Vitro Differentiation of Neural Stem Cells into Mature Oligodendrocytes. *Stem Cells*, *24*(4), 1001-1010. [https://doi.org/10.1634/stemcells.2005-0239](https://doi.org/10.1634/stemcells.2005-0239)
+Cited by: 164
+
+Sock, E., & Wegner, M. (2021). Using the lineage determinants Olig2 and Sox10 to explore transcriptional regulation of oligodendrocyte development. *Developmental Neurobiology*, *81*(7), 892-901. [https://doi.org/10.1002/dneu.22849](https://doi.org/10.1002/dneu.22849)
+Cited by: 119
+
+Zhang, K., Chen, S., Yang, Q., et al. (2022). The Oligodendrocyte Transcription Factor 2 OLIG2 regulates transcriptional repression during myelinogenesis in rodents. *Nature Communications*, *13*(1). [https://doi.org/10.1038/s41467-022-29068-z](https://doi.org/10.1038/s41467-022-29068-z)
+Cited by: 114
+
+Wegener, A., Deboux, C., Bachelin, C., et al. (2014). Gain of Olig2 function in oligodendrocyte progenitors promotes remyelination. *Brain*, *138*(1), 120-135. [https://doi.org/10.1093/brain/awu375](https://doi.org/10.1093/brain/awu375)
+Cited by: 212

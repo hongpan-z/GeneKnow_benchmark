@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,"The strongest established oncogenic role of estrogen receptor alpha (ERα) is in ER-driven, hormone receptor positive disease.",[1],Idk,evidence_absent,The paper does not compare ERα’s oncogenic roles across disease settings.
+13,The five reviewed full-text papers include two reviews.,[1];[4];[5],Idk,evidence_absent,The paper does not describe the five-paper review or classify papers as reviews.
+14,The five reviewed full-text papers include three preclinical reports.,[1];[4];[5],Idk,evidence_absent,The paper does not describe the five-paper review or count preclinical reports.

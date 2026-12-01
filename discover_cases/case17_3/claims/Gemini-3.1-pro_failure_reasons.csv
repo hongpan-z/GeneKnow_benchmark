@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,APOE4 directly disrupts intracellular amyloid precursor protein (APP) recycling.,"(Hunsberger et al., 2019)",Idk,overstated,"The paper describes an effect involving LDL receptors, not direct disruption of APP recycling."
+5,APOE4 disruption of intracellular APP recycling impairs amyloid clearance.,"(Hunsberger et al., 2019)",Idk,overstated,"The paper links altered APP recycling to increased production, not impaired amyloid clearance."
+10,APOE4 fragments reduce mitochondrial respiratory complex levels.,"(Pires & Rego, 2023)",Idk,overstated,"The paper attributes reduced complex levels to ApoE4 expression, not specifically to its fragments."
+11,APOE4 fragments reduce total mitochondrial respiratory capacity.,"(Pires & Rego, 2023)",Idk,overstated,"The paper attributes reduced respiratory capacity to ApoE4 expression, not specifically to its fragments."
+12,The interaction of APOE4 fragments with mitochondria causes metabolic dyshomeostasis through reductions in mitochondrial respiratory complex levels and total respiratory capacity.,"(Pires & Rego, 2023)",Idk,overstated,The paper does not establish this specific causal chain for fragment–mitochondria interaction.

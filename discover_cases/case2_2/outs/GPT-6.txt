@@ -1,0 +1,21 @@
+## Synopsis
+
+PU.1 (encoded by *SPI1*) is an ETS-family transcription factor that regulates macrophage differentiation, proliferation, and immune function. Retroviral experiments in mutant hematopoietic progenitors demonstrated that high PU.1 expression promotes macrophage differentiation while inhibiting B-cell development (DeKoter & Singh, 2000).
+
+PU.1-deficient myeloid progenitors failed to respond to macrophage colony-stimulating factor (M-CSF) because of absent *c-fms* transcription, whereas reintroduction of PU.1 restored cytokine responsiveness and mature macrophage development (DeKoter et al., 1998).
+
+In bone marrow-derived macrophages, suppression of PU.1 reduced proliferation, whereas its overexpression enhanced M-CSF-dependent proliferation and increased M-CSF receptor surface expression (Celada et al., 1996).
+
+In granulocyte-macrophage colony-stimulating factor (GM-CSF)-deficient mice, alveolar macrophages exhibited reduced PU.1 expression; restoring PU.1 rescued antimicrobial defense functions and surfactant catabolism, demonstrating its involvement in GM-CSF-dependent terminal differentiation (Shibata et al., 2001).
+
+Furthermore, experimental silencing of PU.1 in macrophage cell lines decreased Toll-like receptor 4 (TLR4) mRNA and cyclooxygenase-2 (COX-2) protein expression while increasing macrophage inflammatory protein-1α (MIP-1α) production. PU.1 overexpression also suppressed lipopolysaccharide-induced MIP-1α production, and promoter-binding experiments demonstrated PU.1 occupancy at the endogenous MIP-1α promoter (Joo et al., 2008).
+
+These experiments provide direct evidence of PU.1-mediated regulation of macrophage development, cytokine-dependent proliferation, alveolar macrophage function, and inflammatory gene expression within the investigated experimental systems.
+
+## References
+
+- Celada, A., Borràs, F. E., Soler, C., Lloberas, J., Klemsz, M., van Beveren, C., McKercher, S., & Maki, R. A. (1996). The transcription factor PU.1 is involved in macrophage proliferation. *Journal of Experimental Medicine, 184*(1), 61–69. [https://doi.org/10.1084/jem.184.1.61](https://doi.org/10.1084/jem.184.1.61?utm_source=chatgpt.com)
+- DeKoter, R. P., & Singh, H. (2000). Regulation of B lymphocyte and macrophage development by graded expression of PU.1. *Science, 288*(5470), 1439–1441. [https://doi.org/10.1126/science.288.5470.1439](https://doi.org/10.1126/science.288.5470.1439?utm_source=chatgpt.com)
+- DeKoter, R. P., Walsh, J. C., & Singh, H. (1998). PU.1 regulates both cytokine-dependent proliferation and differentiation of granulocyte/macrophage progenitors. *The EMBO Journal, 17*(15), 4456–4468. [https://doi.org/10.1093/emboj/17.15.4456](https://doi.org/10.1093/emboj/17.15.4456?utm_source=chatgpt.com)
+- Joo, M., Kwon, M., Azim, A. C., Sadikot, R. T., Blackwell, T. S., & Christman, J. W. (2008). Genetic determination of the role of PU.1 in macrophage gene expression. *Biochemical and Biophysical Research Communications, 372*(1), 97–102. [https://doi.org/10.1016/j.bbrc.2008.04.189](https://doi.org/10.1016/j.bbrc.2008.04.189?utm_source=chatgpt.com)
+- Shibata, Y., Berclaz, P. Y., Chroneos, Z. C., Yoshida, M., Whitsett, J. A., & Trapnell, B. C. (2001). GM-CSF regulates alveolar macrophage differentiation and innate immunity in the lung through PU.1. *Immunity, 15*(4), 557–567. [https://doi.org/10.1016/S1074-7613(01)00218-7](https://doi.org/10.1016/S1074-7613\(01\)00218-7?utm_source=chatgpt.com)

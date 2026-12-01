@@ -1,0 +1,12 @@
+The functional relationship between the *ESR1* gene and breast cancer centers on its role in driving tumor progression and acquired resistance to endocrine therapies. *ESR1* encodes the estrogen receptor alpha, which mediates estrogen-dependent growth in breast cancer cells (Jeselsohn et al., 2015). While activating *ESR1* mutations are rarely found in primary, treatment-naïve breast tumors, they frequently emerge during disease progression as a primary mechanism of acquired resistance to estrogen-deprivation therapies (Oesterreich & Davidson, 2013). Specifically, somatic mutations clustering in the ligand-binding domain (LBD) of *ESR1*—such as amino acid substitutions at residues 534–538—cause constitutive, ligand-independent receptor activity, allowing breast cancer cells to proliferate even in the absence of estrogen (Oesterreich & Davidson, 2013; Robinson et al., 2013). Furthermore, genomic alterations such as *ESR1* gene amplification have been identified, though their functional consequences and clinical significance in early and recurrent disease remain debated (Jeselsohn et al., 2015). Regarding your provided notes, there is a file you can reference named "Gene-context relationship". Ultimately, these specific *ESR1* alterations equip breast cancer cells with the ability to bypass standard endocrine treatments, establishing the gene as a key molecular driver of hormone-resistant metastatic disease.
+
+**References**
+
+Jeselsohn, R., Buchwalter, G., De Angelis, C., Brown, M., & Schiff, R. (2015). ESR1 mutations—a mechanism for acquired endocrine resistance in breast cancer. *Nature Reviews Clinical Oncology*, *12*(10), 573–583. [https://doi.org/10.1038/nrclinonc.2015.117](https://doi.org/10.1038/nrclinonc.2015.117)
+Cited by: 949
+
+Oesterreich, S., & Davidson, N. E. (2013). The search for ESR1 mutations in breast cancer. *Nature Genetics*, *45*(12), 1415–1416. [https://doi.org/10.1038/ng.2831](https://doi.org/10.1038/ng.2831)
+Cited by: 109
+
+Robinson, D. R., Wu, Y.-M., Vats, P., et al. (2013). Activating ESR1 mutations in hormone-resistant metastatic breast cancer. *Nature Genetics*, *45*(12), 1446–1451. [https://doi.org/10.1038/ng.2823](https://doi.org/10.1038/ng.2823)
+Cited by: 1430

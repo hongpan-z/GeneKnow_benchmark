@@ -1,0 +1,18 @@
+The ETS-family transcription factor PU.1 is a master regulator essential for the terminal differentiation, maturation, and specific functionality of macrophages from myeloid progenitor cells (Li et al., 2020; Zhang et al., 1994). During myeloid development, macrophage differentiation is driven by an upregulation of PU.1, which concurrently orchestrates necessary cell cycle arrest by inducing specific microRNAs that downregulate cell cycle regulators and lipid anabolism (Solomon et al., 2017). Mechanistically, PU.1 dictates macrophage-specific gene expression—such as directing the transcription of the macrophage colony-stimulating factor (M-CSF) receptor—often through vital physical interactions with other transcription factors like c-Jun, which acts as a co-activator for target genes lacking classical binding sites (Zhang et al., 1994; Zhao et al., 2022). Beyond initial development, PU.1 governs functional macrophage polarization, notably driving alternative activation (M2) pathways that regulate pathologies like asthmatic airway inflammation (Qian et al., 2015). Consequently, the loss of PU.1 expression or the disruption of its co-activator interactions leads to a severe developmental block in myelopoiesis, resulting in a lack of mature macrophages and abnormal progenitor cell proliferation associated with leukemogenesis (Solomon et al., 2017; Zhao et al., 2022). Additional context regarding these regulatory networks can be explored in the Gene-context relationship file.
+
+**References**
+
+Li, G., Hao, W., & Hu, W. (2020). Transcription factor PU.1 and immune cell differentiation (Review). *International Journal of Molecular Medicine*, *46*(6), 1943–1950. [https://doi.org/10.3892/ijmm.2020.4763](https://doi.org/10.3892/ijmm.2020.4763)
+Cited by: 118
+
+Qian, F., Deng, J., Lee, Y. G., Zhu, J., Karpurapu, M., Chung, S., Zheng, J.-N., Xiao, L., Park, G. Y., & Christman, J. W. (2015). The transcription factor PU.1 promotes alternative macrophage polarization and asthmatic airway inflammation. *Journal of Molecular Cell Biology*, *7*(6), 557–567. [https://doi.org/10.1093/jmcb/mjv042](https://doi.org/10.1093/jmcb/mjv042)
+Cited by: 101
+
+Solomon, L. A., Podder, S., He, J., Jackson-Chornenki, N. L., Gibson, K., Ziliotto, R. G., Rhee, J., & DeKoter, R. P. (2017). Coordination of Myeloid Differentiation with Reduced Cell Cycle Progression by PU.1 Induction of MicroRNAs Targeting Cell Cycle Regulators and Lipid Anabolism. *Molecular and Cellular Biology*, *37*(18). [https://doi.org/10.1128/mcb.00013-17](https://doi.org/10.1128/mcb.00013-17)
+Cited by: 30
+
+Zhang, D.-E., Hetherington, C. J., Chen, H.-M., & Tenen, D. G. (1994). The macrophage transcription factor PU.1 directs tissue-specific expression of the macrophage colony-stimulating factor receptor. *Molecular and Cellular Biology*, *14*(1), 373–381. [https://doi.org/10.1128/mcb.14.1.373-381.1994](https://doi.org/10.1128/mcb.14.1.373-381.1994)
+Cited by: 584
+
+Zhao, X., Bartholdy, B., Yamamoto, Y., Evans, E. K., Alberich-Jordà, M., Staber, P. B., Benoukraf, T., Zhang, P., Zhang, J., Trinh, B. Q., Crispino, J. D., Hoang, T., Bassal, M. A., & Tenen, D. G. (2022). PU.1-c-Jun interaction is crucial for PU.1 function in myeloid development. *Communications Biology*, *5*. [https://doi.org/10.1038/s42003-022-03888-7](https://doi.org/10.1038/s42003-022-03888-7)
+Cited by: 62

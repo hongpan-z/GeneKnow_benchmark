@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,PD-1 blockade can enhance the expansion of a subset of highly-activated Treg cells in melanoma.,[3],Idk,evidence_absent,The cited passage does not address PD-1 blockade-induced Treg expansion.
+3,PD-1 blockade-enhanced expansion of a subset of highly-activated Treg cells in melanoma can lead to local acquisition of Th1-like characteristics by those cells.,[3],Idk,evidence_absent,The cited passage does not address Tregs acquiring Th1-like characteristics after blockade.
+4,PD-1 blockade-enhanced expansion of a subset of highly-activated Treg cells in melanoma can lead to loss of suppression of effector T cells.,[3],Idk,evidence_absent,The cited passage does not address blockade-enhanced Treg expansion or its effects on effector T-cell suppression.
+14,Pre-existing CD8+ T cells at the invasive tumor margin are associated with expression of the PD-1/PD-L1 immune inhibitory axis.,[7],Idk,evidence_absent,The cited passage does not discuss CD8+ T cells at the invasive tumor margin.
+15,Pre-existing CD8+ T cells at the invasive tumor margin may predict response to therapy.,[7],Idk,evidence_absent,The cited passage does not address the predictive value of CD8+ T cells at the invasive margin.

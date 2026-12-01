@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,MYOD1 encodes MyoD.,"(Davis et al., 1987)",Idk,evidence_absent,The cited passage does not explicitly identify MYOD1’s encoded protein as MyoD.
+2,MyoD is a myogenic transcription factor.,"(Davis et al., 1987)",Idk,evidence_absent,The cited passage does not identify MyoD as a transcription factor.

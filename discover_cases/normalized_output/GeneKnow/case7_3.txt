@@ -1,0 +1,9 @@
+## Synopsis
+
+NKX2-1 is involved in regulating gene expression associated with the AT2 program [1,2]. In AT2 cells, CEBPA confers AT2-specific chromatin-binding specificity on NKX2-1 and promotes the AT2 program [1]. NKX2-1 binding decreases after Cebpa deletion, although the binding order is unresolved and chromatin closure may explain the decrease [1]. During early lung morphogenesis, NKX2-1 interacts with YAP/TAZ-TEAD to direct AT1 fate choices relative to AT2 [2]. Before birth, NKX2-1 directly regulates AT2-cell surfactant and lipid-homeostasis genes and induces targets for surfactant and host-defense protein synthesis [2]. NKX2-1 was upregulated under conditions used to test LinPOS organoid differentiation into AT2 cells [3].
+
+## References
+
+- [1] Hassan, D., & Chen, J. (2024). CEBPA restricts alveolar type 2 cell plasticity during development and injury-repair. <i>Nat Commun</i>, <i>15(1)</i>, 4148. https://doi.org/10.1038/s41467-024-48632-3
+- [2] He, H., Bell, S. M., Davis, A. K., Zhao, S., Sridharan, A., Na, C. L., Guo, M., Xu, Y., Snowball, J., Swarr, D. T., Zacharias, W. J., & Whitsett, J. A. (2024). PRDM3/16 regulate chromatin accessibility required for NKX2-1 mediated alveolar epithelial differentiation and function. <i>Nat Commun</i>, <i>15(1)</i>, 8112. https://doi.org/10.1038/s41467-024-52154-3
+- [3] Lim, K., Donovan, A. P. A., Tang, W., Sun, D., He, P., Pett, J. P., Teichmann, S. A., Marioni, J. C., Meyer, K. B., Brand, A. H., & Rawlins, E. L. (2023). Organoid modeling of human fetal lung alveolar development reveals mechanisms of cell fate patterning and neonatal respiratory disease. <i>Cell Stem Cell</i>, <i>30(1)</i>, 20-37.e9. https://doi.org/10.1016/j.stem.2022.11.013

@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+5,The order of NKX2-1 and CEBPA binding is unresolved.,[1],Idk,evidence_absent,The passage does not discuss the order of NKX2-1 and CEBPA binding.
+6,Chromatin closure may explain the decrease in NKX2-1 binding after Cebpa deletion.,[1],Idk,ambiguous_or_inconclusive,The passage does not establish whether chromatin closure explains the decrease in NKX2-1 binding.

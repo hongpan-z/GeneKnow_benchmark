@@ -1,0 +1,37 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PAX3-FOXO1 is the key oncogenic driver in fusion-positive rhabdomyosarcoma (FP-RMS).,[0],Is PAX3-FOXO1 the key oncogenic driver in FP-RMS?,Yes,Yes,
+2,FP-RMS is an aggressive soft tissue malignancy with a particularly poor prognosis.,[0],Is FP-RMS an aggressive soft tissue malignancy with a particularly poor prognosis?,Yes,Yes,
+3,PAX3-FOXO1 is an aberrant but functional transcription factor.,[1],Is PAX3-FOXO1 an aberrant but functional transcription factor?,Yes,Yes,
+4,PAX3-FOXO1 retains PAX3-DNA-binding activity.,[1],Does PAX3-FOXO1 retain PAX3-DNA-binding activity?,Yes,Yes,
+5,PAX3-FOXO1 functionally overlaps PAX3 function.,[1],Does PAX3-FOXO1 functionally overlap PAX3 function?,Yes,Yes,
+6,"PAX3-FOXO1 disturbs PAX3 function, particularly the role of PAX3 in myogenic differentiation.",[1],"Does PAX3-FOXO1 disturb PAX3 function, particularly its role in myogenic differentiation?",Yes,Yes,
+7,PAX3-FOXO1 expression in aP2-Cre expressing cells reprograms endothelial progenitors to functional myogenic stem cells capable of regenerating injured muscle fibers.,[0],Can PAX3-FOXO1 expression in aP2-Cre-expressing cells reprogram endothelial progenitors into functional myogenic stem cells?,Yes,Yes,
+8,PAX3-FOXO1 expression in TP53-null human iPSCs blocks endothelial-directed differentiation.,[0],Does PAX3-FOXO1 expression in TP53-null human iPSCs block endothelial-directed differentiation?,Yes,Yes,
+9,PAX3-FOXO1 expression in TP53-null human iPSCs guides the cells to become myogenic cells that form FP-RMS tumors in immunocompromised mice.,[0],Can PAX3-FOXO1 expression in TP53-null human iPSCs guide cells to become myogenic cells that form FP-RMS tumors in immunocompromised mice?,Yes,Yes,
+10,PAX3-FOXO1 reprograms mouse and human endothelial progenitors to FP-RMS.,[0],Can PAX3-FOXO1 reprogram mouse and human endothelial progenitors to FP-RMS?,Yes,Yes,
+11,FP-RMS can originate from aberrant development of non-myogenic cells driven by P3F.,[0],Can FP-RMS originate from aberrant development of non-myogenic cells driven by P3F?,Yes,Yes,
+12,PAX3-FOXO1 interferes with normal FOXO function.,[1],Does PAX3-FOXO1 interfere with normal FOXO function?,Yes,Yes,
+13,PAX3-FOXO1 affects FOXO-family member trans-activation capability.,[1],Does PAX3-FOXO1 affect FOXO-family member trans-activation capability?,Yes,Yes,
+14,PAX3-FOXO1 affects the FOXO-dependent TGF-β response.,[1],Does PAX3-FOXO1 affect the FOXO-dependent TGF-β response?,Yes,Yes,
+15,PAX3-FOXO1 regulates B7-H3 expression.,[2],Does PAX3-FOXO1 regulate B7-H3 expression?,Yes,Yes,
+16,"PAX3-FOXO1 is associated with multiple pathways related to an aggressive phenotype in ARMS, including cell migration and myogenic differentiation block.",[2],Is PAX3-FOXO1 associated with pathways related to an aggressive ARMS phenotype?,Yes,Yes,
+17,Knockdown of PAX3-FOXO1 or B7-H3 induces myogenin expression in all cell lines.,[2],Does knockdown of PAX3-FOXO1 or B7-H3 induce myogenin expression in all cell lines?,Yes,Yes,
+18,Myosin heavy chain induction following knockdown of PAX3-FOXO1 or B7-H3 varies depending on the cellular context.,[2],Does myosin heavy chain induction after PAX3-FOXO1 or B7-H3 knockdown vary by cellular context?,Yes,Yes,
+19,PAX3-FOXO1 uses its activation domain to recruit CBP/p300.,[3],Does PAX3-FOXO1 use its activation domain to recruit CBP/p300?,Yes,Yes,
+20,PAX3-FOXO1 uses its activation domain to shape RNA Pol2 cluster distribution.,[3],Does PAX3-FOXO1 use its activation domain to shape RNA Pol2 cluster distribution?,Yes,Yes,
+21,Mutants of the cysteine in the PAX3-FOXO1 activation domain reduce aRMS cell proliferation.,[3],Do cysteine mutants in the PAX3-FOXO1 activation domain reduce aRMS cell proliferation?,Yes,Yes,
+22,Mutants of the cysteine in the PAX3-FOXO1 activation domain induce cellular differentiation.,[3],Do cysteine mutants in the PAX3-FOXO1 activation domain induce cellular differentiation?,Yes,Yes,
+23,PAX3-FOXO1's oncogenic properties are maintained by its ability to bind to FOXO1 enhancers and induce FOXO1 gene expression.,[5],Are PAX3-FOXO1's oncogenic properties maintained by its ability to bind FOXO1 enhancers and induce FOXO1 gene expression?,Yes,Idk,"The passage identifies FOXF1, not FOXO1, as the enhancer-regulated target."
+24,The PAX3-FOXO1 fusion protein is required for the oncogenic properties of rhabdomyosarcoma.,[5],Is the PAX3-FOXO1 fusion protein required for rhabdomyosarcoma's oncogenic properties?,Yes,No,Fusion-negative rhabdomyosarcoma occurs without PAX3-FOXO1.
+25,Downregulation of PAX3-FOXO1 induces myogenic differentiation in PAX3-FOXO1-positive FP-RMS.,[5],Does downregulation of PAX3-FOXO1 induce myogenic differentiation in PAX3-FOXO1-positive FP-RMS?,Yes,Idk,"The passage reports differentiation after FOXF1 inhibition, not PAX3-FOXO1 downregulation."
+26,The PAX3-FOXO1 fusion protein is associated with increased aggressiveness and poor prognosis in ARMS.,[4],Is the PAX3-FOXO1 fusion protein associated with increased aggressiveness and poor prognosis in ARMS?,Yes,Yes,
+27,PAX3-FOXO1 expression is upregulated in ARMS tumors.,[4],Is PAX3-FOXO1 expression upregulated in ARMS tumors?,Yes,Idk,The passage does not establish that PAX3-FOXO1 expression is upregulated.
+28,"PAX3-FOXO1 regulates the expression of IGF-1R, c-Met, and GSK3-β, which are involved in the pathogenesis of ARMS.",[4],"Does PAX3-FOXO1 regulate IGF-1R, c-Met, and GSK3-β expression?",Yes,Idk,"The passage describes GSK3-β pathway stimulation, not regulation of GSK3-β expression."
+29,PAX3-FOXO1 is involved in the modulation of exosome function and protein content.,[9],Is PAX3-FOXO1 involved in modulating exosome function and protein content?,Yes,Yes,
+30,PAX3-FOXO1-mediated modulation of exosome function and protein content can confer a protective effect on recipient cells against oxidative stress.,[9],Can PAX3-FOXO1-mediated modulation of exosomes protect recipient cells against oxidative stress?,Yes,Yes,
+31,PAX3-FOXO1-mediated modulation of exosome function and protein content can promote plasticity and survival.,[9],Can PAX3-FOXO1-mediated modulation of exosomes promote plasticity and survival?,Yes,Yes,
+32,PAX3-FOXO1 expression is associated with increased aggressiveness and poor prognosis in FP-RMS.,[5],Is PAX3-FOXO1 expression associated with increased aggressiveness and poor prognosis in FP-RMS?,Yes,Yes,
+33,PAX3-FOXO1 regulates myogenic differentiation.,[1];[2];[3],Does PAX3-FOXO1 regulate myogenic differentiation?,Yes,Yes,
+34,PAX3-FOXO1 regulates cell migration.,[1];[2];[3],Does PAX3-FOXO1 regulate cell migration?,Yes,Yes,
+35,PAX3-FOXO1 regulates the TGF-β response.,[1];[2];[3],Does PAX3-FOXO1 regulate the TGF-β response?,Yes,Yes,
+36,PAX3-FOXO1-mediated modulation of exosome function and protein content can contribute to the known aggressive phenotype of the fusion gene-positive subtype of RMS.,[9],Can PAX3-FOXO1-mediated modulation of exosomes contribute to the aggressive phenotype of the fusion gene-positive RMS subtype?,Yes,Yes,

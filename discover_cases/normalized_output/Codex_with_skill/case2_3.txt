@@ -1,0 +1,9 @@
+## Synopsis
+
+PU.1 (encoded by SPI1) is a key developmental regulator in macrophage biology: in zebrafish, the study links PU.1 regulation to monocyte/macrophage population development, while in mice PU.1 is required for development of a defined Lyve1-positive perivascular macrophage population in the brain. [1, 2] The relationship is context- and cell-type-dependent; in lung adenocarcinoma co-culture models, M2-like macrophage-derived signals induced SPI1 in tumor cells, where it contributed to ITGβ8 transcription. [3] Findings span zebrafish, mouse, and tumor-cell models and do not imply one uniform PU.1 function across all macrophage populations.
+
+## References
+
+- [1] Deng Y, Wang H, Liu X, Yuan H, Xu J, de Thé H, Zhou J, Zhu J (2022). [Zbtb14 regulates monocyte and macrophage development through inhibiting pu.1 expression in zebrafish.](https://pubmed.ncbi.nlm.nih.gov/36205309/). eLife. https://doi.org/10.7554/elife.80760
+- [2] Siret C, van Lessen M, Bavais J, Jeong HW, Reddy Samawar SK, Kapupara K, Wang S, Simic M, de Fabritus L, Tchoghandjian A, Fallet M, Huang H, Sarrazin S, Sieweke MH, Stumm R, Sorokin L, Adams RH, Schulte-Merker S, Kiefer F, van de Pavert SA (2022). [Deciphering the heterogeneity of the Lyve1 + perivascular macrophages in the mouse brain.](https://pubmed.ncbi.nlm.nih.gov/36450771/). Nature communications. https://doi.org/10.1038/s41467-022-35166-9
+- [3] Song L, Yu X, Wu Y, Zhang W, Zhang Y, Shao Y, Hou Z, Yang C, Gao Y, Zhao Y (2025). [Integrin β8 Facilitates Macrophage Infiltration and Polarization by Regulating CCL5 to Promote LUAD Progression.](https://pubmed.ncbi.nlm.nih.gov/39535362/). Advanced science (Weinheim, Baden-Wurttemberg, Germany). https://doi.org/10.1002/advs.202406865

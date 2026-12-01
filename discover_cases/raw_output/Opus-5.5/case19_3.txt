@@ -1,0 +1,17 @@
+I'll check the primary literature before writing so each claim is tied to a paper I've verified.
+
+## Synopsis
+
+FOXR2 is a forkhead transcription factor encoded on the X chromosome whose expression in normal tissue is restricted to the testis, and it is aberrantly reactivated across cancers through hypomethylation of an alternative promoter that is functionally required for FOXR2 expression and proliferation in FOXR2-expressing cancer cells. In extracranial neuroblastoma, FOXR2 is expressed in roughly 9% of tumors across three combined transcriptional data sets despite low MYCN mRNA, and these patients show 10-year overall survival of 53%–59%, with FOXR2 expression an independent prognostic factor relative to established risk factors. Transcriptionally, FOXR2-expressing tumors closely resemble MYCN-amplified tumors; FOXR2 knockdown in FOXR2-expressing neuroblastoma lines caused cell-cycle arrest, reduced growth, cell death, and lower MYCN protein, and FOXR2 binds and stabilizes MYCN protein, raising MYCN levels in some cases to those of MYCN-amplified samples — an alternative mechanism to MYCN amplification. Separately, FOXR2 defines a distinct CNS entity: "CNS neuroblastoma with FOXR2 activation" was delineated by methylation-based reclassification of CNS-PNETs. These CNS tumors are clinically and histologically distinct from classic extracranial neuroblastomas, and map to LHX6⁺/DLX⁺ medial ganglionic eminence interneuron lineages; prenatal Foxr2 targeting to murine ganglionic eminences induced postnatal cortical tumors recapitulating human NB-FOXR2 signatures, with FOXR2 chromatin binding associated with ETS networks and gliogenic transcription factors.
+
+**Note on scope:** no retrieved peer-reviewed study reports MYCN stabilization as the mechanism in CNS NB-FOXR2, nor ETS circuit co-option as the mechanism in extracranial neuroblastoma specifically; those mechanisms are reported in the contexts cited above and are not extrapolated across entities here.
+
+## References
+
+Jessa, S., De Cola, A., Chandarana, B., McNicholas, M., Hébert, S., Ptack, A., Faury, D., Tsai, J. W., Korshunov, A., Phoenix, T. N., Ellezam, B., Jones, D. T. W., Taylor, M. D., Bandopadhayay, P., Pathania, M., Jabado, N., & Kleinman, C. L. (2025). FOXR2 targets LHX6⁺/DLX⁺ neural lineages to drive central nervous system neuroblastoma. *Cancer Research, 85*(2), 231–250. https://doi.org/10.1158/0008-5472.CAN-24-2248
+
+Schmitt-Hoffner, F., van Rijn, S., Toprak, U. H., Mauermann, M., Rosemann, F., Heit-Mondrzyk, A., Hübner, J.-M., Camgöz, A., Hartlieb, S., Pfister, S. M., Henrich, K.-O., Westermann, F., & Kool, M. (2021). FOXR2 stabilizes MYCN protein and identifies non–MYCN-amplified neuroblastoma patients with unfavorable outcome. *Journal of Clinical Oncology, 39*(29), 3217–3228. https://doi.org/10.1200/JCO.20.02540
+
+Sturm, D., Orr, B. A., Toprak, U. H., Hovestadt, V., Jones, D. T. W., Capper, D., Sill, M., Buchhalter, I., Northcott, P. A., ... Kool, M. (2016). New brain tumor entities emerge from molecular classification of CNS-PNETs. *Cell, 164*(5), 1060–1072. https://doi.org/10.1016/j.cell.2016.01.015
+
+Tsai, J. W., Cejas, P., Wang, D. K., Patel, S., Wu, D. W., Arounleut, P., Wei, X., Zhou, N., Syamala, S., Dubois, F. P. B., ... Phoenix, T. N. (2022). FOXR2 is an epigenetically regulated pan-cancer oncogene that activates ETS transcriptional circuits. *Cancer Research, 82*(17), 2980–3001. https://doi.org/10.1158/0008-5472.CAN-22-0671

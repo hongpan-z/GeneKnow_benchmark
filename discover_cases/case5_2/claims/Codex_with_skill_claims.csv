@@ -1,0 +1,18 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,MYOD1 (MyoD) is a central marker of skeletal myogenic commitment.,[1],Is MYOD1 (MyoD) a central marker of skeletal myogenic commitment?,Yes,Yes,
+2,MYOD1 (MyoD) is a central regulator of skeletal myogenic commitment.,[1],Is MYOD1 (MyoD) a central regulator of skeletal myogenic commitment?,Yes,Idk,The passage does not establish MYOD1 as a regulator of commitment.
+3,"In human muscle organoids, MYOD1 (MyoD) marks myoblasts.",[1],Does MYOD1 (MyoD) mark myoblasts in human muscle organoids?,Yes,Yes,
+4,"In human muscle organoids, MYOD1 (MyoD) marks activated progenitors moving toward commitment.",[1],Does MYOD1 (MyoD) mark activated progenitors moving toward commitment in human muscle organoids?,Yes,Yes,
+5,Expression-based trajectory results for MYOD1 (MyoD) in human muscle organoids remain associative.,[1],Do expression-based trajectory results for MYOD1 (MyoD) in human muscle organoids remain associative?,Yes,Yes,
+6,"In mouse muscle stem cells, MyoD binds a Dll1 enhancer.",[2],Does MyoD bind a Dll1 enhancer in mouse muscle stem cells?,Yes,Idk,"Binding was demonstrated in C2C12 cells, not directly in mouse muscle stem cells."
+7,"In mouse muscle stem cells, MyoD activates a Dll1 enhancer.",[2],Does MyoD activate a Dll1 enhancer in mouse muscle stem cells?,Yes,Idk,"Enhancer activation was tested in HEK293 cells, not directly in mouse muscle stem cells."
+8,"In mouse muscle stem cells, MyoD helps set Dll1 expression within a Notch-related network.",[2],Does MyoD help set Dll1 expression within a Notch-related network in mouse muscle stem cells?,Yes,Yes,
+9,"In mouse muscle stem cells, a Notch-related network regulates the balance between stem-cell self-renewal and differentiation.",[2],Does a Notch-related network regulate the balance between stem-cell self-renewal and differentiation in mouse muscle stem cells?,Yes,Yes,
+10,"In mouse muscle stem cells, Hes1, rather than MyoD, drives Dll1 oscillations.",[2],"Does Hes1, rather than MyoD, drive Dll1 oscillations in mouse muscle stem cells?",Yes,Yes,
+11,"In C2C12 cells, forced MyoD can largely overcome GST-bFGF-mediated repression of myogenesis.",[3];[4],Can forced MyoD largely overcome GST-bFGF-mediated repression of myogenesis in C2C12 cells?,Yes,Yes,
+12,"In C2C12 cells, FOXO3 knockdown lowers Myod1.",[3];[4],Does FOXO3 knockdown lower Myod1 in C2C12 cells?,Yes,Yes,
+13,"In C2C12 cells, FOXO3 knockdown lowers differentiation markers.",[3];[4],Does FOXO3 knockdown lower differentiation markers in C2C12 cells?,Yes,Yes,
+14,"In C2C12 cells, FOXO3 knockdown lowers myotube formation.",[3];[4],Does FOXO3 knockdown lower myotube formation in C2C12 cells?,Yes,Yes,
+15,Perturbation evidence in C2C12 cells supports a context-dependent link between MYOD1 and muscle-cell differentiation.,[3];[4],Does perturbation evidence in C2C12 cells support a context-dependent link between MYOD1 and muscle-cell differentiation?,Yes,Yes,
+16,"The reviewed evidence spans mouse stem cells, murine cell lines, human iPSC-derived organoids, and a protocol review.",[2];[1];[3];[4];[5],"Does the reviewed evidence span mouse stem cells, murine cell lines, human iPSC-derived organoids, and a protocol review?",Yes,Idk,The passage does not identify murine cell lines or human iPSC-derived organoids.
+17,The reviewed evidence does not establish that the same MYOD1 dynamics apply to every muscle-cell state or species.,[2];[1];[3];[4];[5],Does the reviewed evidence fail to establish that the same MYOD1 dynamics apply to every muscle-cell state or species?,Yes,Yes,

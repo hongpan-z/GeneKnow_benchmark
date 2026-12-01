@@ -3,7 +3,7 @@
 Extract in-text citations and their corresponding references from academic text files.
 
 This script reads files containing synopsis with in-text citations and reference lists,
-uses OpenAI's GPT-5-mini model to extract citation-reference mappings, and outputs
+uses an OpenAI model (default: gpt-6-luna) to extract citation-reference mappings, and outputs
 a CSV file with the results.
 
 Usage:
@@ -14,16 +14,22 @@ Example:
 """
 
 import argparse
+import html
 import json
 import os
 import re
 import sys
 from pathlib import Path
 from typing import List, Tuple, Dict
+from urllib.parse import unquote
 
 import pandas as pd
 from jsonschema import validate, ValidationError
 from openai import OpenAI
+
+
+DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>\[\]()]+", re.IGNORECASE)
+DOI_URL_RE = re.compile(r"10\.\d{4,9}/[^\s<>\"']+", re.IGNORECASE)
 
 
 # JSON Schema for citation validation
@@ -60,8 +66,8 @@ def parse_arguments() -> argparse.Namespace:
     parser.add_argument(
         "--model",
         type=str,
-        default="gpt-5-mini",
-        help="OpenAI model to use (default: gpt-5-mini)",
+        default="gpt-6-luna",
+        help="OpenAI model to use (default: gpt-6-luna)",
     )
     return parser.parse_args()
 
@@ -120,9 +126,10 @@ Extract citations from the text and return as JSON array.
 
 Instructions:
 1. Identify all in-text citation formats: e.g. [1], [2], (1), [1,2], [1-3], (Smith et al., 2020)
-2. CRITICAL: Split citation ranges like [1-3] into INDIVIDUAL entries: [1], [2], [3]
-   - Each number gets its own row with the corresponding reference
-   - [3,4] becomes [3] and [4] as separate entries
+2. CRITICAL: Split each multi-citation group into INDIVIDUAL entries on separate rows:
+   - [1-3] becomes [1], [2], [3]; [3,4] becomes [3] and [4]
+   - (Smith et al., 2020; Zhou et al., 2018) becomes (Smith et al., 2020) and (Zhou et al., 2018)
+   - Each entry gets its own row with the corresponding reference
 3. Match each citation to its full reference from the reference list
 4. Return JSON array ordered by first appearance:
 [
@@ -131,7 +138,7 @@ Instructions:
 ]
 
 Important:
-- Split ALL ranges into individual citation entries
+- Split ALL multi-citation groups (numeric ranges and author-year semicolon groups) into individual citation entries
 - Order by first appearance, remove duplicates (keep first occurrence)
 - Output references exactly as what they are, do not do any edit
 - Use "NOT_FOUND" if reference missing
@@ -165,10 +172,87 @@ Important:
     return valid_citations, warning
 
 
+def extract_doi(value: str) -> str:
+    """Return a normalized DOI from a reference string, if present."""
+    text = html.unescape(str(value or ""))
+    match = DOI_RE.search(text)
+    if not match:
+        return ""
+    doi = unquote(match.group(0))
+    doi = doi.split("?", 1)[0].split("#", 1)[0]
+    return doi.rstrip(".,;:)]}").lower()
+
+
+def _iter_markdown_targets(text: str) -> List[str]:
+    """Return Markdown link targets, honoring escaped and balanced parentheses."""
+    targets = []
+    for match in re.finditer(r"\]\(", text):
+        index = match.end()
+        depth = 0
+        chars = []
+        while index < len(text):
+            char = text[index]
+            if char == "\\" and index + 1 < len(text):
+                chars.append(text[index:index + 2])
+                index += 2
+                continue
+            if char == "(":
+                depth += 1
+            elif char == ")":
+                if depth == 0:
+                    break
+                depth -= 1
+            chars.append(char)
+            index += 1
+        target = "".join(chars).strip()
+        if target.startswith("<") and target.endswith(">"):
+            target = target[1:-1].strip()
+        if target:
+            targets.append(target)
+    return targets
+
+
+def _clean_markdown_target(value: str) -> str:
+    """Decode entities/percent escapes and remove Markdown backslash escapes."""
+    value = html.unescape(str(value or ""))
+    value = unquote(value)
+    value = re.sub(r"\\([()])", r"\1", value)
+    return value.strip().strip("<>").strip()
+
+
+def _doi_from_target(target: str) -> str:
+    """Extract a normalized DOI from an isolated Markdown link target."""
+    value = _clean_markdown_target(target)
+    value = value.split("?", 1)[0].split("#", 1)[0]
+    match = DOI_URL_RE.search(value)
+    if not match:
+        return ""
+    doi = match.group(0).rstrip(".,;:]}>")
+    while doi.endswith(")") and doi.count(")") > doi.count("("):
+        doi = doi[:-1]
+    return doi.lower()
+
+
 def extract_url(text: str) -> str:
-    """Extract the first http:// or https:// URL from text."""
+    """Prefer a DOI link target; otherwise return the first http(s) URL."""
     if not text:
         return ""
+
+    targets = _iter_markdown_targets(str(text))
+    for target in targets:
+        doi = _doi_from_target(target)
+        if doi:
+            return f"https://doi.org/{doi}"
+
+    doi = extract_doi(text)
+    if doi:
+        return f"https://doi.org/{doi}"
+
+    for target in targets:
+        url = _clean_markdown_target(target)
+        if re.match(r"https?://", url, re.IGNORECASE):
+            return url
+
     pattern = r'https?://[^\s,;<>"\[\]]+'
     match = re.search(pattern, str(text))
     return match.group(0) if match else ""

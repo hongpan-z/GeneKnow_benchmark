@@ -1,0 +1,10 @@
+## Synopsis
+
+OLIG2 is a lineage transcription factor that helps establish oligodendrocyte precursors and is expressed as they progress toward myelin-forming oligodendrocytes; in embryonic spinal cord, phosphorylation at Ser147 helps determine whether OLIG2 supports motor neuron production or the transition to oligodendrocyte precursors. [1] Its expression is itself regulated in oligodendrocyte lineage cells: CRISPRi perturbation supports an OL-specific enhancer, Olig2-E1, that drives Olig2 expression, while mouse studies identify Prrc2a as an upstream, m6A-dependent regulator of Olig2 associated with oligodendroglial specification and myelination. [2, 3] Genome-wide binding across lineage stages also nominates lncRNAs as OLIG2 targets, although those data support candidate transcriptional regulation rather than proving a function for each bound lncRNA. [4]
+
+## References
+
+- [1] Li H, de Faria JP, Andrew P, Nitarska J, Richardson WD (2011). [Phosphorylation regulates OLIG2 cofactor choice and the motor neuron-oligodendrocyte fate switch.](https://pubmed.ncbi.nlm.nih.gov/21382552/). Neuron. https://doi.org/10.1016/j.neuron.2011.01.030
+- [2] Fan C, Kim D, An H, Park Y (2023). [Identifying an oligodendrocyte enhancer that regulates Olig2 expression.](https://pubmed.ncbi.nlm.nih.gov/36193754/). Human molecular genetics. https://doi.org/10.1093/hmg/ddac249
+- [3] Wu R, Li A, Sun B, Sun JG, Zhang J, Zhang T, Chen Y, Xiao Y, Gao Y, Zhang Q, Ma J, Yang X, Liao Y, Lai WY, Qi X, Wang S, Shu Y, Wang HL, Wang F, Yang YG, Yuan Z (2019). [A novel m 6 A reader Prrc2a controls oligodendroglial specification and myelination.](https://pubmed.ncbi.nlm.nih.gov/30514900/). Cell research. https://doi.org/10.1038/s41422-018-0113-8
+- [4] Wei H, Dong X, You Y, Hai B, Duran RC, Wu X, Kharas N, Wu JQ (2021). [OLIG2 regulates lncRNAs and its own expression during oligodendrocyte lineage formation.](https://pubmed.ncbi.nlm.nih.gov/34172044/). BMC biology. https://doi.org/10.1186/s12915-021-01057-6

@@ -1,0 +1,16 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+12,"CD44, a cell surface adhesion receptor, is a key positive regulator of PD-L1 expression in TNBC and NSCLC.",[5],Idk,evidence_absent,The cited passage does not discuss CD44 or its role in PD-L1 expression.
+13,The tumor-intrinsic function of PD-L1 can be targeted to suppress tumorigenesis.,[5],Idk,evidence_absent,The cited passage does not discuss targeting PD-L1’s tumor-intrinsic function.
+15,"The association of PD-L1 expression with EGFR wild-type, KRAS mutations, and squamous cell carcinoma histology in NSCLC suggests that patients with these characteristics may benefit from PD-1/PD-L1 blockade.",[2],Idk,evidence_absent,The passage does not link these NSCLC characteristics to benefit from PD-1/PD-L1 blockade.
+17,MUC1-C activates PD-L1 expression through the NF-κB p65→︀ZEB1 pathway in NSCLC.,[2],Idk,overstated,The passage links PD-L1 activation to NF-κB p65 but does not establish ZEB1 involvement.
+19,Targeting MUC1-C can suppress PD-L1.,[4],Idk,evidence_absent,The cited passage does not discuss targeting MUC1-C.
+20,Targeting MUC1-C can induce immune effectors.,[4],Idk,evidence_absent,The cited passage does not discuss targeting MUC1-C.
+22,Lower pre-treatment exosomal PD-L1 levels are associated with better disease control and longer progression-free survival in NSCLC patients receiving immunotherapy.,[6];[7],Idk,evidence_absent,The passage does not discuss pretreatment exosomal PD-L1 levels.
+23,A higher fold-increasing change in exosomal PD-L1 after treatment is associated with better disease control and longer progression-free survival in NSCLC patients receiving immunotherapy.,[6];[7],Idk,evidence_absent,The passage does not discuss post-treatment changes in exosomal PD-L1.
+31,PD-L1 expression is correlated with the expression of targetable driver genes in NSCLC.,[5],No,wrong_fact,The passage reports no correlation with targetable driver gene expression.
+35,PD-L1 and TILs are two independent factors.,[9],Idk,ambiguous_or_inconclusive,The passage does not establish whether PD-L1 and TILs are independent biomarkers.
+37,TILs can infiltrate the tumor core to attack cancer cells.,[9],Idk,evidence_absent,The passage does not describe TILs infiltrating the tumor core or attacking cancer cells.
+38,PD-L1 expression can inhibit the activity of T cells.,[9],Idk,evidence_absent,The passage does not describe PD-L1 inhibiting T-cell activity.
+45,Patients with low PD-L1 expression and low TIL levels may not benefit from immunotherapy.,[9],Idk,ambiguous_or_inconclusive,The passage does not establish whether patients with both low PD-L1 and low TIL levels fail to benefit.
+46,Combining PD-L1 and TILs as biomarkers can provide insights into the tumor microenvironment and improve prediction of patient outcomes in NSCLC.,[8],Idk,evidence_absent,The passage does not establish improved outcome prediction from combining PD-L1 and TIL assessments.
+47,"PD-L1 expression levels and functional relationships with molecules such as CD44, MUC1-C, and TILs may be used as biomarkers to predict patient outcomes and guide treatment decisions in NSCLC.",[8],Idk,evidence_absent,The passage does not discuss CD44 or establish the proposed combined relationships as biomarkers.

@@ -1,0 +1,34 @@
+## PD-1 — melanoma
+
+**Query:** What functional relationships between PD-1 (PDCD1) and melanoma have been directly reported in peer-reviewed research articles?
+
+Research has shown that PD-1 (PDCD1) plays a crucial role in the immune response to melanoma, and its expression and function have been directly reported in various studies [1][2]. PD-1 is a checkpoint molecule that negatively regulates the function of CD8+ T cells, and its expression has been associated with a state of T-cell exhaustion [3]. However, the role of PD-1 in Treg cells is controversial, and some studies have shown that PD-1 deficiency can enhance the function of Treg cells [1]. The expression of PD-1 has also been found to be associated with the prognosis of various cancers, including breast invasive carcinoma, head and neck squamous cell carcinoma, skin cutaneous melanoma, and uterine corpus endometrial carcinoma [2]. Additionally, PD-1 has been found to be associated with the immune infiltration of various cancer types, including breast and melanoma [3][2]. Furthermore, the expression of PD-1 has been found to be diurnal, with the highest expression occurring at night [7]. Overall, the role of PD-1 in the immune response to melanoma is complex and multifaceted, and further research is needed to fully understand its mechanisms [2][4]. 
+
+Studies have demonstrated that PD-1 is expressed on T cells in the tumor microenvironment and that its expression is associated with T cell exhaustion [0][1][3]. The interaction between PD-1 and its ligand, PD-L1, can lead to the suppression of T cell function, contributing to tumor growth and progression. PD-1 blockade can induce responses by inhibiting adaptive immune resistance [6]. Tumor cells can acquire resistance to anti-PD-1 therapy by downregulating PD-L1 [4]. PD-1 expression on T cells is a marker of T cell exhaustion, and PD-1+ T cells can be suppressed by PD-L1 [0][1][3]. 
+
+2. **PD-1 blockade and its effects on Treg cells**: Research has shown that PD-1 blockade can lead to the expansion of a subset of highly-activated Treg cells in the tumor microenvironment [0]. These Treg cells can acquire a Th1-like phenotype and lose their suppressive function, potentially contributing to the efficacy of PD-1 blockade therapy.
+
+ PD-1 expression on tumor-associated macrophages: PD-1 is also expressed on tumor-associated macrophages (TAMs), and its expression has been found to fluctuate in a diurnal manner [7]. The authors suggest that identifying the diurnal expression of PD-1 on TAMs may aid in developing cancer immunotherapy with higher efficacy.
+
+ Germline variation in the PDCD1 gene has been associated with poorer overall survival in patients with metastatic melanoma treated with anti-PD-1 monotherapy [4][5]. Additionally, a study found that the G/G genotype of PD-1.3 rs11568821 was significantly associated with a longer median progression-free survival than the AG or A allele [4]. 
+
+A study found that a lower baseline neutrophil-to-eosinophil ratio (NER) was associated with improved overall survival in patients with advanced melanoma treated with anti-PD-1 therapy [8]. A lower pretreatment NER was also associated with better objective response rates and improved overall survival. A lower NER was associated with a lower risk of high-grade immune-related adverse events [8]. 
+
+ Fecal microbiota transplantation (FMT) can overcome resistance to anti-PD-1 therapy in melanoma patients by changing the gut microbiome and reprogramming the tumor microenvironment [9]. 
+
+ By understanding the functional relationships between PD-1 and melanoma, researchers and clinicians can develop more effective treatment strategies and improve patient outcomes [0].
+
+**References**
+
+- [0] M. Attias, F. Alvarez, T. Al-Aubodah, Roman Istomine, Paige McCallum, F. Huang et al.. Anti-PD-1 amplifies costimulation in melanoma-infiltrating Th1-like Foxp3+ regulatory T cells to alleviate local immunosuppression. n.d.. Citations: 11. https://www.semanticscholar.org/paper/7d9f43f689a1a0b9b10e26d48e088e2ef403bf87
+- [1] Jing-Xuan Lim, T. McTaggart, Seolkyoung Jung, Katie J. Smith, G. Hulme, Stephanie Laba et al.. PD-1 receptor deficiency enhances CD30+ Treg cell function in melanoma. n.d.. Citations: 27. https://www.semanticscholar.org/paper/bf076e0dee38409f99a5ccb0fdc99a2d9a5d05c4
+- [2] Yandong Miao, Jiangtao Wang, Qiutian Li, Wu-Xia Quan, Ying-Ying Wang, Chen Li et al.. Prognostic value and immunological role of PDCD1 gene in pan-cancer.. n.d.. Citations: 82. https://www.semanticscholar.org/paper/d2b22ad42f3e449df59dea7d1660ff9bbaadd80e
+- [3] C. Egelston, Christian Avalos, T. Tu, D. Simons, Grecia Jimenez, Jae Y. Jung et al.. Human breast tumor-infiltrating CD8+ T cells retain polyfunctionality despite PD-1 expression. n.d.. Citations: 117. https://www.semanticscholar.org/paper/068097d859d665e0ed3eb0db59b1a4fe33af03ce
+- [4] S. Parakh, A. Musafer, S. Paessler, T. Witkowski, C. L. W. Suen, Candani Tutuka et al.. PDCD1 Polymorphisms May Predict Response to Anti-PD-1 Blockade in Patients With Metastatic Melanoma. n.d.. Citations: 21. https://www.semanticscholar.org/paper/095170e7964e0f6f5fe5da6b0f47288354e0df04
+- [5] M. de With, D. Hurkmans, Esther Oomen-de Hoop, A. Lalouti, S. Bins, S. el Bouazzaoui et al.. Germline Variation in PDCD1 Is Associated with Overall Survival in Patients with Metastatic Melanoma Treated with Anti-PD-1 Monotherapy. n.d.. Citations: 17. https://www.semanticscholar.org/paper/cbea2b874fc6e3de76d1b4e6b91260badb3d11e3
+- [6] P. Tumeh, C. Harview, J. Yearley, I. Shintaku, E. Taylor, L. Robert et al.. PD-1 blockade induces responses by inhibiting adaptive immune resistance. n.d.. Citations: 6328. https://www.semanticscholar.org/paper/2c96ca62d538ff43fce01bc848fc018f6ae2b4a0
+- [7] Akito Tsuruta, Yuki Shiiba, Naoya Matsunaga, M. Fujimoto, Yuya Yoshida, S. Koyanagi et al.. Diurnal Expression of PD-1 on Tumor-Associated Macrophages Underlies the Dosing Time-Dependent Antitumor Effects of the PD-1/PD-L1 Inhibitor BMS-1 in B16/BL6 Melanoma-Bearing Mice. n.d.. Citations: 67. https://www.semanticscholar.org/paper/8a184ea3278c37d3040653945e01a7801be46548
+- [8] Vincent Pozorski, Yeonhee Park, Yusuf Mohamoud, Dahlia Tesfamichael, H. Emamekhoo, Alexander Birbrair et al.. Neutrophil-to-eosinophil ratio as a biomarker for clinical outcomes in advanced stage melanoma patients treated with anti-PD-1 therapy. n.d.. Citations: 25. https://www.semanticscholar.org/paper/21adcf555887fb722e8a1d40c7bc5c38db7e5ffb
+- [9] D. Davar, A. Dzutsev, J. McCulloch, R. Rodrigues, Joe-Marc Chauvin, Robert M. Morrison et al.. Fecal microbiota transplant overcomes resistance to anti–PD-1 therapy in melanoma patients. n.d.. Citations: 1590. https://www.semanticscholar.org/paper/21b43a5081416b508183aaa7397a5d5d1b93144f
+
+---

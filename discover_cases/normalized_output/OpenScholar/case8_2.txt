@@ -1,0 +1,22 @@
+## Synopsis
+
+RUNX2 is a master osteogenic transcription factor that plays a crucial role in regulating the proliferation and differentiation of osteoblasts [0]. RUNX2 regulates the expression of Fgfr2 and Fgfr3, enhancing the proliferation of osteoblast progenitors [0]. In addition, RUNX2 induces the expression of major bone matrix protein genes, including Col1a1, Spp1, Ibsp, Bglap2, and Fn1, in vitro [0]. However, its functions in differentiated osteoblasts in the expression of these genes in vivo require further investigation [0]. 
+
+RUNX2 is also essential for the transdifferentiation of chondrocytes into osteoblasts [1]. The study found that Runx2-deficient mice are composed of cartilaginous skeletons and lack the vascular invasion into the cartilage, and that the apoptosis of terminal hypertrophic chondrocytes was increased and their transdifferentiation was interrupted in Runx2fl/flCre mice, leading to a lack of primary spongiosa and osteoblasts in the region at E16.5.
+
+Moreover, RUNX2 regulates the BMP4 signaling pathway, which is essential for osteoblast differentiation [2]. RUNX2 inhibits the transcription of CHRDL1, a BMP antagonist, thereby promoting the BMP4/BMP signaling pathway. This pathway is crucial for maintaining bone homeostasis and preventing bone diseases.
+
+Furthermore, research has shown that glutathione limits RUNX2 oxidation and degradation to regulate bone formation [3]. The study found that reducing GSH biosynthesis led to acute degradation of RUNX2, impaired osteoblast differentiation, and reduced bone formation. Conversely, reducing ROS using catalase enhanced RUNX2 stability and promoted osteoblast differentiation and bone formation when GSH biosynthesis was limited. 
+
+RUNX2 may regulate osteoblast differentiation and autophagy by mediating autophagy-related and osteoblast differentiation-related genes/proteins, as well as the p38MAPK signaling pathway [4]. The study found that RUNX2 overexpression significantly enhanced the viability and osteoblast mineralization of rapamycin-treated cells and suppressed cell autophagy.
+
+The CK2/HAUSP pathway has also been identified as a key regulator of RUNX2 stability, which is important for both the commitment of SSCs to osteoprogenitors and their subsequent maturation [5].
+
+## References
+
+- [0] T. Komori. Regulation of Proliferation, Differentiation and Functions of Osteoblasts by Runx2. n.d.. https://www.semanticscholar.org/paper/a9b97b13d50de9869bd2eb8ff35d1dddb43f0d30
+- [1] Xin Qin, Qing Jiang, Kenichi Nagano, T. Moriishi, T. Miyazaki, H. Komori et al.. Runx2 is essential for the transdifferentiation of chondrocytes into osteoblasts. n.d.. https://www.semanticscholar.org/paper/d3066017a258680ef7bc83b7ef77482b36dfb4b6
+- [2] D.-D. Liu, C.-Y. Zhang, Y. Liu, J. Li, Y.-X. Wang, S.-G. Zheng. RUNX2 Regulates Osteoblast Differentiation via the BMP4 Signaling Pathway. n.d.. https://www.semanticscholar.org/paper/9f4077dacb89baf1798213eacc55284d3f4ff876
+- [3] Guo-Li Hu, Yilin Yu, Deepika Sharma, S. Pruett-Miller, Yin-Shi Ren, Guo-Fang Zhang et al.. Glutathione limits RUNX2 oxidation and degradation to regulate bone formation. n.d.. https://www.semanticscholar.org/paper/90228cce1fba1dac16293fa3a6b9ddeb1f2a76e6
+- [4] Cheng Ren, Yi-Bo Xu, Hong-Liang Liu, Zhi-Meng Wang, T. Ma, Zhong Li et al.. Effects of runt-related transcription factor 2 (RUNX2) on the autophagy of rapamycin-treated osteoblasts. n.d.. https://www.semanticscholar.org/paper/b58524cb6588a4f0d1d977782e9f16c7fa4b6a82
+- [5] Jung-Min Kim, Yeon-Suk Yang, K. H. Park, Xianpeng Ge, Ren Xu, Na Li et al.. A RUNX2 stabilization pathway mediates physiologic and pathologic bone formation. n.d.. https://www.semanticscholar.org/paper/a484af1c2d363491612c50cb21cb4345c8915461

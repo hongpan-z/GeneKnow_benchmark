@@ -1,0 +1,39 @@
+### **Synopsis**
+
+Programmed death-ligand 1 (PD-L1, encoded by *CD274*) contributes to immune suppression and tumor progression in non-small cell lung cancer (NSCLC). In human NSCLC specimens, antibody-mediated blockade of PD-L1 partially restored cytokine secretion and proliferation in dysfunctional tumor-infiltrating CD8⁺ T cells, demonstrating its involvement in suppressing antitumor immune responses (Zhang et al., 2010).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Experimental manipulation of PD-L1 expression in NSCLC cell lines demonstrated that PD-L1 promotes epithelial–mesenchymal transition through inhibition of PPM1B phosphatase activity, activation of p38-MAPK signaling, and increased transforming growth factor-β production (Jeong et al., 2024). Furthermore, PD-L1 overexpression enhanced cellular migration and invasion in vitro and increased tumor growth and metastasis in immunodeficient mice bearing murine lung cancer cells (Jeong et al., 2024).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Clinically, the randomized KEYNOTE-024 trial demonstrated that patients with previously untreated advanced NSCLC expressing PD-L1 on at least 50% of tumor cells, without sensitizing EGFR mutations or ALK translocations, experienced longer median progression-free survival with pembrolizumab than with chemotherapy (10.3 versus 6.0 months; Reck et al., 2016).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nejm.org\&sz=32)
+
+New England Journal of Medicine
+
+&#x20;Additionally, the OAK trial demonstrated that direct PD-L1 blockade with atezolizumab improved overall survival compared with docetaxel in previously treated NSCLC, including patients with low or undetectable PD-L1 expression (Rittmeyer et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+
+
+### **References (APA 7th edition)**
+
+Jeong, H., Koh, J., Kim, S., Song, S. G., Lee, S. H., Jeon, Y., Lee, C.-H., Keam, B., Lee, S.-H., Chung, D. H., & Jeon, Y. K. (2024). Epithelial-mesenchymal transition induced by tumor cell-intrinsic PD-L1 signaling predicts a poor response to immune checkpoint inhibitors in PD-L1-high lung cancer. *British Journal of Cancer, 131*(1), 23–36. [https://doi.org/10.1038/s41416-024-02698-4](https://doi.org/10.1038/s41416-024-02698-4?utm_source=chatgpt.com)
+
+Reck, M., Rodríguez-Abreu, D., Robinson, A. G., Hui, R., Csőszi, T., Fülöp, A., Gottfried, M., Peled, N., Tafreshi, A., Cuffe, S., O’Brien, M., Rao, S., Hotta, K., Leiby, M. A., Lubiniecki, G. M., Shentu, Y., Rangwala, R., & Brahmer, J. R. (2016). Pembrolizumab versus chemotherapy for PD-L1-positive non-small-cell lung cancer. *The New England Journal of Medicine, 375*(19), 1823–1833. [https://doi.org/10.1056/NEJMoa1606774](https://doi.org/10.1056/NEJMoa1606774?utm_source=chatgpt.com)
+
+Rittmeyer, A., Barlesi, F., Waterkamp, D., Park, K., Ciardiello, F., von Pawel, J., Gadgeel, S. M., Hida, T., Kowalski, D. M., Dols, M. C., Cortinovis, D. L., Leach, J., Polikoff, J., Barrios, C., Kabbinavar, F., Frontera, O. A., De Marinis, F., Turna, H., Lee, J.-S., … Gandara, D. R. (2017). Atezolizumab versus docetaxel in patients with previously treated non-small-cell lung cancer (OAK): A phase 3, open-label, multicentre randomised controlled trial. *The Lancet, 389*(10066), 255–265. [https://doi.org/10.1016/S0140-6736(16)32517-X](https://doi.org/10.1016/S0140-6736\(16\)32517-X?utm_source=chatgpt.com)
+
+Zhang, Y., Huang, S., Gong, D., Qin, Y., & Shen, Q. (2010). Programmed death-1 upregulation is correlated with dysfunction of tumor-infiltrating CD8⁺ T lymphocytes in human non-small cell lung cancer. *Cellular & Molecular Immunology, 7*(5), 389–395. [https://doi.org/10.1038/cmi.2010.28](https://doi.org/10.1038/cmi.2010.28?utm_source=chatgpt.com)
+
+**Evidence scope:** Direct experimental and clinical evidence exists for the relationships described. Preclinical findings are restricted to the experimental models studied and are not extrapolated to human disease progression.

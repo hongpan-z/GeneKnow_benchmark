@@ -1,0 +1,12 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PAX5 is a B-lineage transcription factor.,[1];[2],Is PAX5 a B-lineage transcription factor?,Yes,Yes,
+2,PAX5 helps establish B-cell identity by turning on B-cell programs and repressing genes associated with alternative lineages.,[1];[2],Does PAX5 help establish B-cell identity by regulating lineage-specific gene programs?,Yes,Yes,
+3,PAX5 helps maintain B-cell identity by turning on B-cell programs and repressing genes associated with alternative lineages.,[1];[2],Does PAX5 help maintain B-cell identity by regulating lineage-specific gene programs?,Yes,Yes,
+4,PAX5 is required for early B-cell development.,[2];[1],Is PAX5 required for early B-cell development?,Yes,Yes,
+5,PAX5 loss blocks differentiation around the pro-B stage.,[2];[1],Does loss of PAX5 block differentiation around the pro-B stage?,Yes,Yes,
+6,In vivo deletion experiments show that PAX5 C-terminal regulatory domains are needed for progression beyond an uncommitted pro-B state.,[2];[1],Are PAX5 C-terminal regulatory domains needed to progress beyond an uncommitted pro-B state?,Yes,Yes,
+7,"In pro-B cells, PAX5 helps organize the immunoglobulin heavy-chain locus for broad VH gene use and B-cell receptor diversity.",[1],Does PAX5 help organize the immunoglobulin heavy-chain locus for broad VH gene use in pro-B cells?,Yes,Yes,
+8,Mouse progenitor experiments show that SIRT7-mediated deacetylation of Pax5 at K198 supports Pax5 protein stability.,[2],Does SIRT7-mediated deacetylation of Pax5 at K198 support Pax5 protein stability in mouse progenitors?,Yes,Yes,
+9,Mouse progenitor experiments show that SIRT7-mediated deacetylation of Pax5 at K198 supports Pax5 transcriptional activity.,[2],Does SIRT7-mediated deacetylation of Pax5 at K198 support Pax5 transcriptional activity in mouse progenitors?,Yes,Yes,
+10,"In mouse progenitor experiments, perturbation of the SIRT7-mediated Pax5 deacetylation pathway disrupts differentiation or commitment.",[2],Does perturbing the SIRT7-mediated Pax5 deacetylation pathway disrupt B-cell development in mouse progenitors?,Yes,Yes,
+11,"PAX5 contributes to later B-cell function, including BCR signaling, although the summarized evidence is less direct for mature-cell physiology than for early development.",[1],Does PAX5 contribute to later B-cell functions such as BCR signaling?,Yes,Yes,

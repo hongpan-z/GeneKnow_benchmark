@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,"In AD-model mice, effector-lo TIMs had impaired amyloid-β clearance during aducanumab treatment.",[1],Idk,overstated,"Effector-low clearance was tested separately from aducanumab treatment, so the claim combines findings from different conditions."
+9,APOE4 may affect pathology mainly through impaired astrocyte- and microglia-mediated Aβ clearance.,[3],Idk,overstated,The paper reports impaired clearance but does not establish it as the main pathway through which APOE4 affects pathology.

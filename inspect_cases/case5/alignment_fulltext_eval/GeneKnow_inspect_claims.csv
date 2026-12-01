@@ -1,0 +1,11 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,MyoD1 is an important transcription factor.,Is MyoD1 a transcription factor?,Yes,Yes,
+2,MyoD1 is a co-activator of several genes responsible for myocyte differentiation.,Is MyoD1 a co-activator of several genes responsible for myocyte differentiation?,Yes,Yes,
+3,The authors hypothesize that decreased Wnt signaling leads to upregulation of MKX in TAZ-KO cells.,Is decreased Wnt signaling hypothesized to upregulate MKX in TAZ-KO cells?,Yes,Yes,
+4,MKX is a direct negative regulator of MyoD1 transcription.,Is MKX a direct negative regulator of MyoD1 transcription?,Yes,Yes,
+5,MKX upregulation inhibits MyoD1 transcription.,Does MKX upregulation inhibit MyoD1 transcription?,Yes,Yes,
+6,TAZ-KO cells with decreased MyoD1 levels exhibit myogenesis defects in response to myogenic stimuli.,Do TAZ-KO cells with decreased MyoD1 exhibit myogenesis defects in response to myogenic stimuli?,Yes,Yes,
+7,"MyoD1 expression is dependent on noncanonical, β-catenin-independent Wnt signaling rather than canonical Wnt signaling.","Is MyoD1 expression dependent on noncanonical, β-catenin-independent Wnt signaling?",Yes,Yes,
+8,β-catenin levels do not differ between WT and TAZ-KO cells.,Are β-catenin levels the same in WT and TAZ-KO cells?,Yes,Idk,"Levels were not significantly different, but exact equality was not established."
+9,"Because β-catenin levels do not differ between WT and TAZ-KO cells, unpublished data implicate the noncanonical pathway in dysfunctional MKX–MyoD1 regulation in TAFAZZIN-deficient cells.",Do unpublished data implicate noncanonical Wnt signaling in dysfunctional MKX–MyoD1 regulation in TAFAZZIN-deficient cells?,Yes,Yes,
+10,Decreased MyoD1 in TAFAZZIN-deficient myoblasts may serve as the mechanism underlying skeletal myopathy in BTHS patients.,Could decreased MyoD1 in TAFAZZIN-deficient myoblasts underlie skeletal myopathy in BTHS patients?,Yes,Yes,

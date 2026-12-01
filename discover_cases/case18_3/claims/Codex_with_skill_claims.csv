@@ -1,0 +1,7 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,Human genetic studies identify the TCF7L2 locus as a strong and repeatedly replicated susceptibility locus for type 2 diabetes.,[1],"Is the TCF7L2 locus a strong, repeatedly replicated susceptibility locus for type 2 diabetes?",Yes,Yes,
+2,"The rs7903146 risk allele is associated with increased type 2 diabetes susceptibility across populations, including Chinese cohorts.",[2];[3],"Is the rs7903146 risk allele associated with increased type 2 diabetes susceptibility across populations, including Chinese cohorts?",Yes,Yes,
+3,Effect estimates for the association between the rs7903146 risk allele and type 2 diabetes susceptibility vary.,[2];[3],Do effect estimates for the association between the rs7903146 risk allele and type 2 diabetes susceptibility vary?,Yes,Yes,
+4,Population patterns for the association between the rs7903146 risk allele and type 2 diabetes susceptibility vary.,[2];[3],Do population patterns for the association between the rs7903146 risk allele and type 2 diabetes susceptibility vary?,Yes,Yes,
+5,TCF7L2 encodes a transcription factor in the Wnt signaling pathway.,[1],Does TCF7L2 encode a transcription factor in the Wnt signaling pathway?,Yes,Yes,
+6,How TCF7L2 exerts its effect on type 2 diabetes remains poorly understood.,[1],Is the mechanism by which TCF7L2 affects type 2 diabetes still poorly understood?,Yes,Yes,

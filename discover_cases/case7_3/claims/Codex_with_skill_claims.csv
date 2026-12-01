@@ -1,0 +1,11 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NKX2-1 participates in lung epithelial lineage specification.,[1];[2],Does NKX2-1 participate in lung epithelial lineage specification?,Yes,Yes,
+2,NKX2-1 participates in lung epithelial differentiation.,[1];[2],Does NKX2-1 participate in lung epithelial differentiation?,Yes,Yes,
+3,NKX2-1 participates in the development of surfactant-producing AT2 cells.,[1];[2],Does NKX2-1 participate in the development of surfactant-producing AT2 cells?,Yes,Yes,
+4,Adult mouse alveolar epithelial progenitors are a subset of AT2 cells.,[1];[2],Are adult mouse alveolar epithelial progenitors a subset of AT2 cells?,Yes,Yes,
+5,"In adult mouse alveolar epithelial progenitors, conditional Nkx2-1 loss removes AT2 markers.",[1];[2],Does conditional Nkx2-1 loss remove AT2 markers in adult mouse alveolar epithelial progenitors?,Yes,Yes,
+6,"In adult mouse alveolar epithelial progenitors, conditional Nkx2-1 loss drives a proliferative Krt8-positive stressed state.",[1];[2],Does conditional Nkx2-1 loss drive a proliferative Krt8-positive stressed state in adult mouse alveolar epithelial progenitors?,Yes,Yes,
+7,Conditional Nkx2-1 loss in adult mouse alveolar epithelial progenitors indicates a continuing role for Nkx2-1 in maintaining progenitor identity.,[1];[2],Does conditional Nkx2-1 loss indicate a continuing role for Nkx2-1 in maintaining adult mouse alveolar epithelial progenitor identity?,Yes,Yes,
+8,Developmental chromatin studies place PRDM3/16 alongside NKX2-1 at regulatory regions supporting AT2 fate.,[2],Do developmental chromatin studies place PRDM3/16 alongside NKX2-1 at regulatory regions supporting AT2 fate?,Yes,Yes,
+9,Developmental chromatin studies place PRDM3/16 alongside NKX2-1 at regulatory regions supporting surfactant expression.,[2],Do developmental chromatin studies place PRDM3/16 alongside NKX2-1 at regulatory regions supporting surfactant expression?,Yes,Yes,
+10,The placement of PRDM3/16 alongside NKX2-1 at regulatory regions is consistent with NKX2-1 acting in a cofactor-dependent transcriptional network rather than alone.,[2],Is the placement of PRDM3/16 alongside NKX2-1 at regulatory regions consistent with NKX2-1 acting in a cofactor-dependent transcriptional network rather than alone?,Yes,Yes,

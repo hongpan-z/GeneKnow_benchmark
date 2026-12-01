@@ -1,0 +1,49 @@
+### **Synopsis**
+
+MYOD1 encodes MyoD, a myogenic transcription factor experimentally demonstrated to regulate skeletal muscle cell differentiation. Expression of MyoD in mouse C3H10T1/2 embryonic fibroblasts was sufficient to convert these cells into stable myoblasts (Davis et al., 1987).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;MyoD binds specifically to two regulatory regions within the mouse muscle creatine kinase enhancer, both of which contribute to full muscle-specific enhancer activity (Lassar et al., 1989).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Mice deficient in either MyoD or Myf5 exhibited apparently normal skeletal muscle development, whereas mice lacking both factors displayed a complete absence of skeletal muscle and detectable desmin-positive myoblast-like cells (Rudnicki et al., 1993).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+ScienceDirect
+
+&#x20;In adult mice, MyoD deficiency substantially impaired skeletal muscle regeneration following injury and reduced myogenic cell proliferation during regeneration (Megeney et al., 1996).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Furthermore, cultured primary myogenic cells isolated from MyoD-deficient adult mice exhibited prolonged proliferation under differentiation-inducing conditions, delayed expression of myogenin and MRF4, and reduced formation of multinucleated myotubes. Reintroduction of MyoD restored cellular morphology and differentiation capacity, producing fusion indices comparable to those of wild-type cultures (Sabourin et al., 1999).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;These findings directly document MyoD-dependent regulation of myogenic conversion, muscle-specific transcription, differentiation, and regeneration within the investigated murine skeletal muscle models.
+
+
+
+### **References (APA 7th edition)**
+
+Davis, R. L., Weintraub, H., & Lassar, A. B. (1987). Expression of a single transfected cDNA converts fibroblasts to myoblasts. *Cell, 51*(6), 987–1000. [https://doi.org/10.1016/0092-8674(87)90585-X](https://doi.org/10.1016/0092-8674\(87\)90585-X?utm_source=chatgpt.com)
+
+Lassar, A. B., Buskin, J. N., Lockshon, D., Davis, R. L., Apone, S., Hauschka, S. D., & Weintraub, H. (1989). MyoD is a sequence-specific DNA binding protein requiring a region of myc homology to bind to the muscle creatine kinase enhancer. *Cell, 58*(5), 823–831. [https://doi.org/10.1016/0092-8674(89)90935-5](https://doi.org/10.1016/0092-8674\(89\)90935-5?utm_source=chatgpt.com)
+
+Megeney, L. A., Kablar, B., Garrett, K., Anderson, J. E., & Rudnicki, M. A. (1996). MyoD is required for myogenic stem cell function in adult skeletal muscle. *Genes & Development, 10*(10), 1173–1183. [https://doi.org/10.1101/gad.10.10.1173](https://doi.org/10.1101/gad.10.10.1173?utm_source=chatgpt.com)
+
+Rudnicki, M. A., Schnegelsberg, P. N. J., Stead, R. H., Braun, T., Arnold, H. H., & Jaenisch, R. (1993). MyoD or Myf-5 is required for the formation of skeletal muscle. *Cell, 75*(7), 1351–1359. [https://doi.org/10.1016/0092-8674(93)90621-V](https://doi.org/10.1016/0092-8674\(93\)90621-V?utm_source=chatgpt.com)
+
+Sabourin, L. A., Girgis-Gabardo, A., Seale, P., Asakura, A., & Rudnicki, M. A. (1999). Reduced differentiation potential of primary MyoD−/− myogenic cells derived from adult skeletal muscle. *The Journal of Cell Biology, 144*(4), 631–643. [https://doi.org/10.1083/jcb.144.4.631](https://doi.org/10.1083/jcb.144.4.631?utm_source=chatgpt.com)
+
+**Scope limitation:** The synopsis is restricted to skeletal muscle and experimentally investigated mouse models. The cited studies do not establish equivalent functions in human, cardiac, or smooth muscle cells.

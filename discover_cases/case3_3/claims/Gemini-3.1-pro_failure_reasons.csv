@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,PAX5 is continuously necessary to maintain B cell cellular identity throughout all stages of differentiation.,"(Carotta et al., 2006)",No,overstated,"PAX5 is downregulated during terminal differentiation into plasma cells, so the claim incorrectly extends its necessity to all stages."

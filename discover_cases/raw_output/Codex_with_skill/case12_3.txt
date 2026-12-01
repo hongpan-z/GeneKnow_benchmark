@@ -1,0 +1,9 @@
+# PD-1 (PDCD1) in melanoma
+
+## Synopsis
+
+No supported synthesis could be established from the available evidence. PubMed discovery searches returned relevant records, but no paper full text was successfully retrieved or inspected. Two attempted PMC full-text fetches failed with a tunnel network error and Europe PMC HTTP 500. Because the evidence contract requires source passages for biological claims, this run makes no supported claims; abstracts in search records were not used as verified passage evidence.
+
+## References
+
+No references were cited.

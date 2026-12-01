@@ -1,0 +1,68 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,MYOD1 is a transcription factor.,[2],Is MYOD1 a transcription factor?,Yes,Idk,The passage does not identify MYOD1 as a transcription factor.
+2,"MYOD1 plays a crucial role in regulating muscle cell differentiation, development, and function.",[2],"Does MYOD1 play a crucial role in regulating muscle cell differentiation, development, and function?",Yes,Idk,The passage says MYOD1's role is unclear.
+3,MYOD1 dysregulation is associated with muscle disorders.,[0],Is MYOD1 dysregulation associated with muscle disorders?,Yes,Idk,The passage does not link MYOD1 dysregulation to muscle disorders.
+4,MYOD1 expression is essential for the proper development of muscle fibers and myocytes.,[0],Is MYOD1 expression essential for proper development of muscle fibers and myocytes?,Yes,Idk,The passage does not establish that MYOD1 is essential for normal muscle development.
+5,"Muscle cell differentiation is a complex process involving the coordinated action of various transcription factors, including MYOD1.",[2],Does muscle cell differentiation involve coordinated action of transcription factors including MYOD1?,Yes,Idk,The passage does not establish coordinated action of transcription factors including MYOD1.
+6,MYOD1 promotes the expression of muscle-specific genes.,[1],Does MYOD1 promote expression of muscle-specific genes?,Yes,Yes,
+7,MYOD1 is involved in regulating cellular processes including cell migration and invasion.,[1],Is MYOD1 involved in regulating cell migration?,Yes,Yes,
+8,MYOD1 suppresses cell migration and invasion in gastric cancer cells by inhibiting FUT4 transcription.,[1],Does MYOD1 suppress migration and invasion in gastric cancer cells by inhibiting FUT4 transcription?,Yes,Yes,
+9,MYOD1 promotes muscle differentiation by activating CCND2.,[5],Does MYOD1 promote muscle differentiation by activating CCND2?,Yes,Yes,
+10,CCND2 is a cyclin D2 gene involved in regulating cell cycle progression.,[5],Is CCND2 a cyclin D2 gene involved in regulating cell cycle progression?,Yes,Idk,The passage identifies CCND2 as cyclin D2 but does not discuss cell cycle progression.
+11,"MYOD1 repression has been linked to muscle wasting and sarcopenia, as observed in human skeletal muscle and older mice.",[6],Has MYOD1 repression been linked to muscle wasting and sarcopenia in human skeletal muscle and older mice?,Yes,Idk,"The passage links FOXO3, not MYOD1 repression, to these findings."
+12,MYOD1 repression in TAFAZZIN knockout (TAZ-KO) mouse myoblast C2C12 cells leads to defective myogenesis.,[3],Does MYOD1 repression in TAZ-KO C2C12 myoblasts lead to defective myogenesis?,Yes,Yes,
+13,Exogenous MYOD1 expression rescues myogenesis defects in TAZ-KO cells.,[3],Can exogenous MYOD1 expression rescue myogenesis defects in TAZ-KO cells?,Yes,Yes,
+14,MYOD1 is essential for muscle development.,[3],Is MYOD1 essential for muscle development?,Yes,Idk,"MyoD1 is a master regulator, but its indispensability is not established."
+15,"MYOD1 is involved in regulating muscle fiber formation and differentiation, as observed in a study of Guanling cattle.",[5],Is MYOD1 involved in regulating muscle fiber formation in Guanling cattle?,Yes,Yes,
+16,MYOD1 expression is reduced in patients with Miyoshi Myopathy (MM).,[4],Is MYOD1 expression reduced in patients with Miyoshi Myopathy?,Yes,Idk,The passage does not address MYOD1 expression levels in Miyoshi Myopathy patients.
+17,Miyoshi Myopathy (MM) is a congenital distal myopathy caused by defective muscle membrane repair.,[4],Is Miyoshi Myopathy a congenital distal myopathy caused by defective muscle membrane repair?,Yes,Yes,
+18,MYOD1-expressing hiPSCs have been proposed as a potential therapeutic approach for MM.,[4],Have MYOD1-expressing hiPSCs been proposed as a potential therapeutic approach for Miyoshi Myopathy?,Yes,Idk,"MYOD1-expressing hiPSCs were used for disease modeling, not proposed as a therapy."
+19,MYOD1 is involved in regulating myogenic differentiation in hiPSCs.,[4],Is MYOD1 involved in regulating myogenic differentiation in hiPSCs?,Yes,Yes,
+20,MYOD1 knockout can reduce CCND2 expression.,[5],Can MYOD1 knockout reduce CCND2 expression?,Yes,Yes,
+21,CCND2 is a downstream gene associated with muscle formation and differentiation.,[5],Is CCND2 a downstream gene associated with muscle formation and differentiation?,Yes,Yes,
+22,MyoD1 is essential for the initiation of myoblast differentiation.,[4],Is MyoD1 essential for initiating myoblast differentiation?,Yes,Idk,The passage does not establish that MyoD1 is essential for initiating myoblast differentiation.
+23,"MyoD1 is repressed in CL-deficient cells, leading to defective myogenesis.",[3],"Is MyoD1 repressed in CL-deficient cells, leading to defective myogenesis?",Yes,Yes,
+24,MyoD1 expression can be regulated by FOXO3.,[6],Can FOXO3 regulate MyoD1 expression?,Yes,Yes,
+25,FOXO3 plays a role in muscle protein degradation.,[6],Does FOXO3 play a role in muscle protein degradation?,Yes,Yes,
+26,MyoD1 has been implicated in the development of spindle cell rhabdomyosarcoma.,[7],Has MyoD1 been implicated in spindle cell rhabdomyosarcoma development?,Yes,Yes,
+27,Spindle cell rhabdomyosarcoma is a rare subtype of rhabdomyosarcoma.,[7],Is spindle cell rhabdomyosarcoma a rare rhabdomyosarcoma subtype?,Yes,Yes,
+28,MyoD1 dysregulation has been linked to various diseases.,[3];[4];[5],Has MyoD1 dysregulation been linked to various diseases?,Yes,Idk,The passage does not link MyoD1 dysregulation to diseases.
+29,Combining RNA-based MYOD1-expression and POU5F1-silencing enables efficient differentiation of human pluripotent stem cells into skeletal muscle cells.,[0],Can combining RNA-based MYOD1 expression with POU5F1 silencing efficiently differentiate human pluripotent stem cells into skeletal muscle cells?,Yes,Yes,
+30,Myogenic differentiation 1 (MyoD1) is a transcription factor.,[1],Is MyoD1 a transcription factor?,Yes,Yes,
+31,MyoD1 is expressed at significantly lower levels in gastric cancer (GC) tissues and cells.,[1],Are MyoD1 levels significantly lower in gastric cancer tissues and cells?,Yes,Yes,
+32,MyoD1 induces apoptosis in GC cells.,[1],Does MyoD1 induce apoptosis in gastric cancer cells?,Yes,Yes,
+33,Functions for MyoD1 in GC cell migration and gene expression have not been documented.,[1],Have functions for MyoD1 in gastric cancer cell migration not been documented?,Yes,Yes,
+34,MyoD1 is an important regulator of skeletal muscle cell differentiation.,[2],Is MyoD1 an important regulator of skeletal muscle cell differentiation?,Yes,Idk,The passage says MYOD1's role is unclear.
+35,Myogenin expression is under the control of FGF.,[2],Is myogenin expression controlled by FGF?,Yes,Yes,
+36,The mitochondrial phospholipid cardiolipin (CL) is critical for biological processes including mitochondrial dynamics and energy metabolism.,[3],Is cardiolipin critical for mitochondrial dynamics?,Yes,Yes,
+37,Mutations in the CL remodeling enzyme TAFAZZIN cause Barth syndrome.,[3],Do mutations in the cardiolipin remodeling enzyme TAFAZZIN cause Barth syndrome?,Yes,Yes,
+38,"Barth syndrome is a life-threatening genetic disorder that results in severe physiological defects including cardiomyopathy, skeletal myopathy, and neutropenia.",[3],Is Barth syndrome a life-threatening genetic disorder that can cause cardiomyopathy?,Yes,Yes,
+39,The muscle transcription factor myoblast determination protein 1 (MyoD1) is significantly repressed in TAZ-KO cells and TAZ-KO mouse hearts.,[3],Is MyoD1 significantly repressed in TAZ-KO cells and TAZ-KO mouse hearts?,Yes,Yes,
+40,In vitro recreation of disease pathology from patient-derived hiPSCs depends on efficient differentiation protocols producing relevant adult cell types.,[4],Does in vitro recreation of disease pathology from patient-derived hiPSCs depend on efficient differentiation protocols producing relevant adult cell types?,Yes,Yes,
+41,"Rapid, efficient, and reproducible differentiation of hiPSCs into mature myocytes is driven by inducible expression of myogenic differentiation1 (MYOD1) in immature hiPSCs for at least 5 days.",[4],"Can inducible MYOD1 expression in immature hiPSCs for at least five days drive rapid, efficient, reproducible differentiation into mature myocytes?",Yes,Yes,
+42,MyoD1 is an important regulator of myoblast differentiation and fibrogenesis.,[5],Is MyoD1 an important regulator of myoblast differentiation?,Yes,Yes,
+43,MyoD1's main function is to regulate myoblast proliferation and the directed development of myogenic cell lines.,[5],Is MyoD1's main function to regulate myoblast proliferation?,Yes,Yes,
+44,MyoD1 suppresses migration and invasion of GC cells by directly binding to the F3 region in the FUT4 Up2k and inhibiting FUT4/type II Lewis antigen expression.,[1],Does MyoD1 suppress gastric cancer cell migration and invasion by binding the FUT4 Up2k F3 region?,Yes,Yes,
+45,FOXO3 knockdown mediates Myog inhibition via ATM and Tp53.,[6],Does FOXO3 knockdown mediate Myog inhibition via ATM and Tp53?,Yes,Yes,
+46,FOXO3 knockdown subsequently reduces myotube size.,[6],Does FOXO3 knockdown subsequently reduce myotube size?,Yes,Yes,
+47,The muscle-specific master transcription factor MYOD1 has a gain-of-function L122R mutation in spindle cell/sclerosing rhabdomyosarcoma (ssRMS).,[7],Does the muscle-specific master transcription factor MYOD1 have a gain-of-function L122R mutation in ssRMS?,Yes,Yes,
+48,The PI3K/AKT pathway cooperates with MYOD1 L122R.,[7],Does the PI3K/AKT pathway cooperate with MYOD1 L122R?,Yes,Yes,
+49,Inflammatory cytokine-induced muscle wasting may be ameliorated by inhibition of TAK1 activity.,[8],May inhibition of TAK1 activity ameliorate inflammatory cytokine-induced muscle wasting?,Yes,Yes,
+50,TAK1 inhibition can be a new therapeutic target for joint destruction and muscle wasting induced by inflammatory cytokines.,[8],Can TAK1 inhibition be a therapeutic target for inflammatory cytokine-induced muscle wasting?,Yes,Yes,
+51,MSTN knockout enhances the production of MYOD1-mediated steak-type cultivated meat.,[9],Does MSTN knockout enhance production of MYOD1-mediated steak-type cultivated meat?,Yes,Yes,
+52,Myostatin treatment reduces MYOD1-induced myogenesis in two-dimensional cultures.,[9],Does myostatin treatment reduce MYOD1-induced myogenesis in two-dimensional cultures?,Yes,Yes,
+53,MSTN knockout increases MYOD1-induced myogenesis in two-dimensional cultures.,[9],Does MSTN knockout increase MYOD1-induced myogenesis in two-dimensional cultures?,Yes,Yes,
+54,"Integrating genetic modification and advanced DLP 3D bioprinting with groove-patterned hydrogels provides an effective strategy for producing high-quality, muscle-aligned cultivated meat.",[9],"Can genetic modification combined with DLP 3D bioprinting and groove-patterned hydrogels produce high-quality, muscle-aligned cultivated meat?",Yes,Yes,
+55,MyoD1 promotes cell differentiation by activating the expression of muscle-specific genes.,[2],Does MyoD1 promote cell differentiation by activating muscle-specific gene expression?,Yes,Idk,The passage does not describe MYOD1 activating muscle-specific genes.
+56,Knockdown of MyoD1 promotes migration and invasion of gastric cancer cells.,[1],Does MyoD1 knockdown promote migration and invasion of gastric cancer cells?,Yes,Yes,
+57,MyoD1 is a potential target for the regulation of sarcopenia.,[6],Is MyoD1 a potential target for regulating sarcopenia?,Yes,Idk,The passage does not identify MyoD1 as a sarcopenia treatment target.
+58,MyoD1 is involved in myotube development.,[4];[6],Is MyoD1 involved in myotube development?,Yes,Yes,
+59,Efficient and reproducible myogenic differentiation of human iPS cells into mature myocytes can be achieved using MYOD1.,[4],"Can MYOD1 enable efficient, reproducible differentiation of human iPS cells into mature myocytes?",Yes,Yes,
+60,MYOD1-based differentiation of human iPS cells into mature myocytes has potential for modeling human muscular diseases such as Miyoshi Myopathy.,[4],Could MYOD1-based differentiation of human iPS cells help model Miyoshi Myopathy?,Yes,Yes,
+61,MYOD1 promotes muscle generation by activating CCND2.,[5],Does MYOD1 promote muscle generation by activating CCND2?,Yes,Yes,
+62,MYOD1 expression can be repressed by fibroblast growth factor.,[2],Can fibroblast growth factor repress MYOD1 expression?,Yes,Idk,The passage does not establish that FGF represses MYOD1 expression.
+63,MYOD1 expression can be repressed by cardiolipin metabolism.,[3],Can cardiolipin metabolism repress MYOD1 expression?,Yes,Yes,
+64,MYOD1 has potential applications in regenerative medicine and disease modeling.,[0];[4],Does MYOD1 have potential applications in regenerative medicine?,Yes,Yes,
+65,MyoD1 expression is influenced by fibroblast growth factor (FGF).,[2],Is MyoD1 expression influenced by fibroblast growth factor?,Yes,Idk,The passage does not establish an FGF effect on MYOD1 expression.
+66,Inhibition of MyoD1 expression can suppress myoblast differentiation.,[1],Can inhibiting MyoD1 expression suppress myoblast differentiation?,Yes,Idk,The passage does not specify how inhibiting MyoD1 affects myoblast differentiation.
+67,"Foxo3 knockdown mediates a decline of Myod1 and Myog, reducing myoblast conversion to myotubes.",[6],"Does FOXO3 knockdown reduce Myod1 and Myog, thereby reducing myoblast conversion to myotubes?",Yes,Yes,

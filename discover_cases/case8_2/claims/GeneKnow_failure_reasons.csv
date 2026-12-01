@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+7,PI3K–Akt enhances RUNX2 transcription.,[1],Idk,wrong_fact,"The passage concerns RUNX2-dependent transcription, not transcription of RUNX2 itself."
+20,"In committed osteoblast-lineage cells, Jarid1b knockdown marginally increases Runx2/p57 indirectly.",[4],Idk,ambiguous_or_inconclusive,"The increase was marginal, and an indirect effect was suggested but not established."

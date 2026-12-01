@@ -1,0 +1,18 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+11,"MYOD1 may have a role in regulating the behavior of non-muscle cells, such as cancer cells.",[2],Idk,evidence_absent,The passage does not address MYOD1's role in non-muscle cells.
+12,MYOD1 regulates muscle cell differentiation.,[2],Idk,ambiguous_or_inconclusive,"The passage says MYOD1's role is unclear, so it does not clearly establish regulation of muscle cell differentiation."
+13,MYOD1 expression is under the control of fibroblast growth factor (FGF).,[2],Idk,evidence_absent,The passage does not establish that FGF controls MYOD1 expression.
+14,FGF inhibits MYOD1 gene transcription in BC3H-1 cells.,[3],Idk,evidence_absent,The passage does not discuss FGF or BC3H-1 cells.
+15,FGF inhibits myogenic differentiation in BC3H-1 cells.,[3],Idk,evidence_absent,The passage does not discuss FGF or BC3H-1 cells.
+16,BC3H-1 cells are a model for studying the events that occur when myoblasts transform into myocytes.,[3],Idk,evidence_absent,The passage does not mention BC3H-1 cells.
+18,Exogenous expression of MYOD1 rescues the myogenesis defects in TAFAZZIN-knockout (TAZ-KO) cells.,[5],Idk,evidence_absent,The passage does not discuss TAFAZZIN-knockout cells.
+21,CCND2 is a downstream gene of MYOD1.,[6],Idk,evidence_absent,The passage does not mention CCND2.
+22,CCND2 is associated with muscle formation.,[6],Idk,evidence_absent,The passage does not mention CCND2.
+23,CCND2 is associated with muscle differentiation.,[6],Idk,evidence_absent,The passage does not mention CCND2.
+25,The effects of FOXO3 knockdown suggest that FOXO3 regulates MYOD1 expression.,[7],Idk,evidence_absent,The passage does not discuss FOXO3 knockdown or its effects on MYOD1.
+26,The effects of FOXO3 knockdown suggest that FOXO3 regulates myogenic differentiation.,[7],Idk,evidence_absent,The passage does not discuss FOXO3 knockdown or its effects on myogenic differentiation.
+27,"TAK1 inhibition can ameliorate inflammation-induced muscle wasting by reducing the expression of myostatin, which is mediated by the phosphorylation of TAK1.",[7],Idk,evidence_absent,"The passage does not discuss TAK1 inhibition, myostatin, or inflammation-induced muscle wasting."
+34,MYOD1 is involved in cancer and other biological processes.,[3],Idk,evidence_absent,The passage does not discuss MYOD1 involvement in cancer.
+36,MYOD1's role in cancer highlights its potential as a target for cancer therapy.,[9],Idk,evidence_absent,The passage does not discuss MYOD1 as a cancer therapy target.
+37,The use of MYOD1 in enhancing cultivated meat production demonstrates its potential in food technology and sustainability.,[5];[7],Idk,evidence_absent,The passage does not discuss cultivated meat production or sustainability.
+39,MYOD1's role in muscle biology and disease highlights its potential as a therapeutic target.,[5];[7],Idk,overstated,"The passage discusses targeting associated pathways, not MYOD1 itself."

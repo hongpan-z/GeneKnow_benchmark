@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+11,PAX5 regulates glycolysis in B cells.,[2],Idk,overstated,"The paper reports that PAX5 skews glucose utilization toward glycolysis, but does not establish direct regulation."
+12,"In B cell acute lymphoblastic leukemia (B-ALL), PAX5 expression correlates with good prognosis.",[0],Idk,evidence_absent,"The passage links SIRT7, not PAX5 expression, to good prognosis."
+14,MCOLN2 is a protein involved in the immune system.,[3],Idk,ambiguous_or_inconclusive,Immune system involvement is described as possible but unconfirmed.
+21,PAX5 isoforms have distinct functions in B cells.,[8],Idk,evidence_absent,The paper does not establish distinct functions for PAX5 isoforms; their functions remain unknown.

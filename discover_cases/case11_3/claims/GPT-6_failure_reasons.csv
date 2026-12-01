@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,NOTCH1 has an experimentally demonstrated role in leukemia survival.,"(Weng et al., 2004)",Idk,overstated,"The paper describes leukemia growth dependence, which is narrower than experimentally demonstrating a role in leukemia cell survival."
+4,NOTCH1 has distinct effects across leukemia subtypes.,"(Weng et al., 2004)",Idk,overstated,"Mutation frequencies differ across subtypes, but the paper does not establish distinct NOTCH1 effects."

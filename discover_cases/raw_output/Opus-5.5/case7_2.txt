@@ -1,0 +1,19 @@
+I'll verify the key primary papers and their DOIs before writing.
+
+**Synopsis**
+
+NKX2-1 (also called TTF-1 or T/EBP) is required for lung formation: mice homozygous for a disrupted T/ebp gene were born dead and lacked lung parenchyma, retaining only a rudimentary bronchial tree (Kimura et al., 1996). At the gene level, NKX2-1 directly regulates surfactant genes characteristic of AT2 cells. In the H441 lung cell line, a region of the SP-B promoter was shown to bind TTF-1 and HNF-3, and point mutations in these sites abolished binding and markedly reduced promoter activity; co-transfected TTF-1 also activated the SP-B, SP-C, SP-A and CCSP promoters (Bohinski et al., 1994). TTF-1 likewise transactivated the murine SP-C promoter, a gene expressed in alveolar type II cells, in mouse lung epithelial and HeLa cells (Kelly et al., 1996). In vivo, NKX2-1's distinct roles in AT1 versus AT2 cells are attributed to differential chromatin binding acquired or retained during development with partner factors; losing YAP/TAZ shifts NKX2-1 to AT2-specific sites, producing exaggerated AT2 cells or AT1-to-AT2 conversion, and Nkx2-1-mutant AT2 cells gain opposite-fate accessible chromatin while adopting a gastrointestinal fate (Little et al., 2021). In humans, SFTPC+ alveolar progenitors emerge from NKX2-1+ precursors in pluripotent stem cell differentiation (Jacob et al., 2017). The promoter-level evidence above comes from cell lines, not primary AT2 cells.
+
+**References**
+
+Bohinski, R. J., Di Lauro, R., & Whitsett, J. A. (1994). The lung-specific surfactant protein B gene promoter is a target for thyroid transcription factor 1 and hepatocyte nuclear factor 3, indicating common factors for organ-specific gene expression along the foregut axis. *Molecular and Cellular Biology, 14*(9), 5671–5681. https://doi.org/10.1128/mcb.14.9.5671
+
+Jacob, A., Morley, M., Hawkins, F., McCauley, K. B., Jean, J. C., Heins, H., Na, C.-L., Weaver, T. E., Vedaie, M., Hurley, K., Hinds, A., Russo, S. J., Kook, S., Zacharias, W., Ochs, M., Traber, K., Quinton, L. J., Crane, A., Davis, B. R., . . . Kotton, D. N. (2017). Differentiation of human pluripotent stem cells into functional lung alveolar epithelial cells. *Cell Stem Cell, 21*(4), 472–488.e10. https://doi.org/10.1016/j.stem.2017.08.014
+
+Kelly, S. E., Bachurski, C. J., Burhans, M. S., & Glasser, S. W. (1996). Transcription of the lung-specific surfactant protein C gene is mediated by thyroid transcription factor 1. *Journal of Biological Chemistry, 271*(12), 6881–6888. https://doi.org/10.1074/jbc.271.12.6881
+
+Kimura, S., Hara, Y., Pineau, T., Fernandez-Salguero, P., Fox, C. H., Ward, J. M., & Gonzalez, F. J. (1996). The T/ebp null mouse: Thyroid-specific enhancer-binding protein is essential for the organogenesis of the thyroid, lung, ventral forebrain, and pituitary. *Genes & Development, 10*(1), 60–69. https://doi.org/10.1101/gad.10.1.60
+
+Little, D. R., Lynch, A. M., Yan, Y., Akiyama, H., Kimura, S., & Chen, J. (2021). Differential chromatin binding of the lung lineage transcription factor NKX2-1 resolves opposing murine alveolar cell fates in vivo. *Nature Communications, 12*, 2509. https://doi.org/10.1038/s41467-021-22817-6
+
+The paragraph uses only claims stated in these five papers' abstracts or main text as retrieved. The Kimura (1996) knockout shows lung parenchyma is absent. It does not separately report on AT2 cells, so I haven't claimed it does.

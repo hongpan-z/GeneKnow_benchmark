@@ -1,0 +1,7 @@
+id,claim,question,claim_answer,category
+1,Tumor-cell-intrinsic PD-L1 enhances Jak2/Stat3 signaling and IL-6 production in NSCLC.,Does tumor-cell-intrinsic PD-L1 promote IL-6 production through Jak2/Stat3 signaling in NSCLC?,Yes,role
+2,IL-6 mediates increased MDSC suppressive activity induced by PD-L1-overexpressing NSCLC cells.,Does tumor PD-L1 enhance MDSC immunosuppressive activity through IL-6 in NSCLC?,Yes,outcome
+3,"PD-L1 binds and inhibits PTP1B, enhancing Jak2/Stat3 activity in NSCLC cells.",Does PD-L1 activate Jak2/Stat3 signaling by inhibiting PTP1B in NSCLC cells?,Yes,mechanism
+4,"In a mouse lung cancer model, tumor PD-L1 promoted IL-6-dependent MDSC-mediated immunosuppression independently of PD-1.",Can tumor-intrinsic PD-L1 promote IL-6-dependent immunosuppression independently of PD-1 in a lung cancer model?,Yes,role
+5,High IL-6 expression was associated with poor clinical outcomes after immune-checkpoint inhibitor therapy in patients with PD-L1-high NSCLC.,Is high IL-6 expression associated with poor immune-checkpoint inhibitor outcomes in PD-L1-high NSCLC?,Yes,outcome
+6,"In the study cohort, IL-6/Jak/Stat3 pathway enrichment occurred in ICI responders with PD-L1-low NSCLC, contrasting with non-responders with PD-L1-high NSCLC.",Is IL-6/Jak/Stat3 pathway enrichment associated with ICI response in PD-L1-low NSCLC?,Yes,role

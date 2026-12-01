@@ -1,0 +1,15 @@
+The transcription factor FOXP3 serves as the foundational regulatory gene responsible for programming the development and function of CD4+CD25+ regulatory T cells (Tregs) (Fontenot et al., 2003; Hori et al., 2003). The expression of FOXP3 is both necessary and sufficient for establishing the suppressive activity of these cells; notably, retroviral transfer of the *Foxp3* gene can convert naïve T cells into a regulatory phenotype that functionally mirrors naturally occurring CD4+ Tregs (Hori et al., 2003; Li et al., 2015). The obligate functional relationship between FOXP3 and immune homeostasis is strictly demonstrated by genetic mutations: the absence of functional FOXP3 eliminates the immunosuppressive Treg component, directly precipitating severe lymphoproliferative autoimmune diseases, such as the *scurfy* phenotype in mice and immune dysregulation, polyendocrinopathy, enteropathy, X-linked (IPEX) syndrome in humans (Li et al., 2015). Furthermore, while FOXP3 dictates the developmental lineage and identity of Tregs, circulating Tregs exist in a resting state within non-inflamed tissues and strictly require activation by microenvironmental cues to actively exert their suppressive functions in physiological settings (Mellor & Munn, 2011). (Note: The provided file "Gene-context relationship" contained no extractable data, so all claims are based strictly on the peer-reviewed literature cited below).
+
+**References**
+
+Fontenot, J. D., Gavin, M. A., & Rudensky, A. Y. (2003). Foxp3 programs the development and function of CD4+CD25+ regulatory T cells. *Nature Immunology*, *4*(4), 330–336. [https://doi.org/10.1038/ni904](https://doi.org/10.1038/ni904)
+Cited by: 11120
+
+Hori, S., Nomura, T., & Sakaguchi, S. (2003). Control of Regulatory T Cell Development by the Transcription Factor Foxp3. *Science*, *299*(5609), 1057–1061. [https://doi.org/10.1126/science.1079490](https://doi.org/10.1126/science.1079490)
+Cited by: 12214
+
+Li, Z., Li, D., Tsun, A., & Li, B. (2015). FOXP3+ regulatory T cells and their functional regulation. *Cellular & Molecular Immunology*, *12*(5), 558–565. [https://doi.org/10.1038/cmi.2015.10](https://doi.org/10.1038/cmi.2015.10)
+Cited by: 424
+
+Mellor, A. L., & Munn, D. H. (2011). Physiologic Control of the Functional Status of Foxp3+ Regulatory T Cells. *The Journal of Immunology*, *186*(8), 4535–4540. [https://doi.org/10.4049/jimmunol.1002937](https://doi.org/10.4049/jimmunol.1002937)
+Cited by: 74

@@ -1,0 +1,30 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,OLIG2 is a transcription factor.,[0];[2];[4],Is OLIG2 a transcription factor?,Yes,Yes,
+2,"OLIG2 plays a crucial role in the development of oligodendrocytes, oligodendroglia, and oligodendrocyte precursor cells (OPCs).",[0];[2];[4],"Does OLIG2 play a crucial role in the development of oligodendrocytes, oligodendroglia, and OPCs?",Yes,Yes,
+3,"OLIG2 plays a crucial role in the maturation of oligodendrocytes, oligodendroglia, and oligodendrocyte precursor cells (OPCs).",[0];[2];[4],"Does OLIG2 play a crucial role in the maturation of oligodendrocytes, oligodendroglia, and OPCs?",Yes,Yes,
+4,OLIG2 is necessary for the specification of oligodendrocytes.,[0];[1];[8],Is OLIG2 necessary for the specification of oligodendrocytes?,Yes,Yes,
+5,OLIG2 is necessary for the differentiation of oligodendrocytes.,[0];[1];[8],Is OLIG2 necessary for the differentiation of oligodendrocytes?,Yes,Yes,
+6,OLIG2 is necessary for the myelination of oligodendrocytes.,[0];[1];[8],Is OLIG2 necessary for the myelination of oligodendrocytes?,Yes,Idk,"OLIG2 plays an important role in myelination, but its necessity is not established."
+7,OLIG2 is required for the differentiation of oligodendrocyte precursor cells (OPCs) into mature oligodendrocytes.,[0];[1],Is OLIG2 required for OPCs to differentiate into mature oligodendrocytes?,Yes,Yes,
+8,OLIG2 regulates the expression of myelin-associated genes.,[2],Does OLIG2 regulate the expression of myelin-associated genes?,Yes,Yes,
+9,OLIG2 regulates the expression of long non-coding RNAs (lncRNAs) during oligodendrocyte lineage formation.,[4],Does OLIG2 regulate lncRNA expression during oligodendrocyte lineage formation?,Yes,Yes,
+10,OLIG2 regulates its own expression during oligodendrocyte lineage formation.,[4],Does OLIG2 regulate its own expression during oligodendrocyte lineage formation?,Yes,Yes,
+11,Deletion of OLIG2 in immature oligodendrocytes results in defects in oligodendrocyte maturation.,[7],Does deleting OLIG2 in immature oligodendrocytes cause defects in oligodendrocyte maturation?,Yes,Yes,
+12,Deletion of OLIG2 in immature oligodendrocytes results in defects in myelination.,[7],Does deleting OLIG2 in immature oligodendrocytes cause defects in myelination?,Yes,Yes,
+13,Deletion of OLIG2 in immature oligodendrocytes does not enhance remyelination.,[7],Does deleting OLIG2 in immature oligodendrocytes fail to enhance remyelination?,Yes,Yes,
+14,OLIG2 is required for the survival of neural progenitor cells via regulation of the p53 pathway.,[6],Is OLIG2 required for neural progenitor cell survival through regulation of the p53 pathway?,Yes,Idk,"Olig2 contributes to NPC survival, but its necessity for survival is not established."
+15,OLIG2 is required for the survival of oligodendrocyte progenitor cells via regulation of the p53 pathway.,[6],Is OLIG2 required for oligodendrocyte progenitor cell survival through regulation of the p53 pathway?,Yes,Idk,The passage suggests the Ddx20-p53 axis in OPCs may function independently of Olig2.
+16,The relationship between OLIG2 and oligodendrocytes is complex and stage-specific.,[0],Is the relationship between OLIG2 and oligodendrocytes complex and stage-specific?,Yes,Yes,
+17,OLIG2 plays opposing roles in the differentiation and maturation of oligodendrocytes.,[0],Does OLIG2 play opposing roles in oligodendrocyte differentiation and maturation?,Yes,Yes,
+18,Deletion of OLIG2 in oligodendrocyte precursor cells (OPCs) inhibits differentiation.,[0],Does deleting OLIG2 in OPCs inhibit differentiation?,Yes,Yes,
+19,Deletion of OLIG2 in immature oligodendrocytes enhances maturation.,[0],Does deleting OLIG2 in immature oligodendrocytes enhance maturation?,Yes,Yes,
+20,Deletion of OLIG2 in immature oligodendrocytes enhances myelination.,[0],Does deleting OLIG2 in immature oligodendrocytes enhance myelination?,Yes,Yes,
+21,Compensation of OLIG2 by Olig1 has been observed in oligodendrocyte precursor cells (OPCs).,[0],Has compensation for OLIG2 by Olig1 been observed in OPCs?,Yes,Yes,
+22,Olig1 is a transcription factor.,[0],Is Olig1 a transcription factor?,Yes,Yes,
+23,OLIG2 is required for the formation of the myelin sheath.,[2],Is OLIG2 required for myelin sheath formation?,Yes,Yes,
+24,OLIG2 is essential for the differentiation of immature oligodendrocytes.,[7],Is OLIG2 essential for the differentiation of immature oligodendrocytes?,Yes,Yes,
+25,OLIG2 is essential for the myelination of immature oligodendrocytes.,[7],Is OLIG2 essential for the myelination of immature oligodendrocytes?,Yes,Yes,
+26,Deletion of OLIG2 in immature oligodendrocytes does not enhance CNS myelination.,[7],Does deleting OLIG2 in immature oligodendrocytes fail to enhance CNS myelination?,Yes,Yes,
+27,Deletion of OLIG2 in immature oligodendrocytes does not enhance CNS remyelination.,[7],Does deleting OLIG2 in immature oligodendrocytes fail to enhance CNS remyelination?,Yes,Yes,
+28,The role of OLIG2 in oligodendrocyte development is complex and stage-specific.,[2],Is OLIG2's role in oligodendrocyte development complex and stage-specific?,Yes,Yes,
+29,Olig2 transcription factor is essential for the differentiation of oligodendrocyte progenitor cells into immature oligodendrocytes.,[5],Is the OLIG2 transcription factor essential for OPCs to differentiate into immature oligodendrocytes?,Yes,Idk,The passage does not establish whether OLIG2 is essential for OPC differentiation into immature oligodendrocytes.

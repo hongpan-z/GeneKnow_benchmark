@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+12,Coding mutations in FOXA1 can enhance androgen receptor (AR) binding strength in prostate cancer.,"(Teng et al., 2020)",Idk,overstated,"The cited passage does not establish increased AR binding strength, so the claim states more than the evidence supports."
+14,Coding mutations in FOXA1 can reverse the inhibitory effect of FOXA1 on epithelial-to-mesenchymal transition (EMT) to actively drive cancer metastasis.,"(Teng et al., 2020)",Idk,overstated,"The paper reports mutant-associated EMT and metastasis, but does not establish reversal of FOXA1’s inhibitory effect on EMT."
+16,Complete loss of FOXA1 expression directly promotes the transition of prostatic adenocarcinoma into aggressive neuroendocrine prostate cancer (NEPC).,"(Kim et al., 2017)",Idk,overstated,"The paper describes FOXA1 knockdown, which does not establish the claim’s complete loss of expression."

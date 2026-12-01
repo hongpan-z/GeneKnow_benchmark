@@ -1,0 +1,17 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,NOTCH1 is hyperactivated in >50% of human T-ALL cases.,Is NOTCH1 hyperactivated in more than 50% of human T-ALL cases?,Yes,Yes,
+2,NOTCH1 dimeric signaling is required for leukemogenesis of cord blood HSPCs.,Is NOTCH1 dimeric signaling required for leukemogenesis of cord blood HSPCs?,Yes,Yes,
+3,NOTCH1 dimeric signaling is required for maintenance of established human T-ALL.,Is NOTCH1 dimeric signaling required for maintenance of established human T-ALL?,Yes,Yes,
+4,NOTCH1 dimers promote a dimerization-dependent transcriptional program.,Do NOTCH1 dimers promote a dimerization-dependent transcriptional program?,Yes,Yes,
+5,The NOTCH1 dimerization-dependent transcriptional program includes induction of the HES4 transcription factor.,Does the NOTCH1 dimerization-dependent transcriptional program include induction of HES4?,Yes,Yes,
+6,HES4 enforces an isoform switch at the TP53 locus by upregulating the Δ133p53 transcript while reducing full-length p53 and proapoptotic p53 targets.,Does HES4 enforce an isoform switch at the TP53 locus?,Yes,Yes,
+7,HES4/Δ133p53 induce BCL2L1 expression.,Does HES4/Δ133p53 induce BCL2L1 expression?,Yes,Yes,
+8,HES4/Δ133p53 induce Bcl-xL protein.,Does HES4/Δ133p53 induce Bcl-xL protein?,Yes,Yes,
+9,HES4/Δ133p53 confer a proliferative advantage.,Does HES4/Δ133p53 confer a proliferative advantage?,Yes,Yes,
+10,HES4/Δ133p53 confer reduced apoptosis.,Does HES4/Δ133p53 reduce apoptosis?,Yes,Yes,
+11,HES4/Δ133p53 drive leukemic transformation in synthetic CB models.,Does HES4/Δ133p53 drive leukemic transformation in synthetic CB models?,Yes,Yes,
+12,HES4/Δ133p53 drive leukemic transformation in patient-derived xenografts.,Does HES4/Δ133p53 drive leukemic transformation in patient-derived xenografts?,Yes,Idk,Patient-derived xenografts were already leukemic; transformation was not demonstrated.
+13,HES4/Δ133p53 rescue growth after NOTCH1 inhibition.,Does HES4/Δ133p53 rescue growth after NOTCH1 inhibition?,Yes,Yes,
+14,HES4/Δ133p53 define T-ALL cell subsets with an NDIM signature.,Does HES4/Δ133p53 define T-ALL cell subsets with an NDIM signature?,Yes,Idk,The passage does not define these cell subsets using HES4 and Δ133p53.
+15,The NDIM signature of T-ALL cell subsets defined by HES4/Δ133p53 inversely correlates with proapoptosis genes.,Does the NDIM signature of HES4/Δ133p53-defined T-ALL subsets inversely correlate with proapoptosis genes?,Yes,Yes,
+16,The NDIM signature of T-ALL cell subsets defined by HES4/Δ133p53 associates with markers of poor clinical outcome.,Does the NDIM signature of HES4/Δ133p53-defined T-ALL subsets associate with markers of poor clinical outcome?,Yes,Yes,

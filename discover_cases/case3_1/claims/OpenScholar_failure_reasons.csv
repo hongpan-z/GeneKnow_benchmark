@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,EBF1 and PAX5 form an EBF1:PAX5:MYC regulatory loop that controls normal and malignant B-cell development.,[1],Idk,overstated,The passage suggests a possible role in malignant development but does not establish the claimed loop’s control of normal and malignant development.
+7,PAX5 alters the acetylation status of Pax5.,[4],Idk,wrong_fact,"The claim attributes the acetylation change to Pax5 itself, which the passage does not say."
+21,PAX5 is essential for B cell lineage maintenance.,[4];[5];[6],Idk,overstated,"The passage supports a role in lineage commitment, not the broader claim of essential lineage maintenance."
+25,PAX5 interacts with transcription factors including EBF1 and EBF2 to regulate B cell development and function.,[1];[8],Idk,overstated,The passage discusses EBF1 but does not support the additional claim about EBF2.
+28,PAX5 interacts with transcription factors including THY28 and MYH9 to regulate B cell-specific expression.,[5];[6],Idk,wrong_fact,The passage does not support the claimed interactions between PAX5 and THY28 or MYH9.

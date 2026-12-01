@@ -1,0 +1,27 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"In NSCLC, PD-L1 can support immune escape through PD-1-mediated suppression of CD8+ T-cell activity.",[1],Can PD-L1 support immune escape in NSCLC through PD-1-mediated suppression of CD8+ T-cell activity?,Yes,Yes,
+2,One mechanistic study found that tumor-cell-intrinsic PD-L1 activated Jak2/Stat3.,[2],Did a mechanistic study find that tumor-cell-intrinsic PD-L1 activated Jak2/Stat3?,Yes,Yes,
+3,One mechanistic study found that tumor-cell-intrinsic PD-L1 activated an IL-6/MDSC immunosuppressive program.,[2],Did a mechanistic study find that tumor-cell-intrinsic PD-L1 activated an IL-6/MDSC immunosuppressive program?,Yes,Yes,
+4,The mechanistic study of tumor-cell-intrinsic PD-L1 reported patient-cohort associations and perturbation evidence in experimental models.,[2],Did the mechanistic study report patient-cohort associations and perturbation evidence in experimental models?,Yes,Yes,
+5,A preclinical study linked exosomal PD-L1 to immune suppression.,[1],Did a preclinical study link exosomal PD-L1 to immune suppression?,Yes,Yes,
+6,A preclinical study showed that LAMTOR1-driven lysosomal degradation reduced exosomal PD-L1 in lung tumor models.,[1],Did a preclinical study show that LAMTOR1-driven lysosomal degradation reduced exosomal PD-L1 in lung tumor models?,Yes,Yes,
+7,A preclinical study showed that LAMTOR1-driven lysosomal degradation improved anti-PD-1 activity in lung tumor models.,[1],Did a preclinical study show that LAMTOR1-driven lysosomal degradation improved anti-PD-1 activity in lung tumor models?,Yes,Yes,
+8,Patient efficacy of LAMTOR1-driven lysosomal degradation is not established.,[1],Is the patient efficacy of LAMTOR1-driven lysosomal degradation not established?,Yes,Yes,
+9,PD-L1 staining varies by NSCLC histology.,[3],Does PD-L1 staining vary by NSCLC histology?,Yes,Yes,
+10,PD-L1 staining varies by NSCLC adenocarcinoma subtype.,[3],Does PD-L1 staining vary by NSCLC adenocarcinoma subtype?,Yes,Yes,
+11,Prognostic evidence concerning PD-L1 staining in NSCLC is limited.,[3],Is prognostic evidence concerning PD-L1 staining in NSCLC limited?,Yes,Yes,
+12,Prognostic evidence concerning PD-L1 staining in NSCLC is affected by small cohorts and assay or scoring differences.,[3],Is prognostic evidence concerning PD-L1 staining in NSCLC affected by small cohorts and assay or scoring differences?,Yes,Yes,
+13,A meta-analysis of resectable-disease trials found immunotherapy benefits across PD-L1 expression strata.,[4],Did a meta-analysis of resectable-disease trials find immunotherapy benefits across PD-L1 expression strata?,Yes,Yes,
+14,A meta-analysis of resectable-disease trials found generally larger immunotherapy effects at higher PD-L1 expression.,[4],Did a meta-analysis of resectable-disease trials find generally larger immunotherapy effects at higher PD-L1 expression?,Yes,Yes,
+15,A meta-analysis of resectable-disease trials found uncertain overall-survival benefit from immunotherapy below 1% PD-L1 expression.,[4],Was the overall-survival benefit from immunotherapy uncertain below 1% PD-L1 expression in a meta-analysis of resectable-disease trials?,Yes,Yes,
+16,PD-L1 is informative for stratification rather than an exclusionary marker in resectable disease.,[4],Is PD-L1 informative for stratification rather than an exclusionary marker in resectable disease?,Yes,Yes,
+17,An exploratory 60-patient retrospective study suggested that tumor Akkermansia may refine outcomes within PD-L1-low disease.,[5];[6],Did an exploratory 60-patient retrospective study suggest tumor Akkermansia may refine outcomes within PD-L1-low disease?,Yes,Yes,
+18,The exploratory 60-patient retrospective study's finding that tumor Akkermansia may refine outcomes within PD-L1-low disease needs independent validation.,[5];[6],Does the finding that tumor Akkermansia may refine outcomes within PD-L1-low disease need independent validation?,Yes,Idk,"Further validation is warranted, but independence is not specified."
+19,A 2026 correction to the tumor Akkermansia study added omitted acknowledgements.,[5];[6],Did a 2026 correction to the tumor Akkermansia study add omitted acknowledgements?,Yes,Idk,The passage does not describe what the correction changed.
+20,A 2026 correction states that the original tumor Akkermansia article was updated.,[5];[6],Does a 2026 correction state that the original tumor Akkermansia article was updated?,Yes,Idk,The passage notes a correction but does not quote its contents.
+21,Five eligible NSCLC full-text studies were reviewed.,,Were five eligible NSCLC full-text studies reviewed?,Yes,,
+22,The full text of a correction notice was reviewed.,,Was the full text of a correction notice reviewed?,Yes,,
+23,"The evidence combines a single-center surgical expression cohort, a retrospective biomarker cohort, preclinical mechanism studies, and a meta-analysis.",,"Does the evidence combine a single-center surgical expression cohort, a retrospective biomarker cohort, preclinical mechanism studies, and a meta-analysis?",Yes,,
+24,The treatment settings included in the meta-analysis vary.,,Do the treatment settings included in the meta-analysis vary?,Yes,,
+25,The PD-L1 cutoffs included in the meta-analysis vary.,,Do the PD-L1 cutoffs included in the meta-analysis vary?,Yes,,
+26,The mechanistic interventions reviewed are not established patient therapies.,,Are the mechanistic interventions reviewed not established patient therapies?,Yes,,

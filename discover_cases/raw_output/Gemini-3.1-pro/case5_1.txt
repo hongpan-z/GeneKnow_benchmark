@@ -1,0 +1,21 @@
+MYOD1 (Myogenic differentiation 1) serves as a master regulatory transcription factor essential for driving myoblast differentiation and mature muscle fiber formation. During myogenesis, MYOD1 activates the expression of crucial muscle-specific genes, including myogenin (MYOG), myosin heavy chain 2 (MYH2), and dystrophin (DMD), which collectively execute the structural and functional muscle differentiation program. The forced expression of MYOD1 is sufficient to induce myogenic conversion in non-muscle cells, redirecting them to form multinucleated myotubes. Beyond embryogenesis and initial cellular differentiation, MYOD1 continues to exert functional roles in adult skeletal muscle tissue. Specifically, MYOD1 regulates the amplitude of the molecular circadian clock and acts as a critical co-factor for downstream circadian gene expression within mature muscle cells. Additionally, it cooperates with alternative NF-κB signaling pathways to regulate skeletal muscle oxidative metabolism and mitochondrial biogenesis. Thus, the functional relationship between MYOD1 and muscle cells spans from initiating lineage-specific cellular differentiation to maintaining homeostatic metabolic and circadian functions in mature fibers.
+
+**References**
+
+Akizawa, Y., Kanno, H., Kawamichi, Y., Matsuda, Y., Ohta, H., Fujii, H., Matsui, H., & Saito, K. (2013). Enhanced expression of myogenic differentiation factors and skeletal muscle proteins in human amnion-derived cells via the forced expression of MYOD1. *Brain and Development*, *35*, 349–355. [https://doi.org/10.1016/j.braindev.2012.05.012](https://doi.org/10.1016/j.braindev.2012.05.012)
+Cited by: 29
+
+Edmondson, D. G., & Olson, E. N. (1989). A gene with homology to the myc similarity region of MyoD1 is expressed during myogenesis and is sufficient to activate the muscle differentiation program. *Genes & Development*, *3*(5), 628–640. [https://doi.org/10.1101/gad.3.5.628](https://doi.org/10.1101/gad.3.5.628)
+Cited by: 1114
+
+Hodge, B. A., Zhang, X., Gutierrez-Monreal, M. A., Cao, Y., Hammers, D. W., Yao, Z., Wolff, C. A., Du, P., Kemler, D., Judge, A. R., & Esser, K. A. (2019). MYOD1 functions as a clock amplifier as well as a critical co-factor for downstream circadian gene expression in muscle. *eLife*, *8*. [https://doi.org/10.7554/elife.43017](https://doi.org/10.7554/elife.43017)
+Cited by: 93
+
+Shintaku, J., Peterson, J. M., Talbert, E. E., Gu, J.-M., Ladner, K. J., Williams, D. R., Mousavi, K., Wang, R., Sartorelli, V., & Guttridge, D. C. (2016). MyoD Regulates Skeletal Muscle Oxidative Metabolism Cooperatively with Alternative NF-κB. *Cell Reports*, *17*(2), 514–526. [https://doi.org/10.1016/j.celrep.2016.09.010](https://doi.org/10.1016/j.celrep.2016.09.010)
+Cited by: 127
+
+Wardle, F. C. (2019). Master control: transcriptional regulation of mammalian Myod. *Journal of Muscle Research and Cell Motility*, *40*(2), 211–226. [https://doi.org/10.1007/s10974-019-09538-6](https://doi.org/10.1007/s10974-019-09538-6)
+Cited by: 84
+
+Zhou, D., Wang, Y., Yang, R., Wang, F., Zhao, Z., Wang, X., Xie, L., Tian, X., Wang, G., Li, B., & Gong, Y. (2022). The MyoD1 Promoted Muscle Differentiation and Generation by Activating CCND2 in Guanling Cattle. *Animals*, *12*(19), 2571. [https://doi.org/10.3390/ani12192571](https://doi.org/10.3390/ani12192571)
+Cited by: 29

@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,Estrogen receptor α is a transcription factor central to hormone receptor-positive breast cancer.,[1],Idk,ambiguous_or_inconclusive,The paper refers to ESR1 as a transcription factor but does not clearly characterize the protein itself that way.

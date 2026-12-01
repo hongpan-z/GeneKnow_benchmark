@@ -1,0 +1,14 @@
+# NKX2-1 function in alveolar type 2 cells
+
+## Synopsis
+
+NKX2-1 is a lung lineage transcription factor with both AT2 and AT1 functions, and in adult mouse alveolar epithelial progenitors it is required to maintain the progenitor/AT2 program: Nkx2-1 deletion reduces Sftpc and drives a proliferative Krt8-positive stressed transitional state. [1] During embryonic AT2 differentiation, NKX2-1 occupies active regulatory regions near surfactant and other AT2 signature genes alongside PRDM3/16, consistent with chromatin cofactors helping sustain NKX2-1-dependent differentiation and surfactant homeostasis. [2] In alveolar epithelial cell models, NKX2.1 activates SFTPC transcription, while FOXO1 can inhibit NKX2.1 binding and promoter activity, showing that its effect depends on cell state and interacting factors. [3] Evidence spans embryonic mouse lung, adult mouse AEPs, and in vitro rat or cell-line assays; findings support a central role in AT2 identity and function but do not imply NKX2-1 is AT2-exclusive, since it also regulates AT1 programs. Five relevant full-text papers were reviewed; search was PubMed relevance-ranked and is not exhaustive.
+
+## References
+
+[1] Toth A, Kannan P, Snowball J, Kofron M, Wayman JA, Bridges JP, Miraldi ER, Swarr D, Zacharias WJ (2023). [Alveolar epithelial progenitor cells require Nkx2-1 to maintain progenitor-specific epigenomic state during lung homeostasis and regeneration.](https://pubmed.ncbi.nlm.nih.gov/38114516/). Nature communications. https://doi.org/10.1038/s41467-023-44184-0
+
+[2] He H, Bell SM, Davis AK, Zhao S, Sridharan A, Na CL, Guo M, Xu Y, Snowball J, Swarr DT, Zacharias WJ, Whitsett JA (2024). [PRDM3/16 regulate chromatin accessibility required for NKX2-1 mediated alveolar epithelial differentiation and function.](https://pubmed.ncbi.nlm.nih.gov/39284798/). Nature communications. https://doi.org/10.1038/s41467-024-52154-3
+
+[3] Zhong Q, Liu Y, Correa MR, Marconett CN, Minoo P, Li C, Ann DK, Zhou B, Borok Z (2022). [FOXO1 Couples KGF and PI-3K/AKT Signaling to NKX2.1-Regulated Differentiation of Alveolar Epithelial Cells.](https://pubmed.ncbi.nlm.nih.gov/35406686/). Cells. https://doi.org/10.3390/cells11071122
+

@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,OLIG2 is involved in oligodendrocyte differentiation.,"(Lu et al., 2002)",Idk,ambiguous_or_inconclusive,The passage does not establish a specific role for OLIG2 in differentiation.
+4,OLIG2 is involved in oligodendrocyte maturation.,"(Lu et al., 2002)",Idk,wrong_fact,"The passage attributes the maturation role to OLIG1, not OLIG2."

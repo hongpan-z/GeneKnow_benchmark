@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,"The functional relationship between the forkhead box transcription factor FOXR2 and neuroblastoma conceptually aligns with broader networks like those in the ""Gene-context relationship"" file.","(Schmitt-Hoffner et al., 2021)",Idk,evidence_absent,The cited paper does not describe or provide evidence about the Gene-context relationship file.
+5,The FOXR2 protein directly binds to the MYCN protein.,"(Schmitt-Hoffner et al., 2021)",Idk,overstated,"FOXR2–MYCN binding is reported, but direct binding without intermediaries is not established."
+8,FOXR2 binding to and stabilizing MYCN ultimately drives tumor progression.,"(Schmitt-Hoffner et al., 2021)",Idk,overstated,The paper does not establish that MYCN stabilization directly drives tumor progression.
+9,FOXR2 binding to and stabilizing MYCN ultimately suppresses cell death.,"(Schmitt-Hoffner et al., 2021)",Idk,overstated,"FOXR2 knockdown increases cell death, but the role of MYCN stabilization in suppressing death is not established."
+11,"In CNS neuroblastoma with FOXR2 activation, FOXR2 specifically targets LHX6+/DLX+ neural lineages.","(Jessa et al., 2024)",Idk,overstated,The evidence does not establish that FOXR2 specifically targets these neural lineages.
+12,"In CNS neuroblastoma with FOXR2 activation, FOXR2 specifically transforms LHX6+/DLX+ neural lineages.","(Jessa et al., 2024)",Idk,ambiguous_or_inconclusive,"The paper discusses these lineages, but the exact cell of transformation was not determined."

@@ -1,0 +1,59 @@
+### **Synopsis**
+
+OLIG2 (oligodendrocyte transcription factor 2) is a basic helix–loop–helix transcription factor that regulates oligodendrocyte specification, differentiation, and myelination. Targeted gene disruption in mice demonstrated that Olig2 is required for oligodendrocyte specification in the developing spinal cord (Lu et al., 2002).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Experimental overexpression of Olig2 in embryonic chicken spinal cords induced Sox10 and Nkx2.2 expression and premature oligodendrocyte differentiation (Liu et al., 2007).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In oligodendrocyte precursor cells (OPCs), OLIG2 directly binds and activates the conserved U2 enhancer of Sox10, which is inactive in mature oligodendrocytes (Küspert et al., 2011).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Genome-wide chromatin analyses demonstrated that OLIG2 directs the chromatin remodeler SMARCA4/BRG1 to oligodendrocyte-specific enhancers, facilitating transcriptional programs associated with differentiation (Yu et al., 2013).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Conditional deletion of Olig2 in mouse OPCs impaired differentiation and caused hypomyelination; however, deletion in immature oligodendrocytes was reported to accelerate maturation and remyelination (Mei et al., 2013).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In contrast, subsequent experiments using multiple conditional knockout mouse lines demonstrated that Olig2 deletion impaired immature oligodendrocyte maturation and myelination. This study also found that Olig2 was dispensable for myelin maintenance in mature oligodendrocytes but necessary for efficient remyelination following experimental demyelination (Wang et al., 2022).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Thus, experimental findings concerning OLIG2’s function during immature oligodendrocyte maturation remain conflicting (Mei et al., 2013; Wang et al., 2022).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed+1
+
+
+
+### **References (APA 7th edition)**
+
+Küspert, M., Hammer, A., Bösl, M. R., & Wegner, M. (2011). Olig2 regulates Sox10 expression in oligodendrocyte precursors through an evolutionary conserved distal enhancer. *Nucleic Acids Research, 39*(4), 1280–1293. [https://doi.org/10.1093/nar/gkq951](https://doi.org/10.1093/nar/gkq951?utm_source=chatgpt.com)
+
+Liu, Z., Hu, X., Cai, J., Liu, B., Peng, X., Wegner, M., & Qiu, M. (2007). Induction of oligodendrocyte differentiation by Olig2 and Sox10: Evidence for reciprocal interactions and dosage-dependent mechanisms. *Developmental Biology, 302*(2), 683–693. [https://doi.org/10.1016/j.ydbio.2006.10.007](https://doi.org/10.1016/j.ydbio.2006.10.007?utm_source=chatgpt.com)
+
+Lu, Q. R., Sun, T., Zhu, Z., Ma, N., Garcia, M., Stiles, C. D., & Rowitch, D. H. (2002). Common developmental requirement for Olig function indicates a motor neuron/oligodendrocyte connection. *Cell, 109*(1), 75–86. [https://doi.org/10.1016/S0092-8674(02)00678-5](https://doi.org/10.1016/S0092-8674\(02\)00678-5?utm_source=chatgpt.com)
+
+Mei, F., Wang, H., Liu, S., Niu, J., Wang, L., He, Y., Etxeberria, A., Chan, J. R., & Xiao, L. (2013). Stage-specific deletion of Olig2 conveys opposing functions on differentiation and maturation of oligodendrocytes. *The Journal of Neuroscience, 33*(19), 8454–8462. [https://doi.org/10.1523/JNEUROSCI.2453-12.2013](https://doi.org/10.1523/JNEUROSCI.2453-12.2013?utm_source=chatgpt.com)
+
+Wang, J., Yang, L., Jiang, M., Zhao, C., Liu, X., Berry, K., Waisman, A., Langseth, A. J., Novitch, B. G., Bergles, D. E., Nishiyama, A., & Lu, Q. R. (2022). Olig2 ablation in immature oligodendrocytes does not enhance CNS myelination and remyelination. *The Journal of Neuroscience, 42*(45), 8542–8555. [https://doi.org/10.1523/JNEUROSCI.0237-22.2022](https://doi.org/10.1523/JNEUROSCI.0237-22.2022?utm_source=chatgpt.com)
+
+Yu, Y., Chen, Y., Kim, B., Wang, H., Zhao, C., He, X., Liu, L., Liu, W., Wu, L. M. N., Mao, M., Chan, J. R., Wu, J., & Lu, Q. R. (2013). Olig2 targets chromatin remodelers to enhancers to initiate oligodendrocyte differentiation. *Cell, 152*(1–2), 248–261. [https://doi.org/10.1016/j.cell.2012.12.006](https://doi.org/10.1016/j.cell.2012.12.006?utm_source=chatgpt.com)

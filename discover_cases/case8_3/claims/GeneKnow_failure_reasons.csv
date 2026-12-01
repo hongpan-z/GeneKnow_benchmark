@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+7,PI3K–Akt enhances RUNX2 transcription.,[1],Idk,wrong_fact,"The paper describes enhanced RUNX2-dependent transcription, not increased transcription of RUNX2 itself."

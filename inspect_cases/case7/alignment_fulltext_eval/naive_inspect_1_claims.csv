@@ -1,0 +1,19 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,"In embryonic/perinatal mouse lung, NKX2-1 is required for induction of the AT2 cell transcriptional program prior to birth.",Is NKX2-1 required to induce the AT2 cell transcriptional program before birth in mouse lung?,Yes,Yes,
+2,"Prior to birth, the AT2 cell transcriptional program in embryonic/perinatal mouse lung produces surfactant lipids.",Does the AT2 cell transcriptional program produce surfactant lipids before birth in mouse lung?,Yes,Yes,
+3,"Prior to birth, the AT2 cell transcriptional program in embryonic/perinatal mouse lung produces surfactant proteins.",Does the AT2 cell transcriptional program produce surfactant proteins before birth in mouse lung?,Yes,Yes,
+4,"Prior to birth, the AT2 cell transcriptional program in embryonic/perinatal mouse lung produces innate defense proteins.",Does the AT2 cell transcriptional program produce innate defense proteins before birth in mouse lung?,Yes,Yes,
+5,"In embryonic/perinatal mouse lung, NKX2-1 binds cis-regulatory elements.",Does NKX2-1 bind cis-regulatory elements in embryonic or perinatal mouse lung?,Yes,Yes,
+6,"In embryonic/perinatal mouse lung, NKX2-1 functions with other transcription factors.",Does NKX2-1 function with other transcription factors in embryonic or perinatal mouse lung?,Yes,Yes,
+7,"In embryonic/perinatal mouse lung, PRDM3 and PRDM16 co-bind many NKX2-1-occupied, H3K4me3-marked regulatory regions.","Do PRDM3/16 co-bind many NKX2-1-occupied, H3K4me3-marked regulatory regions in embryonic or perinatal mouse lung?",Yes,Yes,
+8,"In embryonic/perinatal mouse lung, PRDM3 and PRDM16 co-precipitate with NKX2-1.",Do PRDM3/16 co-precipitate with NKX2-1 in embryonic or perinatal mouse lung?,Yes,Idk,"Only PRDM16, not PRDM3, is reported to co-precipitate with NKX2-1."
+9,"In embryonic/perinatal mouse lung, PRDM3 and PRDM16 regulate chromatin accessibility at NKX2-1 transcriptional targets.",Do PRDM3/16 regulate chromatin accessibility at NKX2-1 transcriptional targets in embryonic or perinatal mouse lung?,Yes,Yes,
+10,PRDM3/16-mediated epigenomic modulation of NKX2-1 activity is required for perinatal AT2 cell differentiation in mouse lung.,Is PRDM3/16-mediated epigenomic modulation of NKX2-1 activity required for perinatal AT2 cell differentiation in mouse lung?,Yes,Yes,
+11,PRDM3/16-mediated epigenomic modulation of NKX2-1 activity is required for perinatal surfactant homeostasis in mouse lung.,Is PRDM3/16-mediated epigenomic modulation of NKX2-1 activity required for perinatal surfactant homeostasis in mouse lung?,Yes,Yes,
+12,Combined deletion of Prdm3/16 alters chromatin accessibility at NKX2-1 targets in mouse lung.,Does combined Prdm3/16 deletion alter chromatin accessibility at NKX2-1 targets in mouse lung?,Yes,Yes,
+13,Combined deletion of Prdm3/16 alters H3K4me3 at NKX2-1 targets in mouse lung.,Does combined Prdm3/16 deletion alter H3K4me3 at NKX2-1 targets in mouse lung?,Yes,Yes,
+14,Combined deletion of Prdm3/16 prevents AT2 maturation in mouse lung.,Does combined Prdm3/16 deletion prevent AT2 maturation in mouse lung?,Yes,Yes,
+15,Combined deletion of Prdm3/16 reduces surfactant gene expression in mouse lung.,Does combined Prdm3/16 deletion reduce surfactant gene expression in mouse lung?,Yes,Yes,
+16,Combined deletion of Prdm3/16 causes loss of lamellar bodies in mouse lung.,Does combined Prdm3/16 deletion cause loss of lamellar bodies in mouse lung?,Yes,Yes,
+17,Combined deletion of Prdm3/16 causes AT2-to-AT1 lineage infidelity in mouse lung.,Does combined Prdm3/16 deletion cause AT2-to-AT1 lineage infidelity in mouse lung?,Yes,Yes,
+18,Combined deletion of Prdm3/16 results in perinatal respiratory failure in mice.,Does combined Prdm3/16 deletion cause perinatal respiratory failure in mice?,Yes,Idk,"The deaths were consistent with respiratory failure, but its cause was not established."

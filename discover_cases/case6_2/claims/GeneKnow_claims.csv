@@ -1,0 +1,12 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NEUROD1 is a neuronal transcription factor.,[1];[2],Is NEUROD1 a neuronal transcription factor?,Yes,Yes,
+2,"Activation of NEUROD1, among other neuron-specific transcription factors, is important for transforming somatic cells into neurons.",[1],Is NEUROD1 activation important for transforming somatic cells into neurons?,Yes,Yes,
+3,Activation of NEUROD1 leads to downstream gene transcription.,[1],Does NEUROD1 activation lead to downstream gene transcription?,Yes,Yes,
+4,Activation of NEUROD1 ultimately leads to neuronal transformation.,[1],Can NEUROD1 activation ultimately lead to neuronal transformation?,Yes,Yes,
+5,"NEUROD1 expression was associated with reporter-positive neurons traced to endogenous neurons, not astrocytes.",[3],Was NEUROD1 expression associated with reporter-positive neurons traced to endogenous neurons rather than astrocytes?,Yes,Yes,
+6,Neurogenically inactive NEUROD1 mutants also produced the reporter-positive signal.,[3],Did neurogenically inactive NEUROD1 mutants also produce the reporter-positive signal?,Yes,Yes,
+7,The reporter-positive signal produced by neurogenically inactive NEUROD1 mutants suggests altered hGFAP-promoter specificity rather than astrocyte-to-neuron conversion.,[3],Does the signal from neurogenically inactive NEUROD1 mutants suggest altered hGFAP-promoter specificity rather than astrocyte-to-neuron conversion?,Yes,Yes,
+8,NEUROD1 is expressed in developing sensory neurons.,[4],Is NEUROD1 expressed in developing sensory neurons?,Yes,Yes,
+9,"In mice, Neurod1-lineage neurons innervate pulmonary neuroendocrine bodies.",[4],Do Neurod1-lineage neurons innervate pulmonary neuroendocrine bodies in mice?,Yes,Yes,
+10,"In mice, the cell bodies of Neurod1-lineage neurons that innervate pulmonary neuroendocrine bodies are expected to lie in sensory ganglia outside the lung.",[4],Are the cell bodies of these neurons expected to lie in sensory ganglia outside the lung?,Yes,Idk,The passage does not specify where these neurons’ cell bodies lie.
+11,"SMARCA4 ChIP-seq peaks were enriched for motifs from neuronal transcription factors, including NEUROD1.",[2],"Were SMARCA4 ChIP-seq peaks enriched for motifs from neuronal transcription factors, including NEUROD1?",Yes,Yes,

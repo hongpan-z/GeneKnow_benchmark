@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,The transcription factor FOXP3 serves as the master lineage-defining regulator for the development of CD4+ regulatory T cells (Tregs).,"(Hori et al., 2003)",Idk,overstated,The paper suggests FOXP3 may regulate Treg development but does not establish it as the master lineage-defining regulator.
+2,FOXP3 serves as the master lineage-defining regulator for the suppressive function of CD4+ regulatory T cells (Tregs).,"(Hori et al., 2003)",Idk,overstated,"The paper supports FOXP3 inducing suppressive activity, but does not establish its status as the master regulator."
+4,FOXP3 has an indispensable role in establishing initial immune tolerance.,"(Hori et al., 2003)",Idk,overstated,The paper does not establish the stronger claim that FOXP3 is indispensable for establishing initial immune tolerance.

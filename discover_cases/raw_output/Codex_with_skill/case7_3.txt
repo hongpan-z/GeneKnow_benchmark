@@ -1,0 +1,12 @@
+# NKX2-1 in alveolar type 2 cells
+
+## Synopsis
+
+NKX2-1 participates in lung epithelial lineage specification and differentiation, including the development of surfactant-producing AT2 cells; in adult mouse alveolar epithelial progenitors, a subset of AT2 cells, conditional Nkx2-1 loss removes AT2 markers and drives a proliferative Krt8-positive stressed state, indicating a continuing role in maintaining progenitor identity. [1, 2] Developmental chromatin studies further place PRDM3/16 alongside NKX2-1 at regulatory regions supporting AT2 fate and surfactant expression, consistent with NKX2-1 acting in a cofactor-dependent transcriptional network rather than alone. [2] Discovery searched three literal PubMed queries (up to 25 records each). Two distinct relevant full-text studies were inspected; the default target of five was not met because additional selected PMC full-text fetches repeatedly failed technically (PMC S3 403 and Europe PMC HTTP 500). Conclusions therefore emphasize mouse models and do not establish the full human mechanism.
+
+## References
+
+[1] Toth A, Kannan P, Snowball J, Kofron M, Wayman JA, Bridges JP, Miraldi ER, Swarr D, Zacharias WJ (2023). [Alveolar epithelial progenitor cells require Nkx2-1 to maintain progenitor-specific epigenomic state during lung homeostasis and regeneration.](https://pubmed.ncbi.nlm.nih.gov/38114516/). Nature communications. https://doi.org/10.1038/s41467-023-44184-0
+
+[2] He H, Bell SM, Davis AK, Zhao S, Sridharan A, Na CL, Guo M, Xu Y, Snowball J, Swarr DT, Zacharias WJ, Whitsett JA (2024). [PRDM3/16 regulate chromatin accessibility required for NKX2-1 mediated alveolar epithelial differentiation and function.](https://pubmed.ncbi.nlm.nih.gov/39284798/). Nature communications. https://doi.org/10.1038/s41467-024-52154-3
+

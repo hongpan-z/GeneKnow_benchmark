@@ -1,0 +1,8 @@
+id,claim,question,claim_answer,category
+1,"The PAX3-FOXO1 activation domain recruits CBP/p300, with a cysteine contributing to the interaction.",Does the PAX3-FOXO1 activation domain recruit CBP/p300 in fusion-positive rhabdomyosarcoma?,Yes,mechanism
+2,CBP/p300 co-regulates the majority of PAX3-FOXO1 target genes.,Does CBP/p300 regulate PAX3-FOXO1 target-gene expression in fusion-positive rhabdomyosarcoma?,Yes,role
+3,CBP/p300 activity supports RNA polymerase II connectivity between PAX3-FOXO1-bound enhancers and target promoters.,Does the PAX3-FOXO1–CBP/p300 axis support RNA polymerase connectivity between enhancers and target promoters in fusion-positive rhabdomyosarcoma?,Yes,mechanism
+4,Mutation of a critical activation-domain cysteine induces myogenic differentiation in fusion-positive rhabdomyosarcoma cells.,Does mutating an activation-domain cysteine of PAX3-FOXO1 promote myogenic differentiation in fusion-positive rhabdomyosarcoma?,Yes,outcome
+5,Interference with the critical activation-domain cysteine impairs proliferation of fusion-positive rhabdomyosarcoma cells.,Does mutating an activation-domain cysteine of PAX3-FOXO1 impair proliferation in fusion-positive rhabdomyosarcoma?,Yes,outcome
+6,CBP/p300 degradation selectively suppresses the PAX3-FOXO1 gene-expression program in primary fusion-positive rhabdomyosarcoma models.,Does CBP/p300 degradation suppress the PAX3-FOXO1 gene-expression program in fusion-positive rhabdomyosarcoma?,Yes,outcome
+7,PAX3-FOXO1 mutation or degradation reduces FOXF1 and NFY expression.,Does PAX3-FOXO1 mutation or degradation reduce FOXF1 and NFY expression?,Yes,mechanism

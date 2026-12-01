@@ -1,0 +1,45 @@
+Programmed cell death protein 1 (PD-1), encoded by *PDCD1*, regulates antitumor immune responses in melanoma. In patients with advanced melanoma, NY-ESO-1-specific CD8? T cells exhibited elevated PD-1 expression, and experimental blockade of PD-1/PD-L1 signaling during prolonged antigen stimulation increased the numbers of proliferating and cytokine-producing antigen-specific T cells (Fourcade et al., 2009).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://academic.oup.com\&sz=32)
+
+OUP Academic
+
+&#x20;Additionally, CD8? T cells coexpressing PD-1 and TIM-3 produced less interferon-?, tumor necrosis factor, and interleukin-2 than cells expressing PD-1 alone or neither receptor (Fourcade et al., 2010).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In metastatic melanoma patients receiving pembrolizumab, treatment responders exhibited greater pretreatment CD8? T-cell infiltration at tumor margins, while intratumoral CD8? T-cell proliferation correlated with tumor regression during treatment (Tumeh et al., 2014).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Kleffel et al. (2015) identified PD-1-expressing melanoma cell subpopulations in human and mouse tumors and demonstrated that melanoma-cell-specific PD-1 inhibition reduced tumor growth in mouse models, independently of adaptive immunity, with experimental evidence implicating mTOR signaling.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Clinically, a randomized phase III trial involving 418 previously untreated patients with metastatic melanoma lacking BRAF mutations demonstrated that nivolumab, a PD-1-blocking antibody, improved one-year overall survival (72.9% versus 42.1%) and objective response rates (40.0% versus 13.9%) compared with dacarbazine (Robert et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;These studies do not directly establish the contribution of melanoma-cell-intrinsic PD-1 inhibition to clinical treatment responses in humans.
+
+
+
+### **References (APA 7th edition)**
+
+Fourcade, J., Kudela, P., Sun, Z., Shen, H., Land, S. R., Lenzner, D., Guillaume, P., Luescher, I. F., Sander, C., Ferrone, S., Kirkwood, J. M., & Zarour, H. M. (2009). PD-1 is a regulator of NY-ESO-1-specific CD8? T cell expansion in melanoma patients. *The Journal of Immunology, 182*(9), 5240–5249. [https://doi.org/10.4049/jimmunol.0803245](https://doi.org/10.4049/jimmunol.0803245?utm_source=chatgpt.com)
+
+Fourcade, J., Sun, Z., Benallaoua, M., Guillaume, P., Luescher, I. F., Sander, C., Kirkwood, J. M., Kuchroo, V., & Zarour, H. M. (2010). Upregulation of Tim-3 and PD-1 expression is associated with tumor antigen–specific CD8? T cell dysfunction in melanoma patients. *Journal of Experimental Medicine, 207*(10), 2175–2186. [https://doi.org/10.1084/jem.20100637](https://doi.org/10.1084/jem.20100637?utm_source=chatgpt.com)
+
+Kleffel, S., Posch, C., Barthel, S. R., Mueller, H., Schlapbach, C., Guenova, E., Elco, C. P., Lee, N., Juneja, V. R., Zhan, Q., Lian, C. G., Thomi, R., Hoetzenecker, W., Cozzio, A., Dummer, R., Mihm, M. C., Jr., Flaherty, K. T., Frank, M. H., Murphy, G. F., . . . Schatton, T. (2015). Melanoma cell-intrinsic PD-1 receptor functions promote tumor growth. *Cell, 162*(6), 1242–1256. [https://doi.org/10.1016/j.cell.2015.08.052](https://doi.org/10.1016/j.cell.2015.08.052?utm_source=chatgpt.com)
+
+Robert, C., Long, G. V., Brady, B., Dutriaux, C., Maio, M., Mortier, L., Hassel, J. C., Rutkowski, P., McNeil, C., Kalinka-Warzocha, E., Savage, K. J., Hernberg, M. M., Lebbé, C., Charles, J., Mihalcioiu, C., Chiarion-Sileni, V., Mauch, C., Cognetti, F., Arance, A., . . . Ascierto, P. A. (2015). Nivolumab in previously untreated melanoma without BRAF mutation. *The New England Journal of Medicine, 372*(4), 320–330. [https://doi.org/10.1056/NEJMoa1412082](https://doi.org/10.1056/NEJMoa1412082?utm_source=chatgpt.com)
+
+Tumeh, P. C., Harview, C. L., Yearley, J. H., Shintaku, I. P., Taylor, E. J. M., Robert, L., Chmielowski, B., Spasic, M., Henry, G., Ciobanu, V., West, A. N., Carmona, M., Kivork, C., Seja, E., Cherry, G., Gutierrez, A. J., Grogan, T. R., Mateus, C., Tomasic, G., . . . Ribas, A. (2014). PD-1 blockade induces responses by inhibiting adaptive immune resistance. *Nature, 515*(7528), 568–571. [https://doi.org/10.1038/nature13954](https://doi.org/10.1038/nature13954?utm_source=chatgpt.com)

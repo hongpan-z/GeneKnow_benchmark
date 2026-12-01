@@ -1,0 +1,41 @@
+### **Synopsis**
+
+Transcription factor 7-like 2 (*TCF7L2*) is associated with susceptibility to type 2 diabetes mellitus (T2DM) and experimentally regulates pancreatic β-cell function. In a genetic association study involving 8,310 individuals, the rs7903146 T allele was associated with increased T2DM risk (odds ratio = 1.40), while nondiabetic individuals homozygous for the risk allele exhibited approximately 50% lower insulin responses to glucose than noncarriers (Saxena et al., 2006).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.broadinstitute.org\&sz=32)
+
+Broad Institute
+
+&#x20;In human pancreatic islets, rs7903146 lies within an accessible chromatin region, with the T allele exhibiting greater chromatin accessibility and stronger enhancer activity in pancreatic β-cell lines than the C allele (Gaulton et al., 2010).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed+1
+
+&#x20;Experimental silencing of *TCF7L2* in rodent islets and β-cell lines reduced glucose-stimulated insulin secretion, decreased Munc18-1 and ZnT8 expression, and impaired insulin granule fusion (da Silva Xavier et al., 2009).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Furthermore, a study of 120 individuals without diabetes demonstrated that rs7903146 TT homozygotes exhibited modestly impaired β-cell responsiveness and reduced glucagon suppression following an oral glucose challenge (Shah et al., 2016).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;These studies directly establish genetic associations and experimentally measured effects on regulatory activity and pancreatic endocrine function; however, they do not establish that the rs7903146 risk allele alone is sufficient to cause T2DM in humans.
+
+
+
+### **References (APA 7th edition)**
+
+da Silva Xavier, G., Loder, M. K., McDonald, A., Tarasov, A. I., Carzaniga, R., Kronenberger, K., Barg, S., & Rutter, G. A. (2009). TCF7L2 regulates late events in insulin secretion from pancreatic islet beta-cells. *Diabetes, 58*(4), 894–905. [https://doi.org/10.2337/db08-1187](https://doi.org/10.2337/db08-1187?utm_source=chatgpt.com)
+
+Gaulton, K. J., Nammo, T., Pasquali, L., Simon, J. M., Giresi, P. G., Fogarty, M. P., Panhuis, T. M., Mieczkowski, P., Secchi, A., Bosco, D., Berney, T., Montanya, E., Mohlke, K. L., Lieb, J. D., & Ferrer, J. (2010). A map of open chromatin in human pancreatic islets. *Nature Genetics, 42*(3), 255–259. [https://doi.org/10.1038/ng.530](https://doi.org/10.1038/ng.530?utm_source=chatgpt.com)
+
+Saxena, R., Gianniny, L., Burtt, N. P., Lyssenko, V., Giuducci, C., Sjögren, M., Florez, J. C., Almgren, P., Isomaa, B., Orho-Melander, M., Lindblad, U., Daly, M. J., Tuomi, T., Hirschhorn, J. N., Ardlie, K. G., Groop, L. C., & Altshuler, D. (2006). Common single nucleotide polymorphisms in TCF7L2 are reproducibly associated with type 2 diabetes and reduce the insulin response to glucose in nondiabetic individuals. *Diabetes, 55*(10), 2890–2895. [https://doi.org/10.2337/db06-0381](https://doi.org/10.2337/db06-0381?utm_source=chatgpt.com)
+
+Shah, M., Varghese, R. T., Miles, J. M., Piccinini, F., Dalla Man, C., Cobelli, C., Bailey, K. R., Rizza, R. A., & Vella, A. (2016). TCF7L2 genotype and α-cell function in humans without diabetes. *Diabetes, 65*(2), 371–380. [https://doi.org/10.2337/db15-1233](https://doi.org/10.2337/db15-1233?utm_source=chatgpt.com)
+
+**Scope:** The synopsis is restricted to type 2 diabetes and original research articles. Findings from experimental models are not extrapolated to human disease causation.

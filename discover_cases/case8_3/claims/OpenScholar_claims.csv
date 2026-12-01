@@ -1,0 +1,62 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,RUNX2 plays a crucial role in regulating osteoblast differentiation.,[0],Does RUNX2 play a crucial role in regulating osteoblast differentiation?,Yes,Yes,
+2,RUNX2 plays a crucial role in regulating osteoblast function.,[0],Does RUNX2 play a crucial role in regulating osteoblast function?,Yes,Yes,
+3,RUNX2 is essential for the differentiation of mesenchymal stem cells into osteoblasts.,[0],Is RUNX2 essential for mesenchymal stem cells to differentiate into osteoblasts?,Yes,Yes,
+4,RUNX2 expression is required for the transdifferentiation of chondrocytes into osteoblasts.,[1],Is RUNX2 expression required for chondrocytes to transdifferentiate into osteoblasts?,Yes,Yes,
+5,"RUNX2 regulates the expression of bone matrix protein genes, including Col1a1, Spp1, Ibsp, Bglap2, and Fn1, in vitro.",[0];[8],"Does RUNX2 regulate expression of Col1a1, Spp1, Ibsp, Bglap2, and Fn1 in vitro?",Yes,Yes,
+6,RUNX2 is a molecular sensor of the osteoblast REDOX environment.,[3],Is RUNX2 a molecular sensor of the osteoblast REDOX environment?,Yes,Yes,
+7,RUNX2 mechanistically clarifies how ROS negatively impacts osteoblast differentiation and bone formation.,[3],Does RUNX2 mechanistically clarify how ROS negatively affects osteoblast differentiation and bone formation?,Yes,Yes,
+8,A CK2/HAUSP pathway is a key regulator of RUNX2 stability.,[5],Is the CK2/HAUSP pathway a key regulator of RUNX2 stability?,Yes,Yes,
+9,RUNX2 regulates osteogenic differentiation by mediating autophagy-related and osteoblast differentiation-related genes/proteins and the p38MAPK signaling pathway.,[4],"Does RUNX2 regulate osteogenic differentiation through autophagy-related genes, osteoblast-related genes, and p38MAPK signaling?",Yes,Idk,The passage proposes this mechanism but does not establish it.
+10,RUNX2 regulates autophagy by mediating autophagy-related and osteoblast differentiation-related genes/proteins and the p38MAPK signaling pathway.,[4],"Does RUNX2 regulate autophagy through autophagy-related genes, osteoblast-related genes, and p38MAPK signaling?",Yes,Idk,The passage proposes this mechanism but does not establish it.
+11,RUNX2 is required for the expression of the major bone matrix protein genes after commitment into osteoblasts in mice.,[8],Is RUNX2 required for major bone matrix protein gene expression after osteoblast commitment in mice?,Yes,Yes,
+12,RUNX2 is required for Tnfsf11 expression after commitment into osteoblasts in mice.,[8],Is RUNX2 required for Tnfsf11 expression after osteoblast commitment in mice?,Yes,Yes,
+13,RUNX2 regulates the BMP4 signaling pathway by inhibiting CHRDL1 transcription.,[2],Does RUNX2 regulate BMP4 signaling by inhibiting CHRDL1 transcription?,Yes,Yes,
+14,RUNX2 regulation of the BMP4 signaling pathway by inhibiting CHRDL1 transcription is essential for osteogenic differentiation.,[2],Is RUNX2 regulation of BMP4 signaling through CHRDL1 transcription inhibition essential for osteogenic differentiation?,Yes,Idk,The passage does not establish that this specific regulatory mechanism is essential.
+15,"Post-translational phosphorylation, acetylation, and ubiquitination of RUNX2 regulate RUNX2 activity in controlling bone homeostasis.",[7],"Do RUNX2 phosphorylation, acetylation, and ubiquitination regulate its activity in bone homeostasis?",Yes,Yes,
+16,The CK2/HAUSP pathway stabilizes RUNX2 by diverting RUNX2 away from ubiquitin-dependent proteasomal degradation.,[5],Does the CK2/HAUSP pathway stabilize RUNX2 by diverting it from ubiquitin-dependent proteasomal degradation?,Yes,Yes,
+17,Stabilization of RUNX2 by the CK2/HAUSP pathway is important for the commitment of SSCs to osteoprogenitors.,[5],Is CK2/HAUSP-mediated RUNX2 stabilization important for SSC commitment to osteoprogenitors?,Yes,Yes,
+18,Stabilization of RUNX2 by the CK2/HAUSP pathway is important for the subsequent maturation of osteoprogenitors.,[5],Is CK2/HAUSP-mediated RUNX2 stabilization important for subsequent osteoprogenitor maturation?,Yes,Yes,
+19,RUNX2 regulates autophagy in osteoblasts.,[4],Does RUNX2 regulate autophagy in osteoblasts?,Yes,Yes,
+20,RUNX2 overexpression can enhance the viability of rapamycin-treated cells.,[4],Can RUNX2 overexpression enhance viability in rapamycin-treated cells?,Yes,Yes,
+21,RUNX2 overexpression can enhance osteoblast mineralization of rapamycin-treated cells.,[4],Can RUNX2 overexpression enhance mineralization by rapamycin-treated osteoblasts?,Yes,Yes,
+22,RUNX2 overexpression can suppress autophagy in rapamycin-treated cells.,[4],Can RUNX2 overexpression suppress autophagy in rapamycin-treated cells?,Yes,Yes,
+23,The interaction between RUNX2 and Thoc6 is mediated by the Runt domain of RUNX2 and the WD repeat of Thoc6.,[6],Are the RUNX2–Thoc6 interaction domains RUNX2’s Runt domain and Thoc6’s WD repeat?,Yes,Yes,
+24,FXR can stabilize RUNX2 by inhibiting Thoc6-mediated ubiquitination.,[6],Can FXR stabilize RUNX2 by inhibiting Thoc6-mediated ubiquitination?,Yes,Yes,
+25,FXR can promote osteogenic activity in BMSCs by stabilizing RUNX2 through inhibition of Thoc6-mediated ubiquitination.,[6],Can FXR promote BMSC osteogenic activity by stabilizing RUNX2 through inhibition of Thoc6-mediated ubiquitination?,Yes,Yes,
+26,RUNX2 dysregulation can lead to cleidocranial dysplasia (CCD).,[2];[3],Can RUNX2 dysregulation lead to cleidocranial dysplasia?,Yes,Yes,
+27,Proper regulation of RUNX2 is essential for bone homeostasis.,[7],Is proper RUNX2 regulation essential for bone homeostasis?,Yes,Yes,
+28,Stabilization of RUNX2 by the CK2/HAUSP pathway is important for osteoblast differentiation.,[5],Is CK2/HAUSP-mediated RUNX2 stabilization important for osteoblast differentiation?,Yes,Yes,
+29,Stabilization of RUNX2 by the CK2/HAUSP pathway is important for bone formation.,[5],Is CK2/HAUSP-mediated RUNX2 stabilization important for bone formation?,Yes,Yes,
+30,"CK2 phosphorylates RUNX2, recruiting the deubiquitinase herpesvirus-associated ubiquitin-specific protease (HAUSP).",[5],Does CK2 phosphorylate RUNX2 and recruit the deubiquitinase HAUSP?,Yes,Yes,
+31,"FXR inhibits the interaction between RUNX2 and Thoc6, leading to RUNX2 stabilization.",[6],"Does FXR inhibit the RUNX2–Thoc6 interaction, leading to RUNX2 stabilization?",Yes,Idk,"FXR suppresses Thoc6 expression, but inhibition of its interaction with RUNX2 is not established."
+32,FXR inhibition of the interaction between RUNX2 and Thoc6 promotes osteogenic activity in BMSCs.,[6],Does FXR inhibition of the RUNX2–Thoc6 interaction promote osteogenic activity in BMSCs?,Yes,Idk,The passage does not establish that FXR inhibits the interaction itself.
+33,RUNX2 regulates the differentiation of mesenchymal stem cells into osteoblasts.,[7],Does RUNX2 regulate mesenchymal stem cell differentiation into osteoblasts?,Yes,Yes,
+34,Osteoblasts further mature into osteocytes.,[7],Do osteoblasts mature further into osteocytes?,Yes,Yes,
+35,A defect or alteration in RUNX2 expression or activity may lead to skeletal dysplasia.,[7],Can a defect or alteration in RUNX2 expression or activity lead to skeletal dysplasia?,Yes,Yes,
+36,RUNX2 serves as the best therapeutic model gene for studying bone and bone-related diseases.,[7],Is RUNX2 the best therapeutic model gene for studying bone and bone-related diseases?,Yes,Idk,The passage does not compare RUNX2 with other therapeutic model genes.
+37,RUNX2 may regulate osteoblast differentiation by mediating autophagy-related and osteoblast differentiation-related genes/proteins and the p38MAPK signaling pathway.,[4],"May RUNX2 regulate osteoblast differentiation through autophagy-related genes, osteoblast-related genes, and p38MAPK signaling?",Yes,Yes,
+38,The CK2/HAUSP deubiquitination pathway offers therapeutic opportunities for disorders of inappropriate mineralization.,[5],Does the CK2/HAUSP deubiquitination pathway offer therapeutic opportunities for inappropriate mineralization disorders?,Yes,Yes,
+39,The CK2/HAUSP pathway is necessary for HO.,[5],Is the CK2/HAUSP pathway necessary for HO?,Yes,Yes,
+40,Inhibition of the CK2/HAUSP pathway blocked HO in multiple models.,[5],Does inhibition of the CK2/HAUSP pathway block HO in multiple models?,Yes,Yes,
+41,FXR plays pivotal roles in osteoblast differentiation by regulating RUNX2 stability.,[6],Does FXR play pivotal roles in osteoblast differentiation by regulating RUNX2 stability?,Yes,Yes,
+42,RUNX2 degradation can be regulated by glutathione (GSH) biosynthesis.,[4],Can glutathione biosynthesis regulate RUNX2 degradation?,Yes,Idk,The passage does not discuss glutathione biosynthesis or RUNX2 degradation.
+43,Oxidative stress caused by ROS can negatively impact osteoblast differentiation.,[4],Can ROS-induced oxidative stress negatively affect osteoblast differentiation?,Yes,Idk,The passage does not specify oxidative stress effects on osteoblast differentiation.
+44,Oxidative stress caused by ROS can negatively impact bone formation.,[4],Can ROS-induced oxidative stress negatively affect bone formation?,Yes,Idk,The passage does not specify oxidative stress effects on bone formation.
+45,RUNX2 is a crucial transcription factor.,[1];[2];[3];[4];[5];[6];[7];[8];[9],Is RUNX2 a crucial transcription factor?,Yes,Yes,
+46,RUNX2 dysregulation can lead to osteoporosis.,[6],Can RUNX2 dysregulation lead to osteoporosis?,Yes,Idk,The passage does not establish that RUNX2 dysregulation directly causes osteoporosis.
+47,Understanding RUNX2's role in osteoblasts can lead to the development of novel therapeutic strategies for bone-related diseases.,[5],Can understanding RUNX2’s role in osteoblasts lead to novel therapies for bone-related diseases?,Yes,Yes,
+48,The CK2/HAUSP pathway can be targeted to stabilize RUNX2 and promote osteoblast differentiation and bone formation.,[5],Can the CK2/HAUSP pathway be targeted to stabilize RUNX2 and promote osteoblast differentiation and bone formation?,Yes,Idk,The passage does not describe targeting the pathway to enhance RUNX2 stabilization.
+49,Oxidative stress caused by ROS can be reduced by increasing glutathione (GSH) biosynthesis.,[3],Can increasing glutathione biosynthesis reduce oxidative stress caused by ROS?,Yes,Yes,
+50,Increasing glutathione (GSH) biosynthesis can help maintain RUNX2 stability.,[3],Can increasing glutathione biosynthesis help maintain RUNX2 stability?,Yes,Yes,
+51,Increasing glutathione (GSH) biosynthesis can help promote bone formation.,[3],Can increasing glutathione biosynthesis help promote bone formation?,Yes,Yes,
+52,The study of RUNX2's role in osteoblasts has far-reaching implications for understanding bone biology.,[1],Does studying RUNX2 in osteoblasts have far-reaching implications for understanding bone biology?,Yes,Idk,The passage does not describe the implications as far-reaching.
+53,The study of RUNX2's role in osteoblasts has far-reaching implications for developing novel therapeutic strategies for bone-related diseases.,[1],Does studying RUNX2 in osteoblasts have far-reaching implications for developing bone-disease therapies?,Yes,Idk,The passage does not discuss developing bone-disease therapies.
+54,RUNX2 is essential for osteoblast differentiation.,[1],Is RUNX2 essential for osteoblast differentiation?,Yes,Yes,
+55,RUNX2 is essential for chondrocyte maturation.,[1],Is RUNX2 essential for chondrocyte maturation?,Yes,Yes,
+56,RUNX2 regulates the BMP4 signaling pathway to induce osteogenic differentiation.,[2],Does RUNX2 regulate BMP4 signaling to induce osteogenic differentiation?,Yes,Yes,
+57,RUNX2 regulates osteoblast differentiation via the BMP4 signaling pathway.,[2],Does RUNX2 regulate osteoblast differentiation through the BMP4 signaling pathway?,Yes,Yes,
+58,RUNX2 plays a crucial role in bone development.,[1];[3];[6],Does RUNX2 play a crucial role in bone development?,Yes,Yes,
+59,RUNX2 plays a crucial role in regulating bone homeostasis.,[1];[3];[6],Does RUNX2 play a crucial role in regulating bone homeostasis?,Yes,Yes,
+60,The mechanisms of posttranslational control of RUNX2 remain to be fully elucidated.,[5],Do the mechanisms of post-translational RUNX2 control remain to be fully elucidated?,Yes,Yes,
+61,Inhibition of the CK2/HAUSP pathway blocked heterotopic ossification (HO) in multiple models.,[5],Does inhibition of the CK2/HAUSP pathway block heterotopic ossification in multiple models?,Yes,Yes,

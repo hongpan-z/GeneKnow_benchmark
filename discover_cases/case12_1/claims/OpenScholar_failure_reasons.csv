@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+17,Tumor cells can acquire resistance to anti-PD-1 therapy by downregulating PD-L1.,[4],Idk,evidence_absent,The cited paper does not discuss acquired resistance through PD-L1 downregulation.
+21,The subset of highly activated Treg cells that can expand after PD-1 blockade in the tumor microenvironment can acquire a Th1-like phenotype.,[7],Idk,evidence_absent,The cited paper does not discuss Treg phenotypes after PD-1 blockade.
+22,The subset of highly activated Treg cells that can expand after PD-1 blockade in the tumor microenvironment can lose suppressive function.,[7],Idk,evidence_absent,The cited paper does not discuss Treg suppressive function after PD-1 blockade.
+23,The acquisition of a Th1-like phenotype and loss of suppressive function by the subset of highly activated Treg cells that can expand after PD-1 blockade may contribute to the efficacy of PD-1 blockade therapy.,[7],Idk,evidence_absent,The cited paper does not discuss these Treg changes or their contribution to efficacy.
+26,The authors suggest that identifying diurnal PD-1 expression on tumor-associated macrophages may aid in developing cancer immunotherapy with higher efficacy.,[4];[5],Idk,evidence_absent,The cited paper does not discuss diurnal PD-1 expression on tumor-associated macrophages.
+32,A lower NER was associated with a lower risk of high-grade immune-related adverse events.,[8],Idk,ambiguous_or_inconclusive,The passage does not clarify whether lower or higher one-month NER reduced risk.

@@ -1,0 +1,8 @@
+id,claim,question,claim_answer,category
+1,Phosphorylated SOX9 promotes neuroinflammatory astrocyte populations in the rat spinal cord.,Does phosphorylated SOX9 promote neuroinflammatory astrocyte populations during neuropathic pain?,Yes,role
+2,Phosphorylated SOX9 enhances transcriptional activation of HK1 in spinal astrocytes under pain conditions.,Does phosphorylated SOX9 activate HK1 transcription in spinal astrocytes during neuropathic pain?,Yes,mechanism
+3,Nerve injury induces phosphorylated SOX9 in dorsal spinal astrocytes.,Does nerve injury increase SOX9 phosphorylation in spinal astrocytes?,Yes,mechanism
+4,Phosphorylated SOX9 promotes aberrant astrocytic glycolysis through HK1 upregulation.,Does phosphorylated SOX9 promote glycolysis through HK1 in spinal astrocytes during neuropathic pain?,Yes,mechanism
+5,SOX9 supports basal astrocytic HK1 expression in naïve rats.,Does SOX9 maintain basal HK1 expression in astrocytes of uninjured rats?,Yes,mechanism
+6,Phosphorylated SOX9 overexpression reduces a homeostatic and inflammation-resolving spinal astrocyte population in uninjured rats.,Does phosphorylated SOX9 reduce homeostatic astrocyte populations in the spinal cord?,Yes,outcome
+7,Phosphorylated SOX9 expands an astrocyte population associated with neurodegenerative signaling; its functional role remains uncertain.,Does phosphorylated SOX9 expand a neurodegeneration-associated spinal astrocyte population?,Yes,outcome

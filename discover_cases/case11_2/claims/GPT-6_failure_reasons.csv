@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,NOTCH1 contributes to leukemic cell survival in specific leukemia subtypes.,"(Weng et al., 2004)",Idk,overstated,"The paper describes growth dependence, but does not establish that NOTCH1 contributes to leukemic cell survival."

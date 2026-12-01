@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,MYOD1 (MyoD) is a central regulator of skeletal myogenic commitment.,[1],Idk,evidence_absent,The passage does not provide relevant evidence establishing MYOD1 as a regulator of myogenic commitment.
+6,"In mouse muscle stem cells, MyoD binds a Dll1 enhancer.",[2],Idk,overstated,"MyoD binding was shown in C2C12 cells, not directly in mouse muscle stem cells."
+7,"In mouse muscle stem cells, MyoD activates a Dll1 enhancer.",[2],Idk,overstated,"Enhancer activation was tested in HEK293 cells, not directly in mouse muscle stem cells."
+16,"The reviewed evidence spans mouse stem cells, murine cell lines, human iPSC-derived organoids, and a protocol review.",[2];[1];[3];[4];[5],Idk,evidence_absent,The passage does not identify murine cell lines or human iPSC-derived organoids.

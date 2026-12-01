@@ -1,0 +1,21 @@
+## Synopsis
+
+CEBPA encodes CCAAT/enhancer-binding protein α (C/EBPα), a transcription factor that regulates neutrophil differentiation and maturation. Targeted disruption of *Cebpa* in mice results in the absence of mature neutrophils, accumulation of immature myeloid cells, reduced granulocyte colony-stimulating factor receptor (G-CSFR) expression, and impaired responsiveness to G-CSF (Zhang et al., 1997).
+
+In human bipotential myeloid cell lines, experimentally induced C/EBPα expression promotes neutrophilic differentiation, increases expression of G-CSFR and secondary granule protein genes, including lactoferrin and neutrophil collagenase, and inhibits monocytic differentiation (Radomska et al., 1998).
+
+C/EBPα-deficient murine hematopoietic cells also exhibit impaired interleukin-6 (IL-6) responsiveness; restoration of G-CSFR expression or supplementation with soluble IL-6 receptor and IL-6 rescues granulocytic differentiation in vitro (Zhang et al., 1998).
+
+Furthermore, deletion of a myeloid-specific *Cebpa* enhancer located 42 kb downstream reduces *Cebpa* expression in hematopoietic stem and myeloid progenitor cells and disrupts neutrophil maturation in mice (Avellino et al., 2016).
+
+Nevertheless, cultured C/EBPα-deficient murine progenitor cell lines can generate more than 95% mature neutrophils following combined stimulation with granulocyte-macrophage colony-stimulating factor and G-CSF, demonstrating that neutrophil differentiation can occur independently of C/EBPα under these specific experimental conditions (Collins et al., 2001).
+
+These findings establish a functional relationship between CEBPA and neutrophil development within the experimentally investigated models.
+
+## References
+
+- Avellino, R., Havermans, M., Erpelinck, C., Sanders, M. A., Hoogenboezem, R., van de Werken, H. J. G., Rombouts, E., van Lom, K., van Strien, P. M. H., Gebhard, C., Rehli, M., Pimanda, J., Beck, D., Erkeland, S., Kuiken, T., de Looper, H., Gröschel, S., Touw, I., Bindels, E., & Delwel, R. (2016). An autonomous CEBPA enhancer specific for myeloid-lineage priming and neutrophilic differentiation. *Blood, 127*(24), 2991–3003. [https://doi.org/10.1182/blood-2016-01-695759](https://doi.org/10.1182/blood-2016-01-695759?utm_source=chatgpt.com)
+- Collins, S. J., Ulmer, J., Purton, L. E., & Darlington, G. (2001). Multipotent hematopoietic cell lines derived from C/EBPα(−/−) knockout mice display granulocyte macrophage-colony-stimulating factor, granulocyte-colony-stimulating factor, and retinoic acid-induced granulocytic differentiation. *Blood, 98*(8), 2382–2388. [https://doi.org/10.1182/blood.v98.8.2382](https://doi.org/10.1182/blood.v98.8.2382?utm_source=chatgpt.com)
+- Radomska, H. S., Huettner, C. S., Zhang, P., Cheng, T., Scadden, D. T., & Tenen, D. G. (1998). CCAAT/enhancer binding protein α is a regulatory switch sufficient for induction of granulocytic development from bipotential myeloid progenitors. *Molecular and Cellular Biology, 18*(7), 4301–4314. [https://doi.org/10.1128/MCB.18.7.4301](https://doi.org/10.1128/MCB.18.7.4301?utm_source=chatgpt.com)
+- Zhang, D.-E., Zhang, P., Wang, N.-D., Hetherington, C. J., Darlington, G. J., & Tenen, D. G. (1997). Absence of granulocyte colony-stimulating factor signaling and neutrophil development in CCAAT enhancer binding protein α-deficient mice. *Proceedings of the National Academy of Sciences, 94*(2), 569–574. [https://doi.org/10.1073/pnas.94.2.569](https://doi.org/10.1073/pnas.94.2.569?utm_source=chatgpt.com)
+- Zhang, P., Iwama, A., Datta, M. W., Darlington, G. J., Link, D. C., & Tenen, D. G. (1998). Upregulation of interleukin 6 and granulocyte colony-stimulating factor receptors by transcription factor CCAAT enhancer binding protein α (C/EBPα) is critical for granulopoiesis. *Journal of Experimental Medicine, 188*(6), 1173–1184. [https://doi.org/10.1084/jem.188.6.1173](https://doi.org/10.1084/jem.188.6.1173?utm_source=chatgpt.com)

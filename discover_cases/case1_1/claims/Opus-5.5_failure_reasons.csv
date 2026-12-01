@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,SOX9 is involved in adult astrocyte function.,"(Stolt et al., 2003)",Idk,ambiguous_or_inconclusive,"Sox9 persists in adult astrocytes, but the paper does not establish its adult function."
+17,The glutamate transport alterations caused by deleting Sox9 in adult olfactory bulb astrocytes impaired odor detection.,"(Ung et al., 2021)",No,wrong_fact,"Sox9 deletion increased odor sensitivity, and GLT-1 knockdown did not change detection thresholds."
+18,The glutamate transport alterations caused by deleting Sox9 in adult olfactory bulb astrocytes impaired odor discrimination.,"(Ung et al., 2021)",Idk,ambiguous_or_inconclusive,"Altered glutamate handling may contribute to impaired discrimination, but causation is not established."

@@ -1,0 +1,8 @@
+id,claim,question,claim_answer,category
+1,MYOD1 expression is markedly reduced in TAFAZZIN-deficient myoblasts before and after differentiation induction.,Does TAFAZZIN loss repress MYOD1 expression in myoblasts?,Yes,role
+2,Exogenous MYOD1 restores expression of the differentiation marker myosin heavy chain in TAFAZZIN-deficient myoblasts.,Does exogenous MYOD1 restore myosin heavy chain expression in differentiation-induced TAFAZZIN-deficient myoblasts?,Yes,outcome
+3,"MKX depletion restores MYOD1 expression in TAFAZZIN-deficient myoblasts, supporting a role for elevated MKX in MYOD1 repression.",Does reducing MKX restore MYOD1 expression in TAFAZZIN-deficient myoblasts?,Yes,mechanism
+4,Experimental Wnt activation restores MYOD1 expression to wild-type levels in TAFAZZIN-deficient myoblasts.,Does Wnt activation restore MYOD1 expression in TAFAZZIN-deficient myoblasts?,Yes,mechanism
+5,Diminished Wnt signaling accompanies MYOD1 repression in TAFAZZIN-deficient myoblasts.,Is diminished Wnt signaling associated with MYOD1 repression in TAFAZZIN-deficient myoblasts?,Yes,mechanism
+6,MKX expression is elevated in TAFAZZIN-deficient myoblasts that have reduced MYOD1 expression.,Is MKX elevated in MYOD1-repressed TAFAZZIN-deficient myoblasts?,Yes,mechanism
+7,TAFAZZIN-deficient myoblasts with reduced MYOD1 exhibit severe myogenesis defects in response to differentiation stimuli.,Do TAFAZZIN-deficient myoblasts with reduced MYOD1 show myogenesis defects?,Yes,outcome

@@ -1,0 +1,12 @@
+The transcription factor FOXP3 serves as the master lineage-defining regulator for the development and suppressive function of CD4+ regulatory T cells (Tregs) (Hori et al., 2003). Ectopic expression of FOXP3 in naive T cells is sufficient to convert them into a regulatory phenotype that mirrors naturally occurring Tregs, demonstrating its indispensable role in establishing initial immune tolerance (Hori et al., 2003). Beyond lineage specification, continuous and stable FOXP3 expression is strictly required to maintain the phenotypic stability, metabolic fitness, and sustained suppressive capacity of mature Tregs in the periphery (Georgiev et al., 2019). The functional activity of FOXP3 within these cells is dynamically controlled by various post-translational modifications, including acetylation and phosphorylation, which can either stabilize the protein or target it for degradation during inflammation (Li et al., 2015). The critical requirement of FOXP3 for Treg-mediated immune homeostasis is clinically underscored by genetic evidence; mutations in the *FOXP3* gene profoundly impair Treg function and lead to severe multi-organ autoimmunity, specifically the fatal human autoimmune lymphoproliferative disorder known as immune dysregulation, polyendocrinopathy, enteropathy, X-linked (IPEX) syndrome (Georgiev et al., 2019). Together, these findings establish that FOXP3 is fundamentally necessary for both programming and sustaining the immunoregulatory mechanisms of Tregs.
+
+**References**
+
+Georgiev, P., Charbonnier, L.-M., & Chatila, T. A. (2019). Regulatory T cells: The many faces of Foxp3. *Journal of Clinical Immunology*, *39*, 623–640. [https://doi.org/10.1007/s10875-019-00684-7](https://doi.org/10.1007/s10875-019-00684-7)
+Cited by: 339
+
+Hori, S., Nomura, T., & Sakaguchi, S. (2003). Control of regulatory T cell development by the transcription factor Foxp3. *Science*, *299*, 1057–1061. [https://doi.org/10.1126/science.1079490](https://doi.org/10.1126/science.1079490)
+Cited by: 12214
+
+Li, Z., Li, D., Tsun, A., & Li, B. (2015). FOXP3+ regulatory T cells and their functional regulation. *Cellular & Molecular Immunology*, *12*, 558–565. [https://doi.org/10.1038/cmi.2015.10](https://doi.org/10.1038/cmi.2015.10)
+Cited by: 424

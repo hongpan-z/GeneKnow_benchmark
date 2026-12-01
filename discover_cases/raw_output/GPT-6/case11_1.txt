@@ -1,0 +1,47 @@
+### **Synopsis**
+
+NOTCH1 has experimentally demonstrated roles in leukemia that differ according to disease subtype. In human T-cell acute lymphoblastic leukemia (T-ALL), activating NOTCH1 mutations affecting the heterodimerization and/or PEST domains were identified in more than 50% of cases examined (Weng et al., 2004).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In murine T-cell leukemia, NOTCH1 directly stimulates MYC transcription, while inhibition of NOTCH1 decreases MYC expression and suppresses leukemic cell proliferation; experimentally restoring MYC expression reverses the resulting growth arrest and apoptosis (Sharma et al., 2006).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In chronic lymphocytic leukemia (CLL), NOTCH1 mutations were independently associated with reduced overall survival, shorter time to treatment, and an increased risk of Richter transformation (Rossi et al., 2012).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://doi.org\&sz=32)
+
+DOI
+
+&#x20;Furthermore, selective NOTCH1 silencing using small interfering RNA increased apoptosis and reduced levels of the anti-apoptotic protein MCL-1 in cultured CLL cells, demonstrating a contribution to leukemic cell survival (De Falco et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Conversely, in acute myeloid leukemia (AML), experimental expression of activated intracellular NOTCH1 suppressed leukemic cell proliferation in vitro and inhibited leukemia growth in vivo; NOTCH receptor activation also induced caspase-dependent apoptosis in AML cells (Kannan et al., 2013).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed+1
+
+&#x20;These experimentally documented findings distinguish the growth-promoting and survival-supporting activities of NOTCH1 in the examined lymphoid leukemias from its growth-inhibitory activity in the investigated AML models.
+
+
+
+### **References (APA 7th edition)**
+
+De Falco, F., Sabatini, R., Del Papa, B., Falzetti, F., Di Ianni, M., Sportoletti, P., Baldoni, S., Screpanti, I., Marconi, P., & Rosati, E. (2015). Notch signaling sustains the expression of Mcl-1 and the activity of eIF4E to promote cell survival in CLL. *Oncotarget, 6*(18), 16559–16572. [https://doi.org/10.18632/oncotarget.4116](https://doi.org/10.18632/oncotarget.4116?utm_source=chatgpt.com)
+
+Kannan, S., Sutphin, R. M., Hall, M. G., Golfman, L. S., Fang, W., Nolo, R. M., Akers, L. J., Hammitt, R. A., McMurray, J. S., Kornblau, S. M., Melnick, A. M., Figueroa, M. E., & Zweidler-McKay, P. A. (2013). Notch activation inhibits AML growth and survival: A potential therapeutic approach. *Journal of Experimental Medicine, 210*(2), 321–337. [https://doi.org/10.1084/jem.20121527](https://doi.org/10.1084/jem.20121527?utm_source=chatgpt.com)
+
+Rossi, D., Rasi, S., Fabbri, G., Spina, V., Fangazio, M., Forconi, F., Marasca, R., Laurenti, L., Bruscaggin, A., Cerri, M., Monti, S., Cresta, S., Famà, R., De Paoli, L., Bulian, P., Gattei, V., Guarini, A., Deaglio, S., Capello, D., … Gaidano, G. (2012). Mutations of NOTCH1 are an independent predictor of survival in chronic lymphocytic leukemia. *Blood, 119*(2), 521–529. [https://doi.org/10.1182/blood-2011-09-379966](https://doi.org/10.1182/blood-2011-09-379966?utm_source=chatgpt.com)
+
+Sharma, V. M., Calvo, J. A., Draheim, K. M., Cunningham, L. A., Hermance, N., Beverly, L., Krishnamoorthy, V., Bhasin, M., Capobianco, A. J., & Kelliher, M. A. (2006). Notch1 contributes to mouse T-cell leukemia by directly inducing the expression of c-myc. *Molecular and Cellular Biology, 26*(21), 8022–8031. [https://doi.org/10.1128/MCB.01091-06](https://doi.org/10.1128/MCB.01091-06?utm_source=chatgpt.com)
+
+Weng, A. P., Ferrando, A. A., Lee, W., Morris, J. P., IV, Silverman, L. B., Sanchez-Irizarry, C., Blacklow, S. C., Look, A. T., & Aster, J. C. (2004). Activating mutations of NOTCH1 in human T cell acute lymphoblastic leukemia. *Science, 306*(5694), 269–271. [https://doi.org/10.1126/science.1102160](https://doi.org/10.1126/science.1102160?utm_source=chatgpt.com)

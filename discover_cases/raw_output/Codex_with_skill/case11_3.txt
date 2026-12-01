@@ -1,0 +1,16 @@
+# NOTCH1 in leukemia
+
+## Synopsis
+
+NOTCH1 pathway activation is a recurrent hallmark of T-cell acute lymphoblastic leukemia (T-ALL), where it intersects with other cooperating lesions whose distribution varies by disease stage and subtype. [1] Functional experiments in human precursor-cell models support a causal role for activated NOTCH1 dimer signaling in T-ALL-like leukemogenesis: wild-type NOTCH1 produced leukemia in xenografts whereas a dimerization-defective mutant did not. The same work links NOTCH1 dimers to HES4, antiapoptotic TP53/BCL2L1 programs, and continued growth of established leukemia models, suggesting roles in both initiation and maintenance. [2] A separate T-ALL study describes a reinforcing NOTCH1–USP11 feedback loop, in which NOTCH1 induces USP11 and USP11 stabilizes NOTCH1; cell experiments connect USP11 to leukemia-cell proliferation. [3] NOTCH1 pathway activity is also implicated in chronic lymphocytic leukemia, including non-mutational activation, although the CLL evidence reviewed here is secondary and the strongest direct functional evidence in this set concerns T-ALL. [4] Discovery used three PubMed relevance searches (25 records each) and full-text passages were inspected from five distinct accessible papers; the synthesis is weighted toward T-ALL and does not estimate NOTCH1 alteration prevalence across all leukemia types. The 2025 dimer-signaling study relies on experimental models and patient-expression analyses, not clinical intervention evidence. Search and access snapshot: 2026-11-12 client date.
+
+## References
+
+[1] Liu Y, Easton J, Shao Y, Maciaszek J, Wang Z, Wilkinson MR, McCastlain K, Edmonson M, Pounds SB, Shi L, Zhou X, Ma X, Sioson E, Li Y, Rusch M, Gupta P, Pei D, Cheng C, Smith MA, Guidry Auvil JM, Gerhard DS, Relling MV, Winick NJ, Carroll AJ, Heerema NA, Raetz E, Devidas M, Willman CL, Harvey RC, Carroll WL, Dunsmore KP, Winter SS, Wood BL, Sorrentino BP, Downing JR, Loh ML, Hunger SP, Zhang J, Mullighan CG (2017). [The genomic landscape of pediatric and young adult T-lineage acute lymphoblastic leukemia.](https://pubmed.ncbi.nlm.nih.gov/28671688/). Nature genetics. https://doi.org/10.1038/ng.3909
+
+[2] Tamiro F, Padovano C, De Santis E, Di Iasio S, Sansico DF, Canistro V, Colucci M, Di Nunzio C, Bruno G, Doshi K, Totaro A, Gu E, Santodirocco M, Weng AP, Giambra V (2025). [NOTCH1 dimeric signaling is essential for T-cell leukemogenesis and leukemia maintenance.](https://pubmed.ncbi.nlm.nih.gov/40009499/). Blood. https://doi.org/10.1182/blood.2024027020
+
+[3] Fijalkowski I, Wang J, Jin Q, Van Laere J, Serafin V, Crispino JD, Ntziachristos P (2024). [A positive feedback loop regulation between NOTCH1 and USP11 in T-cell leukemia.](https://pubmed.ncbi.nlm.nih.gov/38007584/). Leukemia. https://doi.org/10.1038/s41375-023-02096-4
+
+[4] Piovan E, Tosello V, Amadori A, Zanovello P (2018). [Chemotactic Cues for NOTCH1-Dependent Leukemia.](https://pubmed.ncbi.nlm.nih.gov/29666622/). Frontiers in immunology. https://doi.org/10.3389/fimmu.2018.00633
+

@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+14,The study of tumor-intrinsic PD-1 only suggested that the tumor-intrinsic PD-1 pathway contributes to clinical anti-PD-1 efficacy.,"(Zaretsky et al., 2016)",No,evidence_absent,"The cited study examined acquired resistance mechanisms, not whether tumor-intrinsic PD-1 contributes to clinical anti-PD-1 efficacy."

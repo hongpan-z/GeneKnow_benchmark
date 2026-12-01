@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+5,"During astrocyte development, the cortex and hippocampus depend on NFIA for Gabbr1 regulation within a transcriptional program for astrocytogenesis.",[1],Idk,overstated,"The paper supports NFIA regulation of cortical Gabbr1, but does not establish the claim for the hippocampus."
+15,"In aged mice, Sox9 overexpression promoted Aβ plaque clearance.",[3],Idk,overstated,"The paper assessed plaque clearance in Alzheimer’s disease model mice, not aged mice generally."

@@ -1,0 +1,57 @@
+### **Synopsis**
+
+PU.1 (encoded by *SPI1*) is an ETS-family transcription factor that regulates macrophage differentiation, proliferation, transcriptional programs, and innate immune functions. Retroviral restoration of PU.1 expression in PU.1-deficient hematopoietic progenitors restored macrophage differentiation and responsiveness to myeloid-specific cytokines, whereas restoration of the macrophage colony-stimulating factor (M-CSF) receptor alone enabled proliferation without inducing macrophage differentiation (DeKoter et al., 1998).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;High PU.1 expression promoted macrophage differentiation, whereas lower expression favored B-cell development in experimentally manipulated hematopoietic progenitors (DeKoter & Singh, 2000).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In bone marrow-derived macrophages, increased PU.1 expression enhanced M-CSF-dependent proliferation and receptor surface expression, while antisense-mediated suppression produced opposite effects (Celada et al., 1996).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;PU.1 also cooperates with lineage-determining transcription factors to establish macrophage-specific regulatory regions, with its binding inducing nucleosome remodeling and histone H3 lysine 4 monomethylation (Heinz et al., 2010).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In alveolar macrophages from granulocyte-macrophage colony-stimulating factor (GM-CSF)-deficient mice, restoration of PU.1 expression rescued impaired innate immune functions and surfactant catabolism (Shibata et al., 2001).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Furthermore, PU.1 mediated GM-CSF-dependent regulation of Fcγ receptor expression and opsonin-dependent phagocytosis in murine alveolar macrophages (Berclaz et al., 2002).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Collectively, these experimental findings establish functional roles for PU.1 in macrophage lineage differentiation, cytokine-dependent proliferation, chromatin regulation, and alveolar macrophage-mediated host defense.
+
+
+
+### **References (APA 7th edition)**
+
+Berclaz, P.-Y., Shibata, Y., Whitsett, J. A., & Trapnell, B. C. (2002). GM-CSF, via PU.1, regulates alveolar macrophage FcγR-mediated phagocytosis and the IL-18/IFN-γ–mediated molecular connection between innate and adaptive immunity in the lung. *Blood, 100*(12), 4193–4200. [https://doi.org/10.1182/blood-2002-04-1102](https://doi.org/10.1182/blood-2002-04-1102?utm_source=chatgpt.com)
+
+Celada, A., Borràs, F. E., Soler, C., Lloberas, J., Klemsz, M., van Beveren, C., McKercher, S., & Maki, R. A. (1996). The transcription factor PU.1 is involved in macrophage proliferation. *Journal of Experimental Medicine, 184*(1), 61–69. [https://doi.org/10.1084/jem.184.1.61](https://doi.org/10.1084/jem.184.1.61?utm_source=chatgpt.com)
+
+DeKoter, R. P., & Singh, H. (2000). Regulation of B lymphocyte and macrophage development by graded expression of PU.1. *Science, 288*(5470), 1439–1441. [https://doi.org/10.1126/science.288.5470.1439](https://doi.org/10.1126/science.288.5470.1439?utm_source=chatgpt.com)
+
+DeKoter, R. P., Walsh, J. C., & Singh, H. (1998). PU.1 regulates both cytokine-dependent proliferation and differentiation of granulocyte/macrophage progenitors. *The EMBO Journal, 17*(15), 4456–4468. [https://doi.org/10.1093/emboj/17.15.4456](https://doi.org/10.1093/emboj/17.15.4456?utm_source=chatgpt.com)
+
+Heinz, S., Benner, C., Spann, N., Bertolino, E., Lin, Y. C., Laslo, P., Cheng, J. X., Murre, C., Singh, H., & Glass, C. K. (2010). Simple combinations of lineage-determining transcription factors prime cis-regulatory elements required for macrophage and B cell identities. *Molecular Cell, 38*(4), 576–589. [https://doi.org/10.1016/j.molcel.2010.05.004](https://doi.org/10.1016/j.molcel.2010.05.004?utm_source=chatgpt.com)
+
+Shibata, Y., Berclaz, P.-Y., Chroneos, Z. C., Yoshida, M., Whitsett, J. A., & Trapnell, B. C. (2001). GM-CSF regulates alveolar macrophage differentiation and innate immunity in the lung through PU.1. *Immunity, 15*(4), 557–567. [https://doi.org/10.1016/S1074-7613(01)00218-7](https://doi.org/10.1016/S1074-7613\(01\)00218-7?utm_source=chatgpt.com)
+
+**Evidence scope:** All six references are verified primary research articles. The findings are restricted to the reported experimental systems and are not extrapolated to all human macrophage populations.

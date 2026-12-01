@@ -1,0 +1,10 @@
+## Synopsis
+
+RUNX2 is a central transcription factor in osteoblast lineage development: developmental mouse evidence and review syntheses indicate it is required for mesenchymal progenitor commitment and osteoblast formation. [1] It supports expansion of osteoblast progenitors, including through Fgfr2/Fgfr3, and helps drive progression toward preosteoblasts in coordination with signaling pathways and SP7; forced RUNX2 expression also enhanced osteoblastic differentiation in tested cell models through PI3K-Akt-dependent effects. [1, 2, 3] RUNX2 can induce bone matrix genes, but its continuing requirement for these genes in fully differentiated osteoblasts in vivo remains unresolved, and its expression peaks in immature cells before declining with maturation. [1] RUNX2 also shapes osteoblast-associated remodeling signals: in a human RUNX2-deficient osteoblast culture model, RANKL and IL6 increased while CSF1 decreased, with responses varying under mechanical strain and nicotinamide treatment. [4]
+
+## References
+
+- [1] Komori T (2019). [Regulation of Proliferation, Differentiation and Functions of Osteoblasts by Runx2.](https://pubmed.ncbi.nlm.nih.gov/30987410/). International journal of molecular sciences. https://doi.org/10.3390/ijms20071694
+- [2] Komori T (2024). [Regulation of Skeletal Development and Maintenance by Runx2 and Sp7.](https://pubmed.ncbi.nlm.nih.gov/39337587/). International journal of molecular sciences. https://doi.org/10.3390/ijms251810102
+- [3] Fujita T, Azuma Y, Fukuyama R, Hattori Y, Yoshida C, Koida M, Ogita K, Komori T (2004). [Runx2 induces osteoblast and chondrocyte differentiation and enhances their migration by coupling with PI3K-Akt signaling.](https://pubmed.ncbi.nlm.nih.gov/15226309/). The Journal of cell biology. https://doi.org/10.1083/jcb.200401138
+- [4] Schröder A, Örs T, Byeon YO, Cieplik F, Proff P, Kirschneck C, Paddenberg E (2023). [Impact of Mechanical Strain and Nicotinamide on RUNX2-Deficient Osteoblast Mimicking Cleidocranial Dysplasia.](https://pubmed.ncbi.nlm.nih.gov/38068903/). International journal of molecular sciences. https://doi.org/10.3390/ijms242316581

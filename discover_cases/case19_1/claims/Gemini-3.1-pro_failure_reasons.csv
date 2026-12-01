@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,"In neuroblastoma, FOXR2 directly binds the MYCN protein.","(Schmitt-Hoffner et al., 2021)",Idk,overstated,The paper reports FOXR2–MYCN binding but does not establish that the binding is direct.
+7,Elevated MYCN protein levels maintained by FOXR2 are essential for tumor cell survival in primary peripheral neuroblastomas expressing FOXR2.,"(Schmitt-Hoffner et al., 2021)",Idk,overstated,The paper supports FOXR2-mediated MYCN stabilization but does not establish that elevated MYCN is essential for tumor cell survival.
+17,"In both peripheral and CNS contexts, stabilization of MYCN by FOXR2 is a pivotal post-translational mechanism promoting tumorigenesis.","(Tietze et al., 2022)",Idk,evidence_absent,The cited imaging study does not discuss FOXR2-mediated MYCN stabilization.

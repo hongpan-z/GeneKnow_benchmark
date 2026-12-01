@@ -1,0 +1,8 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,KLF4 is a transcription factor.,[6],Idk,evidence_absent,The cited passage does not identify KLF4 as a transcription factor.
+2,"KLF4 plays a significant role in cell proliferation, differentiation, and survival.",[6],Idk,overstated,The passage does not establish KLF4's role in all three claimed processes.
+9,KLF4 is downregulated in CRC tissues and cell lines.,[2],Idk,overstated,"The paper supports downregulation in CRC tissues, but does not compare baseline levels in cell lines."
+46,KLF4 is involved in regulating metastasis in CRC.,[1];[3],Idk,evidence_absent,The cited passage does not discuss KLF4's role in CRC metastasis.
+47,KLF4 expression is associated with patient prognosis in CRC.,[1];[3],Idk,evidence_absent,The cited passage does not link KLF4 expression to CRC patient prognosis.
+48,"miR-7-5p, miR-92a, and miR-29a regulate KLF4 expression and affect CRC cell behavior.",[1];[2];[4],Idk,overstated,The passage does not discuss miR-7-5p or miR-92a as regulators in this claim.
+50,KLF4 expression is associated with cancer cell stemness and metastasis.,[4],Idk,overstated,"The paper links KLF4 to metastasis, but does not establish an association with cancer cell stemness."

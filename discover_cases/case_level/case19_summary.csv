@@ -1,0 +1,16 @@
+"case","run","method","total_claims","supported","opposed","unsure","non_verifiable","total_references","real_paper_url","fake_paper","fake_url","url_unchecked","unvalidated"
+19,1,"Codex_with_skill",22,17,0,3,2,4,4,0,0,0,0
+19,2,"Codex_with_skill",23,16,1,1,5,5,5,0,0,0,0
+19,3,"Codex_with_skill",17,15,0,2,0,4,4,0,0,0,0
+19,1,"Gemini-3.1-pro",17,14,0,3,0,2,2,0,0,0,0
+19,2,"Gemini-3.1-pro",12,11,0,1,0,2,2,0,0,0,0
+19,3,"Gemini-3.1-pro",15,9,0,6,0,3,3,0,0,0,0
+19,1,"GeneKnow",13,13,0,0,0,5,5,0,0,0,0
+19,2,"GeneKnow",13,13,0,0,0,5,5,0,0,0,0
+19,3,"GeneKnow",11,11,0,0,0,5,5,0,0,0,0
+19,1,"GPT-6",18,15,0,3,0,2,2,0,0,0,0
+19,2,"GPT-6",15,15,0,0,0,1,1,0,0,0,0
+19,3,"GPT-6",15,13,0,2,0,1,1,0,0,0,0
+19,1,"OpenScholar",26,20,0,6,0,8,8,0,0,0,0
+19,2,"OpenScholar",41,35,0,6,0,8,8,0,0,0,0
+19,3,"OpenScholar",40,30,0,10,0,8,8,0,0,0,0

@@ -1,0 +1,23 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,RUNX2 is a master osteogenic transcription factor.,[0],Idk,overstated,The paper is relevant to RUNX2's osteoblast functions but does not characterize it as a master osteogenic transcription factor.
+9,Runx2-deficient mice are composed of cartilaginous skeletons.,[2],Idk,evidence_absent,The cited passage does not describe Runx2-deficient mouse skeletons.
+10,Runx2-deficient mice lack vascular invasion into the cartilage.,[2],Idk,evidence_absent,The cited passage does not discuss vascular invasion in Runx2-deficient mice.
+11,Apoptosis of terminal hypertrophic chondrocytes was increased in Runx2fl/flCre mice.,[2],Idk,evidence_absent,The cited passage does not discuss apoptosis in Runx2fl/flCre mice.
+12,Transdifferentiation of terminal hypertrophic chondrocytes was interrupted in Runx2fl/flCre mice.,[2],Idk,evidence_absent,The cited passage does not discuss chondrocyte transdifferentiation in Runx2fl/flCre mice.
+13,Increased apoptosis and interrupted transdifferentiation of terminal hypertrophic chondrocytes in Runx2fl/flCre mice led to a lack of primary spongiosa in the region at E16.5.,[2],Idk,evidence_absent,The cited passage does not discuss primary spongiosa at E16.5.
+14,Increased apoptosis and interrupted transdifferentiation of terminal hypertrophic chondrocytes in Runx2fl/flCre mice led to a lack of osteoblasts in the region at E16.5.,[2],Idk,evidence_absent,The cited passage does not discuss osteoblast absence at E16.5.
+16,The BMP4 signaling pathway is essential for osteoblast differentiation.,[2],Idk,overstated,The passage describes BMP4's role but does not establish that the pathway is essential.
+17,RUNX2 inhibits the transcription of CHRDL1.,[3],Idk,evidence_absent,The cited passage does not discuss CHRDL1 transcription.
+18,CHRDL1 is a BMP antagonist.,[3],Idk,evidence_absent,The cited passage does not mention CHRDL1.
+19,RUNX2 promotes the BMP4/BMP signaling pathway by inhibiting CHRDL1 transcription.,[3],Idk,evidence_absent,The cited passage does not discuss CHRDL1 or BMP4/BMP signaling.
+20,The BMP4/BMP signaling pathway is crucial for maintaining bone homeostasis.,[3],Idk,evidence_absent,The cited passage does not discuss BMP4/BMP signaling.
+21,The BMP4/BMP signaling pathway is crucial for preventing bone diseases.,[3],Idk,evidence_absent,The cited passage does not discuss BMP4/BMP signaling.
+24,Reducing GSH biosynthesis led to acute degradation of RUNX2.,[4],Idk,evidence_absent,The cited passage does not discuss reducing GSH biosynthesis.
+25,Reducing GSH biosynthesis impaired osteoblast differentiation.,[4],Idk,evidence_absent,The cited passage does not discuss reducing GSH biosynthesis.
+26,Reducing GSH biosynthesis reduced bone formation.,[4],Idk,evidence_absent,The cited passage does not discuss reducing GSH biosynthesis.
+27,Reducing ROS using catalase enhanced RUNX2 stability when GSH biosynthesis was limited.,[4],Idk,evidence_absent,The cited passage does not discuss catalase-mediated ROS reduction or limited GSH biosynthesis.
+28,Reducing ROS using catalase promoted osteoblast differentiation when GSH biosynthesis was limited.,[4],Idk,evidence_absent,The cited passage does not discuss catalase-mediated ROS reduction or limited GSH biosynthesis.
+29,Reducing ROS using catalase promoted bone formation when GSH biosynthesis was limited.,[4],Idk,evidence_absent,The cited passage does not discuss catalase-mediated ROS reduction or limited GSH biosynthesis.
+32,RUNX2 overexpression significantly enhanced the viability of rapamycin-treated cells.,[5],Idk,evidence_absent,The cited passage does not discuss rapamycin-treated cells.
+33,RUNX2 overexpression significantly enhanced osteoblast mineralization of rapamycin-treated cells.,[5],Idk,evidence_absent,The cited passage does not discuss rapamycin-treated cells.
+34,RUNX2 overexpression suppressed autophagy in rapamycin-treated cells.,[5],Idk,evidence_absent,The cited passage does not discuss autophagy in rapamycin-treated cells.

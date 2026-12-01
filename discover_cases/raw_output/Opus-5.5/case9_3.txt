@@ -1,0 +1,30 @@
+I checked the DOIs I was less sure of against PubMed Central and publisher records (Mei 2013, Küspert 2011, Wegener 2015). The other DOIs are cited from my own knowledge of these papers. Most of this evidence comes from mice.
+
+**Synopsis**
+
+OLIG2 is a basic helix-loop-helix (bHLH) transcription factor. It was first identified because it is expressed in oligodendrocytes and the cells that give rise to them in the central nervous system (Lu et al., 2000; Zhou et al., 2000). Mice lacking *Olig2* fail to make spinal cord motor neurons and oligodendrocytes (Lu et al., 2002; Takebayashi et al., 2002). Mice lacking both *Olig1* and *Olig2* lose oligodendrocyte specification as well (Zhou & Anderson, 2002). At the molecular level, Olig2, but not the closely related Olig1, efficiently activated the U2 enhancer of *Sox10* by binding it directly (Küspert et al., 2011). Olig2 also recruits the chromatin remodeler Smarca4/Brg1 to oligodendrocyte-specific enhancers to start differentiation (Yu et al., 2013). Its effects depend on the cell's stage. Ablation of Olig2 in OPCs significantly inhibits differentiation, resulting in hypomyelination. In contrast, deletion of the Olig2 gene in immature OLs significantly enhances the maturation process and accelerates the kinetics of myelination/remyelination, which the authors link to a compensating rise in Olig1 (Mei et al., 2013). Making extra Olig2 in Sox10-positive cells increases the generation of differentiated oligodendrocytes, leading to precocious myelination, and enhanced oligodendrocyte progenitor cell differentiation and remyelination after demyelination (Wegener et al., 2015). The only human evidence in these studies is that OLIG2 is present in maturing oligodendrocytes in multiple sclerosis lesions (Wegener et al., 2015). No study cited here directly shows how OLIG2 functions in human oligodendrocytes.
+
+**References**
+
+Küspert, M., Hammer, A., Bösl, M. R., & Wegner, M. (2011). Olig2 regulates Sox10 expression in oligodendrocyte precursors through an evolutionary conserved distal enhancer. *Nucleic Acids Research, 39*(4), 1280–1293. https://doi.org/10.1093/nar/gkq951
+
+Lu, Q. R., Yuk, D., Alberta, J. A., Zhu, Z., Pawlitzky, I., Chan, J., McMahon, A. P., Stiles, C. D., & Rowitch, D. H. (2000). Sonic hedgehog–regulated oligodendrocyte lineage genes encoding bHLH proteins in the mammalian central nervous system. *Neuron, 25*(2), 317–329. https://doi.org/10.1016/S0896-6273(00)80897-1
+
+Lu, Q. R., Sun, T., Zhu, Z., Ma, N., Garcia, M., Stiles, C. D., & Rowitch, D. H. (2002). Common developmental requirement for Olig function indicates a motor neuron/oligodendrocyte connection. *Cell, 109*(1), 75–86. https://doi.org/10.1016/S0092-8674(02)00678-5
+
+Mei, F., Wang, H., Liu, S., Niu, J., Wang, L., He, Y., Etxeberria, A., Chan, J. R., & Xiao, L. (2013). Stage-specific deletion of Olig2 conveys opposing functions on differentiation and maturation of oligodendrocytes. *Journal of Neuroscience, 33*(19), 8454–8462. https://doi.org/10.1523/JNEUROSCI.2453-12.2013
+
+Takebayashi, H., Nabeshima, Y., Yoshida, S., Chisaka, O., Ikenaka, K., & Nabeshima, Y. (2002). The basic helix-loop-helix factor Olig2 is essential for the development of motoneuron and oligodendrocyte lineages. *Current Biology, 12*(13), 1157–1163. https://doi.org/10.1016/S0960-9822(02)00926-0
+
+Wegener, A., Deboux, C., Bachelin, C., Frah, M., Kerninon, C., Seilhean, D., Weider, M., Wegner, M., & Nait-Oumesmar, B. (2015). Gain of Olig2 function in oligodendrocyte progenitors promotes remyelination. *Brain, 138*(1), 120–135. https://doi.org/10.1093/brain/awu375
+
+Yu, Y., Chen, Y., Kim, B., Wang, H., Zhao, C., He, X., Liu, L., Liu, W., Wu, L. M. N., Mao, M., Chan, J. R., Wu, J., & Lu, Q. R. (2013). Olig2 targets chromatin remodelers to enhancers to initiate oligodendrocyte differentiation. *Cell, 152*(1–2), 248–261. https://doi.org/10.1016/j.cell.2012.12.006
+
+Zhou, Q., & Anderson, D. J. (2002). The bHLH transcription factors OLIG2 and OLIG1 couple neuronal and glial subtype specification. *Cell, 109*(1), 61–73. https://doi.org/10.1016/S0092-8674(02)00677-3
+
+Zhou, Q., Wang, S., & Anderson, D. J. (2000). Identification of a novel family of oligodendrocyte lineage-specific basic helix-loop-helix transcription factors. *Neuron, 25*(2), 331–343. https://doi.org/10.1016/S0896-6273(00)80898-3
+
+**Sources:**
+- [Mei et al., 2013 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3865513)
+- [Küspert et al., 2011 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3045606)
+- [Wegener et al., 2015 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4441088)

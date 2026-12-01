@@ -1,0 +1,71 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PU.1 (SPI1) plays a crucial role in macrophage development.,[0];[1];[2];[3];[4];[5];[6];[7];[8];[9],Does PU.1 play a crucial role in macrophage development?,Yes,Yes,
+2,PU.1 (SPI1) plays a crucial role in macrophage maintenance.,[0];[1];[2];[3];[4];[5];[6];[7];[8];[9],Does PU.1 play a crucial role in macrophage maintenance?,Yes,Yes,
+3,PU.1 (SPI1) plays a crucial role in macrophage function.,[0];[1];[2];[3];[4];[5];[6];[7];[8];[9],Does PU.1 play a crucial role in macrophage function?,Yes,Yes,
+4,PU.1 regulates macrophage behavior.,[0];[1];[2];[3];[4];[5];[6];[7];[8];[9],Does PU.1 regulate macrophage behavior?,Yes,Yes,
+5,PU.1 impacts various physiological and pathological processes.,[0];[1];[2];[3];[4];[5];[6];[7];[8];[9],Does PU.1 impact various physiological and pathological processes?,Yes,Yes,
+6,PU.1 is a master regulator of the macrophage/macrophage lineage.,[0],Is PU.1 a master regulator of the macrophage lineage?,Yes,Yes,
+7,PU.1 expression is essential for macrophage development.,[0],Is PU.1 expression essential for macrophage development?,Yes,Yes,
+8,PU.1 expression is essential for macrophage maintenance.,[0],Is PU.1 expression essential for macrophage maintenance?,Yes,Yes,
+9,Deficiency or dysfunction of PU.1 can impair macrophage development.,[0],Can PU.1 deficiency or dysfunction impair macrophage development?,Yes,Yes,
+10,Deficiency or dysfunction of PU.1 can impair macrophage function.,[0],Can PU.1 deficiency or dysfunction impair macrophage function?,Yes,Yes,
+11,Impaired macrophage development and function resulting from PU.1 deficiency or dysfunction can lead to various immune-related disorders.,[0],Can impaired macrophage development and function due to PU.1 deficiency lead to immune-related disorders?,Yes,Idk,The passage does not establish that PU.1 deficiency causes immune-related disorders.
+12,PU.1 is involved in regulating macrophage polarization.,[3],Is PU.1 involved in regulating macrophage polarization?,Yes,Yes,
+13,High levels of PU.1 are associated with M1 macrophages.,[3],Are high PU.1 levels associated with M1 macrophages?,Yes,Idk,The passage associates low PU.1 levels with M1 macrophage differentiation.
+14,Low levels of PU.1 are associated with M2 macrophages.,[3],Are low PU.1 levels associated with M2 macrophages?,Yes,Idk,Reduced PU.1 expression decreased M2 polarization in the reported mouse model.
+15,M1 macrophages are pro-inflammatory.,[6],Are M1 macrophages pro-inflammatory?,Yes,Yes,
+16,M1 macrophages play a crucial role in innate immunity.,[6],Do M1 macrophages play a crucial role in innate immunity?,Yes,Idk,The passage does not specify M1 macrophages' role in innate immunity.
+17,M2 macrophages are anti-inflammatory.,[6],Are M2 macrophages anti-inflammatory?,Yes,Idk,The passage does not discuss M2 macrophages.
+18,M2 macrophages are involved in tissue repair.,[6],Are M2 macrophages involved in tissue repair?,Yes,Idk,The passage does not discuss M2 macrophages.
+19,M2 macrophages are involved in tissue remodeling.,[6],Are M2 macrophages involved in tissue remodeling?,Yes,Idk,The passage does not discuss M2 macrophages.
+20,PU.1 regulates the microglial/macrophage inflammatory response via the PI3K/AKT/mTOR signaling pathway after intracerebral hemorrhage.,[1],Does PU.1 regulate the microglial inflammatory response via PI3K/AKT/mTOR signaling after intracerebral hemorrhage?,Yes,Yes,
+21,PU.1 regulates macrophage differentiation in experimental autoimmune encephalomyelitis.,[5],Does PU.1 regulate macrophage differentiation in experimental autoimmune encephalomyelitis?,Yes,Idk,"PU.1 regulates macrophage differentiation, but its role specifically in EAE is not established."
+22,PU.1 regulates macrophage function in experimental autoimmune encephalomyelitis.,[5],Does PU.1 regulate macrophage function in experimental autoimmune encephalomyelitis?,Yes,Idk,"PU.1 regulates macrophage function, but its role specifically in EAE is not established."
+23,Macrophage polarization towards the M1 phenotype is associated with age-related macular degeneration.,[6],Is M1 macrophage polarization associated with age-related macular degeneration?,Yes,Yes,
+24,PU.1 promotes macrophage accumulation in lung adenocarcinoma.,[8],Does PU.1 promote macrophage accumulation in lung adenocarcinoma?,Yes,Idk,The passage does not mention PU.1.
+25,PU.1 promotes tumor cell dissemination in lung adenocarcinoma.,[8],Does PU.1 promote tumor cell dissemination in lung adenocarcinoma?,Yes,Idk,The passage does not mention PU.1.
+26,"PU.1 is required for the activation of pattern recognition receptors, such as Dectin-1, TLR-2, and TLR-4.",[4],"Is PU.1 required to activate pattern recognition receptors such as Dectin-1, TLR-2, and TLR-4?",Yes,Idk,"PU.1 regulates receptor expression, but the passage does not establish that it activates them."
+27,"Pattern recognition receptors, such as Dectin-1, TLR-2, and TLR-4, are critical for pathogen recognition.",[4],"Are pattern recognition receptors such as Dectin-1, TLR-2, and TLR-4 critical for pathogen recognition?",Yes,Yes,
+28,"Pattern recognition receptors, such as Dectin-1, TLR-2, and TLR-4, are critical for pathogen clearance.",[4],"Are pattern recognition receptors such as Dectin-1, TLR-2, and TLR-4 critical for pathogen clearance?",Yes,Yes,
+29,Overexpression of PU.1 can enhance innate defense against Aspergillus fumigatus.,[0],Can PU.1 overexpression enhance innate defense against Aspergillus fumigatus?,Yes,Idk,The passage does not discuss Aspergillus fumigatus or PU.1 overexpression.
+30,Silencing of PU.1 can impair innate defense against Aspergillus fumigatus.,[0],Can PU.1 silencing impair innate defense against Aspergillus fumigatus?,Yes,Idk,The passage does not discuss defense against Aspergillus fumigatus.
+31,PU.1 is essential for microglia development.,[0],Is PU.1 essential for microglia development?,Yes,Yes,
+32,PU.1 is essential for microglia maintenance.,[0],Is PU.1 essential for microglia maintenance?,Yes,Yes,
+33,Microglia are brain-resident macrophages.,[0],Are microglia brain-resident macrophages?,Yes,Yes,
+34,Deficiency of PU.1 can lead to microglia dysfunction.,[1],Can PU.1 deficiency lead to microglial dysfunction?,Yes,Yes,
+35,Microglia dysfunction resulting from PU.1 deficiency may contribute to neurodegenerative diseases.,[1],Can microglial dysfunction resulting from PU.1 deficiency contribute to neurodegenerative diseases?,Yes,Idk,The passage does not link PU.1-deficient microglial dysfunction to neurodegenerative disease progression.
+36,PU.1 serves a critical role in innate defense against Aspergillus fumigatus via dendritic cell-associated C-type lectin receptor-1 and toll-like receptors-2 and 4 in THP-1-derived macrophages.,[4],Does PU.1 support innate defense against Aspergillus fumigatus via specific receptors in THP-1-derived macrophages?,Yes,Yes,
+37,PU.1 is a transcription factor.,[5],Is PU.1 a transcription factor?,Yes,Yes,
+38,PU.1 is expressed in myeloid cells.,[5],Is PU.1 expressed in myeloid cells?,Yes,Yes,
+39,PU.1 targets PU.1.,[5],Does PU.1 target itself?,Yes,Idk,The passage does not unambiguously establish PU.1 self-targeting.
+40,PU.1-mediated macrophage polarization aggravates age-related macular degeneration.,[6],Does PU.1-mediated macrophage polarization aggravate age-related macular degeneration?,Yes,Yes,
+41,The interaction between PU.1 and another Ets family transcription factor promotes macrophage-specific basal transcription initiation.,[7],Does interaction between PU.1 and another Ets family transcription factor promote macrophage-specific basal transcription initiation?,Yes,Yes,
+42,The LINC01094/SPI1/CCL7 axis promotes macrophage accumulation in lung adenocarcinoma.,[8],Does the LINC01094/SPI1/CCL7 axis promote macrophage accumulation in lung adenocarcinoma?,Yes,Yes,
+43,The LINC01094/SPI1/CCL7 axis promotes tumor cell dissemination.,[8],Does the LINC01094/SPI1/CCL7 axis promote tumor cell dissemination?,Yes,Yes,
+44,PU.1 is critical for Ccl22 gene expression in dendritic cells.,[9],Is PU.1 critical for Ccl22 gene expression in dendritic cells?,Yes,Yes,
+45,PU.1 is critical for Ccl22 gene expression in macrophages.,[9],Is PU.1 critical for Ccl22 gene expression in macrophages?,Yes,Yes,
+46,PU.1 is targeted by microRNA-150.,[5],Is PU.1 targeted by microRNA-150?,Yes,Yes,
+47,microRNA-150 regulates macrophage differentiation.,[5],Does microRNA-150 regulate macrophage differentiation?,Yes,Yes,
+48,microRNA-150 regulates macrophage function.,[5],Does microRNA-150 regulate macrophage function?,Yes,Yes,
+49,The relationship between PU.1 and other microRNAs that target PU.1 is not well understood.,[2],Is the relationship between PU.1 and other microRNAs that target it not well understood?,Yes,Idk,The passage does not discuss microRNAs targeting PU.1.
+50,The lncRNA LOUP regulates SPI1 in cis in a highly conserved manner.,[2],Does the lncRNA LOUP regulate SPI1 in cis in a highly conserved manner?,Yes,Yes,
+51,PU.1 is a target of microRNA-150-5p.,[5],Is PU.1 a target of microRNA-150-5p?,Yes,Yes,
+52,microRNA-150-5p regulates macrophage differentiation.,[5],Does microRNA-150-5p regulate macrophage differentiation?,Yes,Yes,
+53,microRNA-150-5p regulates macrophage function.,[5],Does microRNA-150-5p regulate macrophage function?,Yes,Yes,
+54,PU.1 regulates Ccl22 gene expression in dendritic cells.,[9],Does PU.1 regulate Ccl22 gene expression in dendritic cells?,Yes,Yes,
+55,PU.1 regulates Ccl22 gene expression in macrophages.,[9],Does PU.1 regulate Ccl22 gene expression in macrophages?,Yes,Yes,
+56,Some studies suggest that PU.1 promotes M1 macrophage polarization.,[6],Do some studies suggest that PU.1 promotes M1 macrophage polarization?,Yes,Yes,
+57,Some studies suggest that PU.1 promotes M2 macrophage polarization.,[8],Do some studies suggest that PU.1 promotes M2 macrophage polarization?,Yes,Idk,The passage does not mention PU.1.
+58,PU.1 has been implicated in age-related macular degeneration.,[6],Has PU.1 been implicated in age-related macular degeneration?,Yes,Yes,
+59,PU.1 has been implicated in sarcopenia.,[3],Has PU.1 been implicated in sarcopenia?,Yes,Yes,
+60,PU.1 has been implicated in cancer.,[8],Has PU.1 been implicated in cancer?,Yes,Idk,The passage does not mention PU.1.
+61,"PU.1 plays a critical role in regulating macrophage function in age-related macular degeneration, sarcopenia, and cancer.",[1],"Does PU.1 play a critical role in regulating macrophage function in age-related macular degeneration, sarcopenia, and cancer?",Yes,Idk,The passage does not discuss PU.1’s macrophage role in these diseases.
+62,"PU.1 contributes to disease progression in age-related macular degeneration, sarcopenia, and cancer.",[1],"Does PU.1 contribute to disease progression in age-related macular degeneration, sarcopenia, and cancer?",Yes,Idk,The passage does not discuss PU.1’s contribution to progression of these diseases.
+63,LINC01094 binds to SPI1.,[8],Does LINC01094 bind to SPI1?,Yes,Yes,
+64,LINC01094 binding to SPI1 promotes SPI1 nuclear translocation.,[8],Does LINC01094 binding to SPI1 promote SPI1 nuclear translocation?,Yes,Yes,
+65,LINC01094 binding to SPI1 and promotion of SPI1 nuclear translocation leads to M2 macrophage accumulation.,[8],Does LINC01094 binding to SPI1 and promoting its nuclear translocation lead to M2 macrophage accumulation?,Yes,Yes,
+66,LINC01094 binding to SPI1 and promotion of SPI1 nuclear translocation leads to tumor cell dissemination.,[8],Does LINC01094 binding to SPI1 and promoting its nuclear translocation lead to tumor cell dissemination?,Yes,Yes,
+67,PU.1 transactivates the Ccl22 gene in dendritic cells.,[9],Does PU.1 transactivate the Ccl22 gene in dendritic cells?,Yes,Yes,
+68,PU.1 transactivates the Ccl22 gene in macrophages.,[9],Does PU.1 transactivate the Ccl22 gene in macrophages?,Yes,Yes,
+69,PU.1 is a multifunctional transcription factor.,[2],Is PU.1 a multifunctional transcription factor?,Yes,Yes,
+70,Dysregulation of PU.1 can lead to various immune-related disorders and diseases.,[2];[3];[6];[8],Can PU.1 dysregulation lead to various immune-related disorders and diseases?,Yes,Idk,The passage does not mention PU.1.

@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,APOE4 is the strongest common genetic risk factor for late-onset Alzheimer's disease (AD).,"(Corder et al., 1993)",Idk,overstated,The paper identifies APOE4 as a major risk factor but does not establish that it is the strongest.
+18,Much of the mechanistic evidence on how APOE4 increases AD risk comes from mouse models.,"(Montagne et al., 2020)",Idk,overstated,The cited paper does not quantify how much mechanistic evidence on APOE4 comes from mouse models.

@@ -1,0 +1,17 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"Across studies, PU.1 is a lineage-determining factor.",[1];[2];[3],Is PU.1 a lineage-determining factor across studies?,Yes,Yes,
+2,"Across studies, PU.1 is required for monocyte development.",[1];[2];[3],Is PU.1 required for monocyte development across studies?,Yes,Yes,
+3,"Across studies, PU.1 is required for macrophage development.",[1];[2];[3],Is PU.1 required for macrophage development across studies?,Yes,Yes,
+4,"In primary macrophages, PU.1 helps select many cell-specific enhancer-like elements through collaboration with C/EBP and AP-1.",[1],Does PU.1 help select cell-specific enhancer-like elements in primary macrophages through collaboration with C/EBP and AP-1?,Yes,Yes,
+5,PU.1 is a direct Zbtb14 target.,[2],Is PU.1 a direct Zbtb14 target?,Yes,Yes,
+6,PU.1 helps maintain access to macrophage-specific genes.,[2],Does PU.1 help maintain access to macrophage-specific genes?,Yes,Yes,
+7,"In zebrafish, reduced PU.1 activity is associated with fewer macrophages.",[2],Is reduced PU.1 activity associated with fewer macrophages in zebrafish?,Yes,Yes,
+8,"In zebrafish, PU.1 overexpression expands the macrophage population.",[2],Does PU.1 overexpression expand the macrophage population in zebrafish?,Yes,Idk,The passage does not report a PU.1 overexpression experiment.
+9,Embryos with inactive Spi1 lacked Lyve1+ CD45low perivascular macrophages in the brain parenchyma.,[3],Did embryos with inactive Spi1 lack Lyve1+ CD45low perivascular macrophages in the brain parenchyma?,Yes,Yes,
+10,Some perivascular macrophages had downregulated PU.1.,[3],Have some perivascular macrophages downregulated PU.1?,Yes,Yes,
+11,Macrophage-specific PU.1-bound regions were enriched for C/EBP and AP-1 motifs.,[4],Are macrophage-specific PU.1-bound regions enriched for C/EBP and AP-1 motifs?,Yes,Yes,
+12,Macrophage-specific PU.1-bound regions were depleted for B-cell motifs.,[4],Are macrophage-specific PU.1-bound regions depleted for B-cell motifs?,Yes,Yes,
+13,"In LXRα/β-deficient macrophages, the PU.1 cistrome around macrophage-specific LXRβ-bound sites was not significantly altered.",[4],Is the PU.1 cistrome around macrophage-specific LXRβ-bound sites not significantly altered in LXRα/β-deficient macrophages?,Yes,Yes,
+14,"In LXRα/β-deficient macrophages, H3K4me1 patterns around macrophage-specific LXRβ-bound sites were not significantly altered.",[4],Are H3K4me1 patterns around macrophage-specific LXRβ-bound sites not significantly altered in LXRα/β-deficient macrophages?,Yes,Yes,
+15,PU.1 showed stronger genome-wide binding in monocyte-derived alveolar macrophages than in tissue-resident macrophages.,[5],Does PU.1 show stronger genome-wide binding in monocyte-derived alveolar macrophages than in tissue-resident macrophages?,Yes,Yes,
+16,PU.1 showed stronger association with open chromatin in monocyte-derived alveolar macrophages than in tissue-resident macrophages.,[5],Does PU.1 show stronger association with open chromatin in monocyte-derived alveolar macrophages than in tissue-resident macrophages?,Yes,Yes,

@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+5,"In the reported analysis, no TCF7L2-specific islet-function findings were reported.",[2],No,wrong_fact,The passage reports TCF7L2-specific findings on insulin secretion and glucagon suppression.
+8,"Across populations, TCF7L2 risk variants are associated with faster pancreatic β-cell decline.",[1],Idk,overstated,"Faster β-cell decline was reported in a French cohort, not across populations."

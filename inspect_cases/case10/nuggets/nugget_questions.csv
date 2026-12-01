@@ -1,0 +1,6 @@
+id,claim,question,claim_answer,category
+1,HK3 upregulation during retinoic acid-induced neutrophil differentiation of acute promyelocytic leukemia cells depends on CEBPA.,Does CEBPA regulate HK3 during neutrophil differentiation?,Yes,role
+2,KLF5 upregulation during retinoic acid-induced neutrophil differentiation of acute promyelocytic leukemia cells depends on CEBPA.,Does CEBPA regulate KLF5 during neutrophil differentiation?,Yes,role
+3,The study reports direct CEBPA regulation of HK3 in the context of neutrophil differentiation.,Does CEBPA directly regulate HK3 during neutrophil differentiation?,Yes,mechanism
+4,The authors suggest that CEBPA regulates KLF5 indirectly; this mechanism remains tentative.,Does CEBPA regulate KLF5 indirectly during neutrophil differentiation?,Yes,mechanism
+5,The study used G-CSFR expression to validate impaired retinoic acid-induced neutrophil differentiation after CEBPA knockdown.,Does CEBPA loss impair neutrophil differentiation?,Yes,outcome

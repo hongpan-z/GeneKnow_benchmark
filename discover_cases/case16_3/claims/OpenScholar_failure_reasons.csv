@@ -1,0 +1,28 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,ESR1 mutations are a critical factor in the development of breast cancer.,[0];[1];[2];[3];[4],Idk,overstated,"The paper discusses treatment resistance, not whether ESR1 mutations are critical to breast cancer development."
+3,The presence of ESR1 mutations has been associated with an increased risk of breast cancer.,[0],Idk,evidence_absent,The passage does not address breast cancer risk associated with ESR1 mutations.
+14,ESR1 mutations have been associated with a worse prognosis in patients with metastatic disease.,[2],Idk,evidence_absent,The passage does not establish an association between ESR1 mutations and worse overall prognosis.
+18,ESR1 mutations are a key factor in promoting immune escape.,[0];[1],Idk,overstated,The passage says mutations promote immune escape but does not establish that they are a key factor.
+19,ESR1 mutations have been associated with a higher rate of rising bESR1mut detection.,[4],Idk,evidence_absent,The passage does not associate baseline ESR1 mutations with higher subsequent rising mutation detection.
+20,"ESR1 mutations have been associated with a higher rate of metastatic disease, including lung metastases.",[2],Idk,overstated,"Lung metastases were more common, but the paper did not compare overall metastatic disease rates."
+24,"ESR1 mutations have been associated with a higher risk of breast cancer in certain populations, such as those with a rs9397435[G allele.",[5],Idk,wrong_fact,"The cited passage identifies rs9397435 as near ESR1, not as an ESR1 mutation."
+26,ESR1 mutations have a higher detection rate in lung metastases compared to wild-type cases.,[2],Idk,overstated,"Lung metastases were more common in mutant cases, but the paper did not compare detection rates by site."
+30,Targeting ESR1 mutations may improve overall survival in patients with advanced breast cancer.,[0];[7],Idk,overstated,Overall survival data were immature and did not establish an improvement from targeting ESR1 mutations.
+32,Targeting ESR1 mutations may help overcome ESR1 mutation-associated resistance to endocrine therapy.,[0],Idk,evidence_absent,The passage does not show that targeting mutations overcomes endocrine resistance.
+33,"ESR1 mutations may be associated with changes in the tumor microenvironment, including increased immune cell infiltration.",[1],No,wrong_fact,"The paper reports decreased, not increased, immune cell infiltration in ESR1-mutated tumors."
+34,The role of ESR1 mutations in breast cancer is complex.,[5],Idk,evidence_absent,The passage reports equivocal findings but does not establish the role of ESR1 mutations.
+35,The role of ESR1 mutations in breast cancer may vary depending on the specific mutation.,[5],Idk,evidence_absent,The passage does not establish how specific ESR1 mutations affect breast cancer.
+36,The role of ESR1 mutations in breast cancer may vary depending on the patient's genetic background.,[5],Idk,evidence_absent,"Ancestry affects nearby SNP tagging, but effects of ESR1 mutations by genetic background are unclear."
+38,Further research is needed to develop effective therapeutic strategies for breast cancer.,[4],Idk,evidence_absent,The passage describes therapies and trials but does not establish a need to develop effective strategies.
+39,Estrogen receptor α (ERα) is a steroid hormone receptor.,[1],Idk,evidence_absent,The passage does not identify ERα as a steroid hormone receptor.
+40,Estrogen receptor α (ERα) plays a crucial role in the development of breast cancer.,[1],Idk,evidence_absent,The passage does not establish ERα’s role in breast cancer development.
+41,Estrogen receptor α (ERα) plays a crucial role in the progression of breast cancer.,[1],Idk,evidence_absent,The passage does not establish a crucial role for ERα in cancer progression.
+42,ERα is activated by estrogen.,[2],Idk,evidence_absent,The passage does not state that estrogen activates ERα.
+43,Estrogen binds to the ligand-binding domain (LBD) of ERα.,[2],Idk,evidence_absent,The passage does not specify where estrogen binds ERα.
+44,Estrogen binding to the ligand-binding domain (LBD) of ERα leads to the recruitment of co-activators.,[2],Idk,evidence_absent,The passage does not discuss co-activator recruitment.
+45,Estrogen binding to the ligand-binding domain (LBD) of ERα leads to the transcription of target genes.,[2],Idk,evidence_absent,The passage does not describe target gene transcription following estrogen binding.
+46,ERα is overexpressed in breast cancer.,[1],Idk,overstated,"The passage says tumors express ER, but does not establish ERα overexpression."
+47,ERα is hyperactivated in breast cancer.,[1],Idk,overstated,"The passage describes constitutive activation from mutations, not general ERα hyperactivation in breast cancer."
+48,Overexpression and hyperactivation of ERα in breast cancer lead to the uncontrolled growth of cancer cells.,[1],Idk,evidence_absent,The passage does not link ERα overexpression and hyperactivation to uncontrolled cancer-cell growth.
+52,The ESR1 mutations Y537S and D538G are observed in approximately 30-40% of metastatic breast cancer patients.,[3],Idk,evidence_absent,The passage does not mention Y537S or D538G or their prevalence.
+53,The presence of ESR1 mutations is associated with poor clinical outcomes.,[3],Idk,evidence_absent,The passage does not establish an association between ESR1 mutations and poor clinical outcomes.

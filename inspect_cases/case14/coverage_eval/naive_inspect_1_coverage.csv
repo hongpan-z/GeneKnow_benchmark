@@ -1,11 +1,10 @@
 id,claim,question,claim_answer,summary_answer,answer_note
-1,"In colorectal cancer cells, KLF4 upregulates p21.",Does KLF4 upregulate p21 in colorectal cancer cells?,Yes,Yes,
-2,"In colorectal cancer cells, KLF4 upregulates NDRG2.",Does KLF4 upregulate NDRG2 in colorectal cancer cells?,Yes,Yes,
-3,"In colorectal cancer cells, KLF4 downregulates cyclin D1.",Does KLF4 downregulate cyclin D1 in colorectal cancer cells?,Yes,Yes,
-4,"In colorectal cancer cells, KLF4 downregulates GINS4.",Does KLF4 downregulate GINS4 in colorectal cancer cells?,Yes,Yes,
-5,"In human colorectal cancer tissues and in mouse models of colorectal cancer, KLF4 functions as a tumor suppressor.",Does KLF4 function as a tumor suppressor in human colorectal cancer tissues and mouse models?,Yes,Yes,
-6,KLF4 inhibits colorectal cancer tumor growth in mice.,Does KLF4 inhibit colorectal cancer tumor growth in mice?,Yes,Yes,
-7,KLF4 restrains colorectal cancer cell proliferation by upregulating p21.,Does KLF4 restrain colorectal cancer cell proliferation by upregulating p21?,Yes,Yes,
-8,KLF4 restrains colorectal cancer cell proliferation by upregulating NDRG2.,Does KLF4 restrain colorectal cancer cell proliferation by upregulating NDRG2?,Yes,Yes,
-9,KLF4 restrains colorectal cancer cell proliferation by downregulating cyclin D1.,Does KLF4 restrain colorectal cancer cell proliferation by downregulating cyclin D1?,Yes,Yes,
-10,KLF4 restrains colorectal cancer cell proliferation by downregulating GINS4.,Does KLF4 restrain colorectal cancer cell proliferation by downregulating GINS4?,Yes,Yes,
+1,KLF4 acts as a tumor suppressor and inhibits colorectal cancer growth in mice.,Does KLF4 suppress colorectal cancer growth in mice?,Yes,Yes,
+2,KLF4 is downregulated in human colorectal cancer tissue relative to normal mucosa.,Is KLF4 expression reduced in human colorectal cancer tissue compared with normal mucosa?,Yes,Yes,
+3,The review associates low KLF4 expression with poor overall survival in a statement encompassing colorectal and other carcinomas.,Is low KLF4 expression associated with poor overall survival in colorectal cancer?,Yes,Idk,The passage does not discuss overall survival.
+4,The review reports that KLF4 inhibits colorectal cancer cell proliferation in part by upregulating p21.,Does KLF4 inhibit colorectal cancer cell proliferation?,Yes,Yes,
+5,The review associates KLF4 deficiency with tumor development through epithelial-to-mesenchymal transition in its colorectal cancer discussion.,Is KLF4 deficiency associated with colorectal cancer development through epithelial-to-mesenchymal transition?,Yes,Yes,
+6,"MicroRNA-92a and microRNA-10b downregulate KLF4 and promote colorectal cancer growth, migration, proliferation, and metastasis.",Do microRNA-92a and microRNA-10b downregulate KLF4 to promote colorectal cancer progression?,Yes,Yes,
+7,In colon cells CDX2 upregulates KLF4 by binding the KLF4 promoter and reducing H3K4me3 association with KDM5B.,Does CDX2 upregulate KLF4 by binding its promoter in colon cells?,Yes,Idk,The passage does not mention CDX2.
+8,KLF4 deficiency accelerates progression of colitis and colon cancer.,Does KLF4 deficiency accelerate colitis progression?,Yes,Yes,
+9,"In a clinical trial, metformin had a positive effect on colorectal cancer by increasing KLF4 expression.",Does metformin increase KLF4 expression in colorectal cancer?,Yes,Idk,The passage does not mention metformin.

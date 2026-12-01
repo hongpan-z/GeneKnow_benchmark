@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,"In H441 lung cells, cotransfected TTF-1 specifically activated the SP-B gene promoter.","(Bohinski et al., 1994)",Idk,overstated,"TTF-1 activated the SP-B promoter in transactivation experiments in HeLa cells, not established H441 cells."
+4,"In H441 lung cells, cotransfected TTF-1 specifically activated the SP-C gene promoter.","(Bohinski et al., 1994)",Idk,overstated,"TTF-1 activated the SP-C promoter, but the paper passage does not establish this in H441 cells."
+5,"In H441 lung cells, cotransfected TTF-1 specifically activated the SP-A gene promoter.","(Bohinski et al., 1994)",Idk,overstated,"TTF-1 activated the SP-A promoter, but the paper passage does not establish this in H441 cells."
+6,"In H441 lung cells, cotransfected TTF-1 specifically activated the CCSP gene promoter.","(Bohinski et al., 1994)",Idk,overstated,"TTF-1 activated the CCSP promoter, but the paper passage does not establish this in H441 cells."

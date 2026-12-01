@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+5,The relationship between PU.1 and macrophage biology is context- and cell-type-dependent.,[3],Idk,evidence_absent,The cited passage does not discuss PU.1’s context- or cell-type-dependent roles.
+7,"In lung adenocarcinoma co-culture models, SPI1 contributed to ITGβ8 transcription in tumor cells.",[3],Idk,evidence_absent,"The note identifies discussion of ITGβ8, but provides no evidence for SPI1-driven transcription in co-culture."

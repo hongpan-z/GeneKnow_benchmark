@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,FOXR2 binding stabilized MYCN protein in tested FOXR2-expressing extracranial neuroblastoma cell lines.,[1],Idk,overstated,"Binding and stabilization were shown in transfected 293T cells, not specifically in the claimed neuroblastoma cell lines."
+19,Extracranial neuroblastoma evidence concerning FOXR2 mechanisms comes from observational cohorts and two cell lines.,[4],Idk,evidence_absent,The cited passage does not describe extracranial neuroblastoma evidence or two cell lines.
+20,Evidence concerning CNS FOXR2 mechanisms relies substantially on experimental models and retrospective tumor series.,[4],Idk,overstated,The paper describes retrospective tumor analyses but does not establish substantial reliance on experimental models.

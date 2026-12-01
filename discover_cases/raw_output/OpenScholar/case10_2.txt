@@ -1,0 +1,26 @@
+## CEBPA — neutrophils or granulocytes
+
+**Query:** What functional relationships between CEBPA and neutrophils or granulocytes have been directly reported in peer-reviewed research articles?
+
+Recent peer-reviewed research articles have reported several functional relationships between CEBPA and neutrophils or granulocytes. One study found that the CEBPA-saRNA delivery vehicle, artificial neutrophil, was effective in treating acute lung injury/acute respiratory distress syndrome (ALI/ARDS) by delivering saRNA targeting CEBPA and promoting M2 polarization [1]. 
+
+In addition, CEBPA has been shown to restrict alveolar type 2 cell plasticity during development and injury-repair, and its repression is associated with impaired AT2 cell identity and disrupted tissue homeostasis, leading to lung fibrosis [3][6]. Furthermore, CEBPA has been found to target the nuclear long noncoding transcript LSP1P5, which modulates ECM component deposition in keloids, and its upregulation can alleviate fibrosis [5]. 
+
+Other studies have also investigated the role of neutrophils in various diseases, including COVID-19, where they play a crucial role in disease progression and severity [7]. Neutrophils have been found to exhibit phenotypic heterogeneity and disease-specific alterations in COVID-19, and their dysregulation could significantly impact the disease [7]. Additionally, low-density granulocytes have been identified as a distinct population of neutrophils that play a role in disease progression [8]. 
+
+In cancer, neutrophils have been found to undergo reprogramming within the tumor microenvironment, leading to the formation of pro-angiogenic neutrophils that support tumor growth [9]. These reprogrammed neutrophils can express high levels of vascular endothelial growth factor alpha (VEGFα) and contribute to blood vessel formation within the tumor core. The reprogramming process involves the convergence of immature and mature neutrophils into a terminal neutrophil state, denoted as T3, which is characterized by the expression of dcTRAIL-R1 and VEGFα. This reprogramming process is deterministic and is driven by the tumor environment, allowing neutrophils to adapt to the hypoxic and nutrient-poor conditions within the tumor core, where they can optimally exert their pro-angiogenic function. The emergence of tumor reprogramming reflects the adaptability of neutrophils to environmental cues, allowing them to consolidate their protumoral responses [9]. 
+
+In summary, these studies demonstrate the importance of CEBPA in regulating granulocytic differentiation and function, and highlight the complex relationships between CEBPA, neutrophils, and granulocytes in various diseases, including COVID-19 and cancer [0].
+
+**References**
+
+- [0] P. Shyamsunder, Mahalakshmi Shanmugasundaram, A. Mayakonda, P. Dakle, Weoi Woon Teoh, Lin Han et al.. Identification of a novel enhancer of CEBPE essential for granulocytic differentiation.. n.d.. Citations: 55. https://www.semanticscholar.org/paper/b8789f722840004de9e2c6eece1d9b507e92252a
+- [1] Ling-Min Zhang, Sheng Chen, ZhouYikang Zheng, Yin-Shan Lin, Chen Wang, Ying-Jie Gong et al.. Artificial Neutrophil-Mediated CEBPA-saRNA Delivery to Ameliorate ALI/ARDS.. n.d.. Citations: 13. https://www.semanticscholar.org/paper/dfb5937444dbc1d9bdbcca7f14f911541edd4fc2
+- [3] Dalia Hassan, Ji-Chao Chen. CEBPA restricts alveolar type 2 cell plasticity during development and injury-repair. n.d.. Citations: 21. https://www.semanticscholar.org/paper/90dffe173298394059ab737a8ed9a38e16412214
+- [5] Shu-Chen Gu, Xin Huang, Shen-Ying Luo, Yun-Han Liu, Yimin Khoong, Hsin Liang et al.. Targeting the nuclear long noncoding transcript LSP1P5 abrogates extracellular matrix deposition by trans-upregulating CEBPA in keloids. n.d.. Citations: 18. https://www.semanticscholar.org/paper/5e35bc6b26c69c55530636bda5b67b2f03f26f8c
+- [6] Q. Tan, J. Wellmerling, Shengren Song, Sara Dresler, J. Meridew, Kyoung M. Choi et al.. Targeting CEBPA to restore cellular identity and tissue homeostasis in pulmonary fibrosis. n.d.. Citations: 14. https://www.semanticscholar.org/paper/188d4597645f3d8c8c452fe504916d409ce590db
+- [7] M. Lourda, M. Dzidic, L. Hertwig, H. Bergsten, L. P. Palma Medina, I. Sinha et al.. High-dimensional profiling reveals phenotypic heterogeneity and disease-specific alterations of granulocytes in COVID-19. n.d.. Citations: 83. https://www.semanticscholar.org/paper/8fa0584829b030fd4fd01fde9a24f48ab6beed5b
+- [8] Luz E. Cabrera, P. Pekkarinen, Maria Alander, Kirsten Nowlan, Ngoc Anh Nguyen, S. Jokiranta et al.. Characterization of low-density granulocytes in COVID-19. n.d.. Citations: 72. https://www.semanticscholar.org/paper/2baf0b0149b4a4ee38003e810baeaa47c9ce6f88
+- [9] M. Ng, Immanuel Kwok, Leonard Tan, Chang-Ming Shi, Daniela Cerezo-Wallis, Ying-Rou Tan et al.. Deterministic reprogramming of neutrophils within tumors. n.d.. Citations: 372. https://www.semanticscholar.org/paper/02e0f3ebafdd9bd1af8ff7a24544a9b98cf45691
+
+---

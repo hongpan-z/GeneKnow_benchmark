@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,APOE4 has increased odds ratios for late-onset AD in female carriers.,[1],Idk,evidence_absent,The cited passage does not report odds ratios for female APOE4 carriers.
+13,Astrocyte priming is crucial for microglial Aβ clearance.,[9],Idk,overstated,"The paper supports enhanced clearance, but does not establish astrocyte priming as necessary."
+15,APOE4-dependent neutrophil–microglia interactions drive cognitive impairment in female carriers with Alzheimer’s disease via IL-17F.,[2],Idk,overstated,Human findings are associative; causal evidence for the IL-17F mechanism comes from mice.

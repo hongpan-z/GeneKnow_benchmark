@@ -1,0 +1,39 @@
+### **Synopsis**
+
+Programmed death-ligand 1 (PD-L1) contributes to immune evasion in non-small cell lung cancer (NSCLC) through its interaction with programmed cell death protein 1 (PD-1). In NSCLC cell lines, epidermal growth factor receptor (EGFR) activation increased PD-L1 expression through ERK1/2–c-Jun signaling, and coculture experiments demonstrated that EGFR-induced PD-L1 promoted T-cell apoptosis through the PD-1/PD-L1 pathway (Chen et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In mouse models of EGFR-driven lung adenocarcinoma, increased PD-L1 expression accompanied reduced cytotoxic T-cell abundance and increased markers of T-cell exhaustion, while PD-1 blockade improved effector T-cell function and prolonged survival (Akbay et al., 2013).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Immunohistochemical analysis of 164 surgically resected NSCLC specimens revealed that elevated PD-L1 expression was independently associated with activating EGFR mutations, adenocarcinoma histology, and shorter overall survival (Azuma et al., 2014).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Direct clinical evidence for targeting PD-L1 was provided by the randomized phase III OAK trial, in which atezolizumab, an anti-PD-L1 antibody, prolonged overall survival compared with docetaxel in previously treated NSCLC. Patients with the highest PD-L1 expression experienced median overall survival of 20.5 versus 8.9 months, while patients with low or undetectable expression also experienced a survival benefit (Rittmeyer et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;These findings establish experimentally supported roles for PD-L1 in immune suppression and demonstrate its therapeutic relevance in the specific NSCLC models and patient populations investigated.
+
+
+
+### **References (APA 7th edition)**
+
+Akbay, E. A., Koyama, S., Carretero, J., Altabef, A., Tchaicha, J. H., Christensen, C. L., Mikse, O. R., Cherniack, A. D., Beauchamp, E. M., Pugh, T. J., Wilkerson, M. D., Fecci, P. E., Butaney, M., Reibel, J. B., Soucheray, M., Cohoon, T. J., Jänne, P. A., Meyerson, M., Hayes, D. N., … Wong, K.-K. (2013). Activation of the PD-1 pathway contributes to immune escape in EGFR-driven lung tumors. *Cancer Discovery, 3*(12), 1355–1363. [https://doi.org/10.1158/2159-8290.CD-13-0310](https://doi.org/10.1158/2159-8290.CD-13-0310?utm_source=chatgpt.com)
+
+Azuma, K., Ota, K., Kawahara, A., Hattori, S., Iwama, E., Harada, T., Matsumoto, K., Takayama, K., Takamori, S., Kage, M., Hoshino, T., Nakanishi, Y., & Okamoto, I. (2014). Association of PD-L1 overexpression with activating EGFR mutations in surgically resected nonsmall-cell lung cancer. *Annals of Oncology, 25*(10), 1935–1940. [https://doi.org/10.1093/annonc/mdu242](https://doi.org/10.1093/annonc/mdu242?utm_source=chatgpt.com)
+
+Chen, N., Fang, W., Zhan, J., Hong, S., Tang, Y., Kang, S., Zhang, Y., He, X., Zhou, T., Qin, T., Huang, Y., Yi, X., & Zhang, L. (2015). Upregulation of PD-L1 by EGFR activation mediates the immune escape in EGFR-driven NSCLC: Implication for optional immune targeted therapy for NSCLC patients with EGFR mutation. *Journal of Thoracic Oncology, 10*(6), 910–923. [https://doi.org/10.1097/JTO.0000000000000500](https://doi.org/10.1097/JTO.0000000000000500?utm_source=chatgpt.com)
+
+Rittmeyer, A., Barlesi, F., Waterkamp, D., Park, K., Ciardiello, F., von Pawel, J., Gadgeel, S. M., Hida, T., Kowalski, D. M., Dols, M. C., Cortinovis, D. L., Leach, J., Polikoff, J., Barrios, C., Kabbinavar, F., Frontera, O. A., De Marinis, F., Turna, H., Lee, J.-S., … Gandara, D. R. (2017). Atezolizumab versus docetaxel in patients with previously treated non-small-cell lung cancer (OAK): A phase 3, open-label, multicentre randomised controlled trial. *The Lancet, 389*(10066), 255–265. [https://doi.org/10.1016/S0140-6736(16)32517-X](https://doi.org/10.1016/S0140-6736\(16\)32517-X?utm_source=chatgpt.com)

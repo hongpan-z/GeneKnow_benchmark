@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+8,"In chronic lymphocytic leukemia (CLL), NOTCH1 mutations were independently associated with shorter time to treatment.","(Rossi et al., 2012)",Idk,overstated,"The paper reports shorter time to treatment, but does not establish that NOTCH1 mutations are independently associated with it."
+9,"In chronic lymphocytic leukemia (CLL), NOTCH1 mutations were independently associated with an increased risk of Richter transformation.","(Rossi et al., 2012)",Idk,overstated,"The paper reports increased transformation risk, but does not establish that NOTCH1 mutations are independently associated with it."

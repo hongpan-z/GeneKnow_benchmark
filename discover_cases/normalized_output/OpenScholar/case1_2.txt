@@ -1,0 +1,20 @@
+## Synopsis
+
+SOX9 has been found to play a crucial role in the development and function of astrocytes in various studies.
+
+1. SOX9 is an essential transcriptional regulator of mature astrocyte function: The study by [3] found that SOX9 is almost exclusively expressed by astrocytes in the adult brain, except for ependymal cells and neurogenic regions, and that it plays a crucial role in maintaining astrocyte function and circuit activity. This study also found that SOX9 is upregulated in reactive astrocytes in various settings, including a murine model of amyotrophic lateral sclerosis (ALS), middle cerebral artery occlusion, and multiple mini-strokes.
+
+SOX9 promotes the phagocytosis of amyloid beta (Aβ) plaques by astrocytes [2]. The study by [2] found that SOX9 overexpression in astrocytes in Alzheimer's disease models clears existing Aβ plaques and preserves cognitive function. Mechanistically, SOX9 promotes the phagocytosis of Aβ plaques by astrocytes through the regulation of the phagocytic receptor MEGF10.
+
+ SOX9 regulates hexokinase 1 (Hk1) and controls neuroinflammatory astrocyte subtypes [7]. The study by [7] identified that SOX9 transcriptionally regulates Hk1, the enzyme that catalyzes the rate-limiting first step of glycolysis. Nerve damage induces abnormal SOX9 phosphorylation, triggering aberrant Hk1 activation for high-rate astrocytic glycolysis. Targeted modulation of the SOX9-Hk1 axis specifically dampens neuroinflammatory astrocyte subsets, promoting long-lasting pain relief. 
+
+SOX9 is involved in the differentiation of embryonic neural stem cells to astrocytes [5]. The study by [5] found that SOX9 is involved in the differentiation of embryonic neural stem cells to astrocytes through the activation of the ERK1/2-SOX9 signaling pathway. NF-α1, a new neurotrophic factor, promotes the differentiation of embryonic stem cells to GFAP-positive astrocytes through the regulation of SOX9.
+
+ 5. SOX9 is a nuclear marker for astrocytes in the
+
+## References
+
+- [2] Dongjoo Choi, Sanjana Murali, Wookbong Kwon, Jun-Sung Woo, Eun-Ah Christine Song, Yeunjung Ko et al.. Astrocytic Sox9 overexpression in Alzheimer’s disease mouse models promotes Aβ plaque phagocytosis and preserves cognitive function. n.d.. https://www.semanticscholar.org/paper/f088a9d64eb2a05d8fe6ef4081ca0df23a79f4f2
+- [3] Wei Sun, A. Cornwell, Jia-Shu Li, Sisi Peng, M. Osório, Nadia Aalling et al.. SOX9 Is an Astrocyte-Specific Nuclear Marker in the Adult Brain Outside the Neurogenic Regions. n.d.. https://www.semanticscholar.org/paper/6ed71bc5e35529589945e86c9ad72afdd8559317
+- [5] Prabhuanand Selvaraj, Lan Xiao, Cheol Lee, S. Murthy, N. Cawley, M. Lane et al.. Neurotrophic factor-α1: A key Wnt-β-catenin dependent anti-proliferation factor and ERK-Sox9 activated inducer of embryonic neural stem cell differentiation to astrocytes in neurodevelopment. n.d.. https://www.semanticscholar.org/paper/874d9afd7402c8b0c21ec0171a7a03d31da26c52
+- [7] Yong-Long Chen, Y. Liao, Hua-Zhang Zhu, Zhaoming Wu, Yutong Wan, Xianglan Feng et al.. Sox9 regulation of hexokinase 1 controls neuroinflammatory astrocyte subtypes in a rat model of neuropathic pain. n.d.. https://www.semanticscholar.org/paper/94689306d43926064c962f6d4f5e111ba961eff2

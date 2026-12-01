@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+9,"Deletion of Nkx2-1 in mature AT2 cells reduced chromatin accessibility at AT2-specific regulatory regions, including the Sftpb promoter.","(Little et al., 2021)",Idk,overstated,The paper supports NKX2-1 dependence at Sftpb sites but does not identify the Sftpb promoter as one of them.

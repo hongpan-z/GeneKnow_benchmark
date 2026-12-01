@@ -1,0 +1,29 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"One study found that artificial neutrophil, a CEBPA-saRNA delivery vehicle, was effective in treating acute lung injury/acute respiratory distress syndrome (ALI/ARDS).",[1],Did one study find artificial neutrophils effective in treating ALI/ARDS?,Yes,Yes,
+2,Artificial neutrophil treated ALI/ARDS by delivering saRNA targeting CEBPA and promoting M2 polarization.,[1],Did artificial neutrophils treat ALI/ARDS by delivering CEBPA-targeting saRNA and promoting M2 polarization?,Yes,Yes,
+3,CEBPA restricts alveolar type 2 cell plasticity during development and injury-repair.,[3];[6],Does CEBPA restrict alveolar type 2 cell plasticity during development and injury-repair?,Yes,Yes,
+4,CEBPA repression is associated with impaired AT2 cell identity.,[3];[6],Is CEBPA repression associated with impaired AT2 cell identity?,Yes,Yes,
+5,"CEBPA repression is associated with disrupted tissue homeostasis, leading to lung fibrosis.",[3];[6],Is CEBPA repression associated with disrupted tissue homeostasis leading to lung fibrosis?,Yes,Yes,
+6,CEBPA targets the nuclear long noncoding transcript LSP1P5.,[5],Does CEBPA target the nuclear long noncoding transcript LSP1P5?,Yes,Idk,"The passage describes LSP1P5 targeting CEBPA, not whether CEBPA targets LSP1P5."
+7,The nuclear long noncoding transcript LSP1P5 modulates ECM component deposition in keloids.,[5],Does the nuclear long noncoding transcript LSP1P5 modulate ECM component deposition in keloids?,Yes,Yes,
+8,CEBPA upregulation can alleviate fibrosis.,[5],Can CEBPA upregulation alleviate fibrosis?,Yes,Yes,
+9,Neutrophils play a crucial role in COVID-19 progression and severity.,[7],Do neutrophils play a crucial role in COVID-19 progression and severity?,Yes,Idk,The passage associates neutrophils with severity but does not establish a crucial causal role.
+10,Neutrophils exhibit phenotypic heterogeneity in COVID-19.,[7],Do neutrophils exhibit phenotypic heterogeneity in COVID-19?,Yes,Yes,
+11,Neutrophils exhibit disease-specific alterations in COVID-19.,[7],Do neutrophils exhibit disease-specific alterations in COVID-19?,Yes,Yes,
+12,Neutrophil dysregulation could significantly impact COVID-19.,[7],Could neutrophil dysregulation significantly impact COVID-19?,Yes,Yes,
+13,Low-density granulocytes are a distinct population of neutrophils.,[8],Are low-density granulocytes a distinct population of neutrophils?,Yes,Yes,
+14,Low-density granulocytes play a role in disease progression.,[8],Do low-density granulocytes play a role in disease progression?,Yes,Idk,The passage suggests a role in disease progression but does not establish it.
+15,"In cancer, neutrophils undergo reprogramming within the tumor microenvironment, leading to the formation of pro-angiogenic neutrophils.",[9],Do neutrophils undergo reprogramming in the cancer tumor microenvironment to form pro-angiogenic neutrophils?,Yes,Yes,
+16,Pro-angiogenic neutrophils formed through reprogramming within the tumor microenvironment support tumor growth.,[9],Do pro-angiogenic neutrophils formed through tumor-microenvironment reprogramming support tumor growth?,Yes,Yes,
+17,Tumor-reprogrammed neutrophils can express high levels of vascular endothelial growth factor alpha (VEGFα).,[9],Can tumor-reprogrammed neutrophils express high levels of VEGFα?,Yes,Yes,
+18,Tumor-reprogrammed neutrophils contribute to blood vessel formation within the tumor core.,[9],Do tumor-reprogrammed neutrophils contribute to blood vessel formation within the tumor core?,Yes,Yes,
+19,Tumor reprogramming of neutrophils involves the convergence of immature and mature neutrophils into a terminal neutrophil state denoted as T3.,[9],Does tumor reprogramming involve immature and mature neutrophils converging into a terminal state denoted T3?,Yes,Yes,
+20,The terminal neutrophil state T3 is characterized by expression of dcTRAIL-R1 and VEGFα.,[9],Is the terminal neutrophil state T3 characterized by expression of dcTRAIL-R1 and VEGFα?,Yes,Yes,
+21,Tumor reprogramming of neutrophils is deterministic.,[9],Is tumor reprogramming of neutrophils deterministic?,Yes,Yes,
+22,The tumor environment drives the reprogramming of neutrophils.,[9],Does the tumor environment drive neutrophil reprogramming?,Yes,Yes,
+23,Tumor reprogramming allows neutrophils to adapt to hypoxic and nutrient-poor conditions within the tumor core.,[9],"Does tumor reprogramming allow neutrophils to adapt to hypoxic, nutrient-poor conditions in the tumor core?",Yes,Yes,
+24,Neutrophils can optimally exert their pro-angiogenic function within the tumor core.,[9],Can neutrophils optimally exert their pro-angiogenic function within the tumor core?,Yes,Yes,
+25,The emergence of tumor reprogramming reflects the adaptability of neutrophils to environmental cues.,[9],Does tumor reprogramming reflect neutrophils' adaptability to environmental cues?,Yes,Yes,
+26,The adaptability of neutrophils to environmental cues allows neutrophils to consolidate their protumoral responses.,[9],Does neutrophils' adaptability to environmental cues allow them to consolidate their protumoral responses?,Yes,Yes,
+27,CEBPA regulates granulocytic differentiation.,[0],Does CEBPA regulate granulocytic differentiation?,Yes,Yes,
+28,CEBPA regulates granulocytic function.,[0],Does CEBPA regulate granulocytic function?,Yes,Idk,The passage does not establish that CEBPA regulates granulocytic function.

@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,FOXA1 regulates metastatic behavior in prostate cancer experimental models.,"(Sahu et al., 2011)",Idk,overstated,"The paper addresses FOXA1 and tumor progression, but does not establish regulation of metastatic behavior in experimental models."
+4,"In LNCaP-1F5 and VCaP prostate cancer cells, FOXA1 depletion redistributed AR-binding sites across chromatin.","(Sahu et al., 2011)",Idk,evidence_absent,The paper does not describe FOXA1 depletion or AR-binding-site redistribution in these cell lines.
+5,"In LNCaP-1F5 and VCaP prostate cancer cells, FOXA1 facilitates AR recruitment to certain genomic regions.","(Sahu et al., 2011)",Idk,evidence_absent,The paper does not specify these cell lines or provide evidence about FOXA1 facilitating AR recruitment in them.
+6,"In LNCaP-1F5 and VCaP prostate cancer cells, FOXA1 restricts AR recruitment to certain genomic regions.","(Sahu et al., 2011)",Idk,evidence_absent,The paper does not specify these cell lines or provide evidence about FOXA1 restricting AR recruitment in them.

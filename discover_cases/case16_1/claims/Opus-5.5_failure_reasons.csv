@@ -1,0 +1,8 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,ESR1 encodes estrogen receptor‑α (ERα).,Ross-Innes et al. (2012),Idk,evidence_absent,The passage does not identify the gene encoding ERα.
+5,Tumors from patients likely to relapse had gained unique ER‑binding regions.,"(EBCTCG, 2011)",Idk,evidence_absent,The cited passage does not discuss unique ER-binding regions.
+6,The gain of unique ER‑binding regions in tumors from patients likely to relapse came from FOXA1-mediated reprogramming of ER binding.,"(EBCTCG, 2011)",Idk,evidence_absent,The cited passage does not discuss FOXA1-mediated reprogramming or ER-binding region gains.
+7,Gene signatures from the unique ER‑binding regions gained in tumors from patients likely to relapse predicted outcome only in ER‑positive disease.,"(EBCTCG, 2011)",Idk,evidence_absent,The cited passage does not discuss gene signatures from gained ER-binding regions.
+13,The mutant receptors with ESR1 LBD mutations found by Toy et al. drove ER‑dependent transcription without hormone.,Robinson et al. (2013),Idk,evidence_absent,The cited passage does not discuss Toy et al.'s findings.
+14,The mutant receptors with ESR1 LBD mutations found by Toy et al. drove proliferation without hormone.,Robinson et al. (2013),Idk,evidence_absent,The cited passage does not discuss Toy et al.'s findings.
+15,The mutant receptors with ESR1 LBD mutations found by Toy et al. reduced the efficacy of ER antagonists.,Robinson et al. (2013),Idk,evidence_absent,The cited passage does not discuss Toy et al.'s findings.

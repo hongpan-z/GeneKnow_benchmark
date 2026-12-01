@@ -1,0 +1,23 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+11,Impaired macrophage development and function resulting from PU.1 deficiency or dysfunction can lead to various immune-related disorders.,[0],Idk,overstated,The paper concerns PU.1 and microglia but does not establish that PU.1 deficiency causes immune-related disorders.
+13,High levels of PU.1 are associated with M1 macrophages.,[3],Idk,wrong_fact,"The passage associates low, not high, PU.1 levels with M1 macrophage differentiation."
+14,Low levels of PU.1 are associated with M2 macrophages.,[3],Idk,wrong_fact,"Reduced PU.1 decreased M2 polarization in the reported model, contrary to the claimed association with low PU.1."
+16,M1 macrophages play a crucial role in innate immunity.,[6],Idk,evidence_absent,The passage does not specify M1 macrophages’ role in innate immunity.
+17,M2 macrophages are anti-inflammatory.,[6],Idk,evidence_absent,The passage does not discuss M2 macrophages.
+18,M2 macrophages are involved in tissue repair.,[6],Idk,evidence_absent,The passage does not discuss M2 macrophages.
+19,M2 macrophages are involved in tissue remodeling.,[6],Idk,evidence_absent,The passage does not discuss M2 macrophages.
+21,PU.1 regulates macrophage differentiation in experimental autoimmune encephalomyelitis.,[5],Idk,overstated,"The paper discusses PU.1 and macrophage differentiation, but does not establish the claimed role specifically in EAE."
+22,PU.1 regulates macrophage function in experimental autoimmune encephalomyelitis.,[5],Idk,overstated,"The paper discusses PU.1 and macrophage function, but does not establish the claimed role specifically in EAE."
+24,PU.1 promotes macrophage accumulation in lung adenocarcinoma.,[8],Idk,evidence_absent,The passage does not mention PU.1.
+25,PU.1 promotes tumor cell dissemination in lung adenocarcinoma.,[8],Idk,evidence_absent,The passage does not mention PU.1.
+26,"PU.1 is required for the activation of pattern recognition receptors, such as Dectin-1, TLR-2, and TLR-4.",[4],Idk,overstated,"The paper supports regulation of receptor expression, but does not establish that PU.1 activates the receptors."
+29,Overexpression of PU.1 can enhance innate defense against Aspergillus fumigatus.,[0],Idk,evidence_absent,The cited paper passage does not discuss Aspergillus fumigatus or PU.1 overexpression.
+30,Silencing of PU.1 can impair innate defense against Aspergillus fumigatus.,[0],Idk,evidence_absent,The cited paper passage does not discuss defense against Aspergillus fumigatus.
+35,Microglia dysfunction resulting from PU.1 deficiency may contribute to neurodegenerative diseases.,[1],Idk,overstated,The paper does not link PU.1-deficient microglial dysfunction to neurodegenerative disease progression.
+39,PU.1 targets PU.1.,[5],Idk,ambiguous_or_inconclusive,The passage does not unambiguously establish PU.1 self-targeting.
+49,The relationship between PU.1 and other microRNAs that target PU.1 is not well understood.,[2],Idk,evidence_absent,The passage does not discuss microRNAs targeting PU.1.
+57,Some studies suggest that PU.1 promotes M2 macrophage polarization.,[8],Idk,evidence_absent,The passage does not mention PU.1.
+60,PU.1 has been implicated in cancer.,[8],Idk,evidence_absent,The passage does not mention PU.1.
+61,"PU.1 plays a critical role in regulating macrophage function in age-related macular degeneration, sarcopenia, and cancer.",[1],Idk,evidence_absent,The paper does not discuss PU.1’s macrophage role in the listed diseases.
+62,"PU.1 contributes to disease progression in age-related macular degeneration, sarcopenia, and cancer.",[1],Idk,evidence_absent,The paper does not discuss PU.1’s contribution to progression of the listed diseases.
+70,Dysregulation of PU.1 can lead to various immune-related disorders and diseases.,[2];[3];[6];[8],Idk,evidence_absent,The cited passage does not mention PU.1.

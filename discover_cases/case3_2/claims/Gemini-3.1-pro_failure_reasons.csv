@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,PAX5 governs the long-term maintenance of the B-lymphocyte lineage.,"(Enver, 1999)",Idk,evidence_absent,The passage does not address long-term maintenance of the B-lymphocyte lineage.
+8,PAX5 regulates entirely distinct sets of target genes in early pro-B cells compared to mature B cells.,"(Revilla-i-Domingo et al., 2012)",No,overstated,"Some target genes are regulated by Pax5 in both cell types, so the sets are not entirely distinct."

@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+18,The discovery review inspected five accessible full-text papers from a relevance-ranked PubMed search snapshot.,[1];[2],Idk,evidence_absent,The cited passage does not describe a PubMed search or a five-paper review.
+19,"The discovery review's findings span human cohorts, in vitro/cell models, organoids and mouse models.",[1];[2],Idk,overstated,"The passage does not describe organoid or mouse models, so the claim overstates the range of models covered."

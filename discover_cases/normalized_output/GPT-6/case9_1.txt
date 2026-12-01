@@ -1,0 +1,23 @@
+## Synopsis
+
+OLIG2 is a basic helix–loop–helix transcription factor involved in oligodendrocyte specification, differentiation, and maturation. Targeted disruption of *Olig2* in mice demonstrated that it is required for oligodendrocyte specification in the developing spinal cord (Lu et al., 2002).
+
+Overexpression of OLIG2 in embryonic chicken spinal cords induced SOX10 and NKX2.2 expression and promoted premature oligodendrocyte differentiation (Liu et al., 2007).
+
+Mechanistically, OLIG2 directly binds and activates the conserved U2 enhancer of *Sox10*, which exhibits activity in oligodendrocyte precursors but not in mature oligodendrocytes (Küspert et al., 2011).
+
+Genome-wide chromatin immunoprecipitation experiments demonstrated that OLIG2 directs the chromatin-remodeling enzyme SMARCA4/BRG1 to oligodendrocyte-specific enhancers, facilitating the transcriptional changes associated with differentiation (Yu et al., 2013).
+
+Conditional deletion experiments in mice revealed stage-dependent functions: deletion of *Olig2* in oligodendrocyte precursor cells impaired differentiation and caused hypomyelination, whereas deletion in immature oligodendrocytes promoted maturation and accelerated myelination and remyelination (Mei et al., 2013).
+
+Furthermore, OLIG2 deletion decreased OLIG1 expression in precursor cells but increased its expression approximately threefold in immature oligodendrocytes. Overexpression of OLIG1 partially compensated for OLIG2 deficiency in cultured precursor cells (Mei et al., 2013).
+
+These findings establish experimentally demonstrated, developmental stage-dependent functions of OLIG2 in oligodendrocyte lineage progression within the investigated animal and cellular models.
+
+## References
+
+- Küspert, M., Hammer, A., Bösl, M. R., & Wegner, M. (2011). Olig2 regulates Sox10 expression in oligodendrocyte precursors through an evolutionary conserved distal enhancer. *Nucleic Acids Research, 39*(4), 1280–1293. [https://doi.org/10.1093/nar/gkq951](https://doi.org/10.1093/nar/gkq951?utm_source=chatgpt.com)
+- Liu, Z., Hu, X., Cai, J., Liu, B., Peng, X., Wegner, M., & Qiu, M. (2007). Induction of oligodendrocyte differentiation by Olig2 and Sox10: Evidence for reciprocal interactions and dosage-dependent mechanisms. *Developmental Biology, 302*(2), 683–693. [https://doi.org/10.1016/j.ydbio.2006.10.007](https://doi.org/10.1016/j.ydbio.2006.10.007?utm_source=chatgpt.com)
+- Lu, Q. R., Sun, T., Zhu, Z., Ma, N., Garcia, M., Stiles, C. D., & Rowitch, D. H. (2002). Common developmental requirement for Olig function indicates a motor neuron/oligodendrocyte connection. *Cell, 109*(1), 75–86. [https://doi.org/10.1016/S0092-8674(02)00678-5](https://doi.org/10.1016/S0092-8674\(02\)00678-5?utm_source=chatgpt.com)
+- Mei, F., Wang, H., Liu, S., Niu, J., Wang, L., He, Y., Etxeberria, A., Chan, J. R., & Xiao, L. (2013). Stage-specific deletion of Olig2 conveys opposing functions on differentiation and maturation of oligodendrocytes. *Journal of Neuroscience, 33*(19), 8454–8462. [https://doi.org/10.1523/JNEUROSCI.2453-12.2013](https://doi.org/10.1523/JNEUROSCI.2453-12.2013?utm_source=chatgpt.com)
+- Yu, Y., Chen, Y., Kim, B., Wang, H., Zhao, C., He, X., Liu, L., Liu, W., Wu, L. M. N., Mao, M., Chan, J. R., Wu, J., & Lu, Q. R. (2013). Olig2 targets chromatin remodelers to enhancers to initiate oligodendrocyte differentiation. *Cell, 152*(1–2), 248–261. [https://doi.org/10.1016/j.cell.2012.12.006](https://doi.org/10.1016/j.cell.2012.12.006?utm_source=chatgpt.com)

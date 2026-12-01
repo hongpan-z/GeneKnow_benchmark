@@ -1,0 +1,18 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,"In isogenic human iPSC models, APOE3 parental cells were edited to homozygous APOE4.",Were APOE3 parental human iPSCs edited to homozygous APOE4 in isogenic models?,Yes,Yes,
+2,"In isogenic human iPSC models where APOE3 parental cells were edited to homozygous APOE4, APOE4 iPSC-derived neurons, astrocytes, and microglia-like cells recapitulated phenotypes associated with Alzheimer disease.",Did APOE4 iPSC-derived brain cells recapitulate Alzheimer disease-associated phenotypes in isogenic models?,Yes,Yes,
+3,"Conversion of APOE4 to APOE3 in sporadic AD patient-derived iPSCs alleviated most AD-related phenotypes in iPSC-derived neurons, glia, and organoids.",Did converting APOE4 to APOE3 in sporadic AD patient-derived iPSCs alleviate most AD-related phenotypes in their derivatives?,Yes,Yes,
+4,Aβ42 secretion was not reduced in APOE3 versus APOE4 sAD neurons.,Was Aβ42 secretion unchanged in APOE3 versus APOE4 sporadic AD neurons?,Yes,Idk,"No significant difference was observed, but exact equivalence was not established."
+5,The reduction in early endosome numbers in APOE3 sAD neurons was not statistically significant.,Was the reduction in early endosome numbers in APOE3 sporadic AD neurons statistically insignificant?,Yes,Yes,
+6,The report states that additional factors in the sAD iPSC-derived cell line likely confound the observed pathologies.,Does the report suggest additional factors in the sporadic AD iPSC-derived cell line likely confound observed pathologies?,Yes,Yes,
+7,APOE4 impacts Alzheimer disease pathology mainly through impairment of astrocyte- and microglia-mediated Aβ clearance.,Does APOE4 mainly affect Alzheimer disease pathology by impairing glial Aβ clearance?,Yes,Yes,
+8,APOE4 astrocytes show abnormalities in lipid metabolism.,Do APOE4 astrocytes show abnormalities in lipid metabolism?,Yes,Yes,
+9,Determining whether APOE4 causes loss of function or gain of toxic function is critical to tailor therapies for APOE4 carriers.,Is determining APOE4's functional effects critical for tailoring therapies to APOE4 carriers?,Yes,Yes,
+10,Targeting glia-mediated Aβ clearance is a proposed intervention.,Is targeting glia-mediated Aβ clearance a proposed intervention?,Yes,Yes,
+11,Targeting lipid biogenesis/metabolism is a proposed intervention.,Is targeting lipid biogenesis or metabolism a proposed intervention?,Yes,Yes,
+12,Human APOE isogenic iPSCs provide tools to address questions about APOE4 function and proposed interventions.,Do human APOE isogenic iPSCs provide tools for studying APOE4 function?,Yes,Yes,
+13,"In human and iPSC-derived samples, the APOE4 genotype is associated with down-regulation of neuronal signature genes linked to synaptic functions.","Is APOE4 associated with down-regulation of synaptic neuronal signature genes in human samples, including iPSC-derived samples?",Yes,Yes,
+14,BDNF is significantly down-regulated in human APOE4 carriers.,Is BDNF significantly down-regulated in human APOE4 carriers?,Yes,Yes,
+15,The reduction of BDNF in human APOE4 carriers paralleled cognitive impairment.,Did reduced BDNF levels in human APOE4 carriers parallel cognitive impairment?,Yes,Yes,
+16,Exome sequencing showed an association between a BDNF SNP (E6K) and neocortical plaque density.,Did exome sequencing associate the BDNF E6K SNP with neocortical plaque density?,Yes,Yes,
+17,Elevating BDNF in AD rodent models attenuated AD-related pathology.,Did elevating BDNF attenuate AD-related pathology in rodent models?,Yes,Yes,

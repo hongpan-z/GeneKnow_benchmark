@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,SOX9 has been experimentally demonstrated to regulate astrocyte differentiation.,"(Stolt et al., 2003)",Idk,overstated,"The paper supports a role in glial fate specification, not a separate role in astrocyte differentiation."
+4,SOX9 has been experimentally demonstrated to regulate mature astrocyte cellular function.,"(Stolt et al., 2003)",Idk,overstated,The paper concerns developmental glial fate choice and does not establish SOX9’s role in mature astrocyte function.

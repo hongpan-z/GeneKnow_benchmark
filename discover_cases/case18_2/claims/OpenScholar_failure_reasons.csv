@@ -1,0 +1,13 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,The TCF7L2 gene has been extensively studied for its association with type 2 diabetes mellitus (T2DM) and its complications.,[2];[4];[5];[7],Idk,overstated,The paper supports TCF7L2 association with T2DM but does not establish the claim's broader scope involving complications.
+7,The Wnt/β-catenin signaling pathway plays a crucial role in pancreatic islet development.,[0];[8],Idk,evidence_absent,The cited passage does not discuss Wnt/β-catenin signaling in pancreatic islet development.
+8,The Wnt/β-catenin signaling pathway plays a crucial role in insulin secretion.,[0];[8],Idk,evidence_absent,The cited passage does not establish a role for Wnt/β-catenin signaling in insulin secretion.
+9,The TCF7L2 gene is involved in the regulation of glucagon-like peptide-1 (GLP-1) expression.,[9],Idk,overstated,"The passage discusses regulation of GLP-1 effects, not regulation of GLP-1 expression."
+10,GLP-1 is an incretin hormone that promotes insulin secretion.,[9],Idk,evidence_absent,The passage does not state that GLP-1 promotes insulin secretion.
+11,Variants of the TCF7L2 gene affect the expression of GLP-1.,[9],Idk,evidence_absent,The passage does not describe TCF7L2 variants affecting GLP-1 expression.
+12,The effects of TCF7L2 gene variants on GLP-1 expression can lead to impaired insulin secretion.,[9],Idk,overstated,The passage does not establish the claimed pathway from TCF7L2 variants through GLP-1 expression to impaired secretion.
+13,The effects of TCF7L2 gene variants on GLP-1 expression can lead to increased risk of T2DM.,[9],Idk,overstated,The passage does not link variant effects on GLP-1 expression to increased T2DM risk.
+17,TCF7L2 gene expression in adipose progenitors is reduced in obese individuals.,[8],Idk,wrong_fact,Higher BMI correlated with increased abdominal progenitor expression; the passage does not support reduced expression in obese individuals.
+20,Wnt/β-catenin signaling in pancreatic β-cells is critical for glucose-dependent insulin secretion.,[9],Idk,overstated,The passage describes regulation of secretion but does not establish that Wnt/β-catenin signaling is critical.
+21,"Variants of the TCF7L2 gene affect β-cell function, leading to an increased risk of T2DM.",[9],Idk,overstated,The passage does not establish that altered β-cell function causes the increased T2DM risk.
+22,"Variants of the TCF7L2 gene affect insulin secretion, leading to an increased risk of T2DM.",[9],Idk,overstated,The passage does not establish that secretion defects cause increased T2DM risk.

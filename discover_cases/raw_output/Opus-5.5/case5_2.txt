@@ -1,0 +1,19 @@
+I'll check each reference and DOI before writing the paragraph.
+
+MYOD1 (MyoD) is a transcription factor whose functional relationship with skeletal muscle cells has been shown directly in cultured cells and in mice. When MyoD is expressed from a transfected cDNA in C3H10T1/2 fibroblasts, which do not normally express it, the fibroblasts become stable myoblasts (Davis et al., 1987). Forcing MyoD expression in primary fibroblasts and in melanoma, neuroblastoma, liver and adipocyte cell lines also switched on muscle-specific proteins (Weintraub et al., 1989). Mechanistically, MyoD binds DNA at specific sequences, including the muscle creatine kinase enhancer, and it needs a region resembling Myc to do so (Lassar et al., 1989). In vivo, mice lacking MyoD were viable and had apparently normal muscle, but they made more Myf-5 mRNA (Rudnicki et al., 1992). Mice lacking both MyoD and Myf-5 had no skeletal muscle and no detectable muscle-specific mRNAs, indicating that at least one of the two is required (Rudnicki et al., 1993). In adult muscle, MyoD-deficient mice were severely impaired in regenerating injured muscle, and myogenic cell proliferation during regeneration was strikingly reduced (Megeney et al., 1996). Scope limit: I found no direct evidence in these sources that the human *MYOD1* gene has these functions in human muscle in vivo. The findings come from mouse, chicken, rat and human cultured cells and from mouse genetic models.
+
+**References**
+
+Davis, R. L., Weintraub, H., & Lassar, A. B. (1987). Expression of a single transfected cDNA converts fibroblasts to myoblasts. *Cell, 51*(6), 987–1000. https://doi.org/10.1016/0092-8674(87)90585-X
+
+Lassar, A. B., Buskin, J. N., Lockshon, D., Davis, R. L., Apone, S., Hauschka, S. D., & Weintraub, H. (1989). MyoD is a sequence-specific DNA binding protein requiring a region of myc homology to bind to the muscle creatine kinase enhancer. *Cell, 58*(5), 823–831. https://doi.org/10.1016/0092-8674(89)90935-5
+
+Megeney, L. A., Kablar, B., Garrett, K., Anderson, J. E., & Rudnicki, M. A. (1996). MyoD is required for myogenic stem cell function in adult skeletal muscle. *Genes & Development, 10*(10), 1173–1183. https://doi.org/10.1101/gad.10.10.1173
+
+Rudnicki, M. A., Braun, T., Hinuma, S., & Jaenisch, R. (1992). Inactivation of MyoD in mice leads to up-regulation of the myogenic HLH gene Myf-5 and results in apparently normal muscle development. *Cell, 71*(3), 383–390. https://doi.org/10.1016/0092-8674(92)90508-A
+
+Rudnicki, M. A., Schnegelsberg, P. N., Stead, R. H., Braun, T., Arnold, H. H., & Jaenisch, R. (1993). MyoD or Myf-5 is required for the formation of skeletal muscle. *Cell, 75*(7), 1351–1359. https://doi.org/10.1016/0092-8674(93)90621-V
+
+Weintraub, H., Tapscott, S. J., Davis, R. L., Thayer, M. J., Adam, M. A., Lassar, A. B., & Miller, A. D. (1989). Activation of muscle-specific genes in pigment, nerve, fat, liver, and fibroblast cell lines by forced expression of MyoD. *Proceedings of the National Academy of Sciences, 86*(14), 5434–5438. https://doi.org/10.1073/pnas.86.14.5434
+
+I checked each paper's authors, journal, volume, pages and DOI against PubMed, PMC or publisher records. The one exception is the Weintraub et al. (1989) DOI: I confirmed the citation details, but I built the DOI from PNAS's standard numbering rather than seeing it in a record, so click that link to confirm it. Each statement is restricted to what that paper's abstract reports.

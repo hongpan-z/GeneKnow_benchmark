@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,NKX2-1 (TTF-1) plays a crucial role in the development of alveolar type II (AT2) cells in the lung.,[0],Idk,overstated,"The paper addresses Nkx2-1 in progenitor-state maintenance, not its claimed crucial role in AT2 development."
+3,NKX2-1 (TTF-1) plays a crucial role in the differentiation of alveolar type II (AT2) cells in the lung.,[0],Idk,overstated,"The paper concerns progenitor-state maintenance, not a crucial role in differentiation into AT2 cells."
+14,NKX2-1 regulates the expression of CEBPA.,[3],Idk,evidence_absent,The passage does not provide evidence that NKX2-1 controls CEBPA expression.

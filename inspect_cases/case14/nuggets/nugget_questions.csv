@@ -1,0 +1,10 @@
+id,claim,question,claim_answer,category
+1,KLF4 acts as a tumor suppressor and inhibits colorectal cancer growth in mice.,Does KLF4 suppress colorectal cancer growth in mice?,Yes,role
+2,KLF4 is downregulated in human colorectal cancer tissue relative to normal mucosa.,Is KLF4 expression reduced in human colorectal cancer tissue compared with normal mucosa?,Yes,role
+3,The review associates low KLF4 expression with poor overall survival in a statement encompassing colorectal and other carcinomas.,Is low KLF4 expression associated with poor overall survival in colorectal cancer?,Yes,outcome
+4,The review reports that KLF4 inhibits colorectal cancer cell proliferation in part by upregulating p21.,Does KLF4 inhibit colorectal cancer cell proliferation?,Yes,mechanism
+5,The review associates KLF4 deficiency with tumor development through epithelial-to-mesenchymal transition in its colorectal cancer discussion.,Is KLF4 deficiency associated with colorectal cancer development through epithelial-to-mesenchymal transition?,Yes,outcome
+6,"MicroRNA-92a and microRNA-10b downregulate KLF4 and promote colorectal cancer growth, migration, proliferation, and metastasis.",Do microRNA-92a and microRNA-10b downregulate KLF4 to promote colorectal cancer progression?,Yes,mechanism
+7,In colon cells CDX2 upregulates KLF4 by binding the KLF4 promoter and reducing H3K4me3 association with KDM5B.,Does CDX2 upregulate KLF4 by binding its promoter in colon cells?,Yes,mechanism
+8,KLF4 deficiency accelerates progression of colitis and colon cancer.,Does KLF4 deficiency accelerate colitis progression?,Yes,outcome
+9,"In a clinical trial, metformin had a positive effect on colorectal cancer by increasing KLF4 expression.",Does metformin increase KLF4 expression in colorectal cancer?,Yes,outcome

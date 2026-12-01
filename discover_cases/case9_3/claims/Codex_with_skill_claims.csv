@@ -1,0 +1,11 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,OLIG2 is a lineage transcription factor.,[1],Is OLIG2 a lineage transcription factor?,Yes,Yes,
+2,OLIG2 helps establish oligodendrocyte precursors.,[1],Does OLIG2 help establish oligodendrocyte precursors?,Yes,Yes,
+3,OLIG2 is expressed as oligodendrocyte precursors progress toward myelin-forming oligodendrocytes.,[1],Is OLIG2 expressed as oligodendrocyte precursors progress toward myelin-forming oligodendrocytes?,Yes,Yes,
+4,"In embryonic spinal cord, phosphorylation at Ser147 helps determine whether OLIG2 supports motor neuron production or the transition to oligodendrocyte precursors.",[1],"In embryonic spinal cord, does phosphorylation at Ser147 help determine whether OLIG2 supports motor neuron production or the transition to oligodendrocyte precursors?",Yes,Yes,
+5,OLIG2 expression is regulated in oligodendrocyte lineage cells.,[2];[3],Is OLIG2 expression regulated in oligodendrocyte lineage cells?,Yes,Yes,
+6,CRISPRi perturbation supports Olig2-E1 as an OL-specific enhancer that drives Olig2 expression.,[2];[3],Does CRISPRi perturbation support Olig2-E1 as an oligodendrocyte-specific enhancer that drives Olig2 expression?,Yes,Yes,
+7,"Mouse studies identify Prrc2a as an upstream, m6A-dependent regulator of Olig2 associated with oligodendroglial specification and myelination.",[2];[3],"Do mouse studies identify Prrc2a as an upstream, m6A-dependent regulator of Olig2 associated with oligodendroglial specification and myelination?",Yes,Yes,
+8,Genome-wide binding across lineage stages nominates lncRNAs as OLIG2 targets.,[4],Do genome-wide binding data across lineage stages nominate lncRNAs as OLIG2 targets?,Yes,Yes,
+9,Genome-wide OLIG2 binding data across lineage stages support candidate transcriptional regulation of lncRNAs.,[4],Do genome-wide OLIG2 binding data across lineage stages support candidate transcriptional regulation of lncRNAs?,Yes,Yes,
+10,Genome-wide OLIG2 binding data across lineage stages do not prove a function for each bound lncRNA.,[4],Do genome-wide OLIG2 binding data across lineage stages stop short of proving a function for each bound lncRNA?,Yes,Yes,

@@ -1,0 +1,30 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,"Notch signaling has been implicated in the pathogenesis of various leukemias, including acute myeloid leukemia (AML), acute lymphoblastic leukemia (ALL), chronic myeloid leukemia (CML), and chronic lymphocytic leukemia (CLL).",[1];[2];[3];[4];[5];[6];[7],Idk,overstated,The cited CML paper does not support extending the claim across all four leukemia types.
+3,"Further research is needed to fully understand the role of Notch signaling in the pathogenesis of AML, ALL, CML, and CLL.",[3],Idk,overstated,"The cited paper concerns CML and does not support the claim’s scope across AML, ALL, CML, and CLL."
+4,Notch1 plays a tumor-suppressive role in CML.,[3],Idk,ambiguous_or_inconclusive,The paper reports an oncogenic role but also conflicting effects on proliferation.
+13,"In AML, Notch signaling has been shown to promote leukemic cell survival.",[4],Idk,evidence_absent,The cited T-ALL paper does not establish a Notch-mediated survival role in AML.
+14,"In AML, Notch signaling has been shown to promote leukemic cell self-renewal.",[4],Idk,evidence_absent,The cited T-ALL paper does not discuss Notch-mediated self-renewal in AML.
+17,"In ALL, inhibition of Notch signaling has been shown to induce apoptosis in leukemia cells.",[4],Idk,evidence_absent,The cited paper does not show that Notch inhibition induces apoptosis in ALL cells.
+18,"In CML, Notch signaling has been shown to be involved in disease pathogenesis.",[9],Idk,evidence_absent,The cited paper concerns CLL and does not discuss CML pathogenesis.
+19,Notch1 mutations are a validated prognostic marker in CML.,[9],Idk,evidence_absent,The cited paper concerns CLL and does not discuss prognostic markers in CML.
+20,Notch signaling has been implicated in the regulation of the HIF1α pathway.,[5],Idk,overstated,The paper describes crosstalk but does not establish that Notch regulates HIF1α.
+23,"Notch signaling has been shown to regulate the expression of genes involved in cell cycle progression, apoptosis, and differentiation.",[4],Idk,overstated,The paper does not establish regulation of genes involved in all three listed processes.
+26,Notch signaling can promote the survival of leukemia-initiating cells in CLL.,[7],Idk,evidence_absent,The cited paper does not discuss survival of leukemia-initiating cells.
+27,Notch signaling can promote the self-renewal of leukemia-initiating cells in CLL.,[7],Idk,evidence_absent,The cited paper does not discuss self-renewal of leukemia-initiating cells.
+28,Inhibition of Notch signaling can induce apoptosis in leukemia cells.,[1],Idk,overstated,"Inhibition increased apoptosis sensitivity, but the paper did not establish that it induces apoptosis."
+32,"CLL cells hijack NOTCH1 signaling through multiple mechanisms, including NOTCH1 mutations, FBXW7 mutations, and DLL4 stimulation.",[8],Idk,overstated,The paper addresses NOTCH1 mutations and DLL4 stimulation but does not mention FBXW7 mutations.
+34,Multiple studies suggest that Notch1 is overexpressed in CD34+ CML cells.,[4],Idk,evidence_absent,The cited T-ALL paper does not discuss Notch1 expression in CD34+ CML cells.
+38,Notch1 is activated in CLL.,[6],Idk,overstated,"Notch1 activation was validated in Richter-transformed cells, not pretransformation CLL cells."
+49,Notch1 is overexpressed in CML.,[3],Idk,ambiguous_or_inconclusive,Patient expression results were variable and did not establish Notch1 overexpression.
+52,The molecular mechanisms underlying Notch1 overexpression in CML remain unclear.,[3],Idk,evidence_absent,The paper does not establish the premise of NOTCH1 overexpression in CML.
+55,Notch1 signaling is involved in the regulation of cell differentiation in CML.,[3],Idk,evidence_absent,The paper does not establish a role for Notch1 signaling in CML cell differentiation.
+56,"The NOTCH1 gene is mutated in a subset of CML patients, leading to NOTCH1 overexpression.",[3],Idk,evidence_absent,The paper does not discuss NOTCH1 mutations causing overexpression in CML patients.
+57,"The molecular mechanisms of NOTCH1 overexpression in CML are complex and involve multiple pathways, including the BCR-ABL-BCOR complex and the NOTCH1-CCN3 signalling axis.",[3],Idk,overstated,The paper does not discuss BCOR or establish NOTCH1 overexpression in CML.
+60,Inhibition of Notch signaling has been shown to reduce leukemia cell survival.,[1];[8],Idk,overstated,"The paper describes reduced proliferation and apoptosis resistance, but not directly reduced cell survival."
+63,BCR-ABL is a tyrosine kinase that is constitutively active in CML.,[3],Idk,wrong_fact,"The paper describes constitutive BCR-ABL kinase expression, not established constitutive activity."
+65,Inhibition of BCR-ABL has been shown to reduce Notch1 signaling.,[0],Idk,evidence_absent,The cited paper does not discuss BCR-ABL inhibition reducing Notch1 signaling.
+67,Notch signaling has been shown to promote leukemic cell survival.,[1],Idk,overstated,"A role in leukemic cell survival is proposed, but not established."
+68,Notch signaling has been shown to promote leukemic cell self-renewal.,[1],Idk,overstated,"A role in leukemic stem cell self-renewal is suggested, but not established."
+69,Notch signaling has been shown to play a role in the regulation of the CCN3 protein.,[3],Idk,wrong_fact,"The paper describes CCN3 regulating Notch, not Notch regulating CCN3."
+70,"Notch1 signaling has been shown to regulate the expression of genes involved in cell cycle progression, apoptosis, and differentiation.",[4],Idk,overstated,The paper does not establish regulation of genes involved in all three listed processes.
+72,Targeting NOTCH1 has been shown to induce a metabolic reprogramming into glutaminolysis.,[4],Idk,wrong_fact,"The paper attributes glutaminolysis reprogramming to OxPhos inhibition, not direct NOTCH1 targeting."

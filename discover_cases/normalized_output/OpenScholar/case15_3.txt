@@ -1,0 +1,15 @@
+## Synopsis
+
+FOXA1 is a pioneer transcription factor that facilitates chromatin access for other transcription factors, and its binding to the androgen receptor (AR) plays a crucial role in prostate cancer progression [7]. FOXA1 promotes the expression of TRIM28, a tumor suppressor, by adding N5,2'-O-dimethylcytosine (m5C) modifications to its mRNA, thereby advancing prostate cancer [5]. Additionally, FOXA1-dependent NSUN2 facilitates the advancement of prostate cancer by preserving TRIM28 mRNA stability in a m5C-dependent manner [5]. On the other hand, SETD7 functions as a transcription repressor in prostate cancer via methylating FOXA1, thereby regulating its chromatin binding [6]. 
+
+The FOXA1-dependent NSUN2-TRIM28 axis is a critical component of the complex biological activities within tumors [5]. Furthermore, FOXA1 has been shown to regulate the expression of genes involved in cell proliferation, apoptosis, and metastasis, such as E2F1, MYC, and BCL2 [0]. These relationships highlight the crucial role of FOXA1 in prostate cancer biology and its potential as a therapeutic target [7].
+
+In summary, FOXA1 plays a multifaceted role in prostate cancer, and understanding its functional relationships with other molecules and pathways is essential for the development of effective therapeutic strategies [9].
+
+## References
+
+- [0] Yong-Xin Wu, Sheng-Meng Peng, Bi-Sheng Cheng, Hai-Tao Zhong, Mei-Feng Cen, Jian-Han Fu et al.. FOXA1-dependent PUS1 regulates EIF3b stability in a non-enzymatic pathway mediating prostate cancer bone metastasis. n.d.. https://www.semanticscholar.org/paper/115d441077cda384998173803b0c54855c2dcf74
+- [5] Zhen-Da Wang, Abudurexiti Mierxiati, Wenkai Zhu, Tian Li, Hua Xu, Fangning Wan et al.. FOXA1-dependent NSUN2 facilitates the advancement of prostate cancer by preserving TRIM28 mRNA stability in a m5C-dependent manner. n.d.. https://www.semanticscholar.org/paper/4f46e99acecf38561dbfb3d76f5082ebd0a3ffe1
+- [6] Zifeng Wang, Jessica Petricca, Ming-Yu Liu, Song-Qi Zhang, Su-Jun Chen, Mu-Qing Li et al.. SETD7 functions as a transcription repressor in prostate cancer via methylating FOXA1. n.d.. https://www.semanticscholar.org/paper/e00b36bc2ff85266b79ecc68cbcd5bda186e9c08
+- [7] W. Hankey, Zhong Chen, Qian-Ben Wang. Shaping Chromatin States in Prostate Cancer by Pioneer Transcription Factors. n.d.. https://www.semanticscholar.org/paper/4a54fa7d1a386d7fcbd4156621e14f0f46f2c2ef
+- [9] Kyung Won Hwang, J. Yun, H. Kim. Unveiling the Molecular Landscape of FOXA1 Mutant Prostate Cancer: Insights and Prospects for Targeted Therapeutic Strategies. n.d.. https://www.semanticscholar.org/paper/1becf1403ea6213c8c3d81cff480e16ab51c3f37

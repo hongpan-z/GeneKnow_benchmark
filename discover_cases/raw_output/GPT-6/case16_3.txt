@@ -1,0 +1,47 @@
+### **Synopsis**
+
+*ESR1* encodes estrogen receptor alpha (ERα), which experimentally supports breast cancer cell proliferation and tumor growth. RNA interference-mediated suppression of ERα reduced proliferation in human MCF-7 and Bcap-37 breast cancer cells and inhibited tumor growth in nude mice (Fu et al., 2006).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Sequencing of 80 metastatic ER-positive breast tumors identified *ESR1* ligand-binding domain mutations in 14 cases, including recurrent Y537S and D538G substitutions; functional experiments demonstrated that mutant receptors activated transcription and promoted proliferation without estrogen stimulation (Toy et al., 2013).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Genome-edited MCF-7 and T47D breast cancer cells carrying these mutations exhibited estrogen-independent growth and reduced sensitivity to estrogen receptor modulators and degraders, with effects varying according to the mutation and cellular context (Bahreini et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;In experimental tumor models, the Y537S mutation reduced responsiveness to fulvestrant compared with other tested *ESR1* mutations (Toy et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://aacrjournals.org\&sz=32)
+
+AACR Journals
+
+&#x20;Furthermore, circulating tumor DNA analysis in 171 patients with advanced breast cancer identified *ESR1* mutations exclusively among ER-positive patients previously exposed to aromatase inhibitors, with mutation-positive patients experiencing significantly shorter progression-free survival during subsequent aromatase inhibitor-based therapy (Schiavon et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;These experimental and clinical findings document the involvement of *ESR1* in breast cancer cell proliferation, estrogen-independent receptor signaling, and endocrine therapy resistance within the investigated models and patient populations.
+
+
+
+### **References (APA 7th edition)**
+
+Bahreini, A., Li, Z., Wang, P., Levine, K. M., Tasdemir, N., Cao, L., Weir, H. M., Puhalla, S. L., Davidson, N. E., Stern, A. M., Chu, D., Park, B. H., Lee, A. V., & Oesterreich, S. (2017). Mutation site and context dependent effects of ESR1 mutation in genome-edited breast cancer cell models. *Breast Cancer Research, 19*(1), Article 60. [https://doi.org/10.1186/s13058-017-0851-4](https://doi.org/10.1186/s13058-017-0851-4?utm_source=chatgpt.com)
+
+Fu, H.-J., Jia, L.-T., Bao, W., Zhao, J., Meng, Y.-L., Wang, C.-J., Yao, L.-B., Chen, S.-Y., & Yang, A.-G. (2006). Stable knockdown of estrogen receptor alpha by vector-based RNA interference suppresses proliferation and enhances apoptosis in breast cancer cells. *Cancer Biology & Therapy, 5*(7), 842–847. [https://doi.org/10.4161/cbt.5.7.2840](https://doi.org/10.4161/cbt.5.7.2840?utm_source=chatgpt.com)
+
+Schiavon, G., Hrebien, S., Garcia-Murillas, I., Cutts, R. J., Pearson, A., Tarazona, N., Fenwick, K., Kozarewa, I., Lopez-Knowles, E., Ribas, R., Nerurkar, A., Osin, P., Chandarlapaty, S., Martin, L.-A., Dowsett, M., Smith, I. E., & Turner, N. C. (2015). Analysis of ESR1 mutation in circulating tumor DNA demonstrates evolution during therapy for metastatic breast cancer. *Science Translational Medicine, 7*(313), Article 313ra182. [https://doi.org/10.1126/scitranslmed.aac7551](https://doi.org/10.1126/scitranslmed.aac7551?utm_source=chatgpt.com)
+
+Toy, W., Shen, Y., Won, H., Green, B., Sakr, R. A., Will, M., Li, Z., Gala, K., Fanning, S., King, T. A., Hudis, C., Chen, D., Taran, T., Hortobagyi, G., Greene, G., Berger, M., Baselga, J., & Chandarlapaty, S. (2013). ESR1 ligand-binding domain mutations in hormone-resistant breast cancer. *Nature Genetics, 45*(12), 1439–1445. [https://doi.org/10.1038/ng.2822](https://doi.org/10.1038/ng.2822?utm_source=chatgpt.com)
+
+Toy, W., Weir, H., Razavi, P., Lawson, M., Goeppert, A. U., Mazzola, A. M., Smith, A., Wilson, J., Morrow, C., Wong, W. L., De Stanchina, E., Carlson, K. E., Martin, T. S., Uddin, S., Li, Z., Fanning, S., Katzenellenbogen, J. A., Greene, G., Baselga, J., & Chandarlapaty, S. (2017). Activating ESR1 mutations differentially affect the efficacy of ER antagonists. *Cancer Discovery, 7*(3), 277–287. [https://doi.org/10.1158/2159-8290.CD-15-1523](https://doi.org/10.1158/2159-8290.CD-15-1523?utm_source=chatgpt.com)

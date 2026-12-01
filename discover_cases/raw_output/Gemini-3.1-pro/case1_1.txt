@@ -1,0 +1,18 @@
+SOX9 is a prominent transcription factor that is highly enriched in astrocytes, functioning as an astrocyte-specific nuclear marker in the adult brain outside of neurogenic regions. During cellular development, the transcription factor PITX1 directly regulates the *SOX9* gene to drive astrocyte differentiation. The critical role of this factor is further demonstrated in human pluripotent stem cells, where the inducible expression of SOX9 alone is sufficient to generate functional astrocytes that exhibit glutamate uptake, display induced calcium responses, and support neuronal maturation. Beyond baseline development and physiological maintenance, SOX9 is actively involved in astrocytic responses to neurological pathologies. SOX9 expression increases in reactive astrocytes following ischemic brain injuries, and the targeted delivery of SOX9 nanoparticles into astrocytes has been shown to successfully ameliorate ischemic brain damage. Additionally, SOX9 is significantly upregulated in the brain tissue of Alzheimer's disease patients compared to healthy controls, and its elevated expression positively correlates with advanced clinical stages of the disease.
+
+**References**
+
+Alamoudi, A. A. (2023). SOX9 Expression Is Increased in Alzheimer’s Disease (AD) and Is Associated With Disease Progression and APOE4 Genotype: A Computational Approach. *Cureus*. [https://doi.org/10.7759/cureus.36129](https://doi.org/10.7759/cureus.36129)
+Cited by: 6
+
+Byun, J. S., Oh, M., Lee, S., et al. (2020). The transcription factor PITX1 drives astrocyte differentiation by regulating the SOX9 gene. *Journal of Biological Chemistry*, *295*(39), 13677–13690. [https://doi.org/10.1074/jbc.ra120.013352](https://doi.org/10.1074/jbc.ra120.013352)
+Cited by: 29
+
+Neyrinck, K., Van Den Daele, J., Vervliet, T., et al. (2021). SOX9-induced Generation of Functional Astrocytes Supporting Neuronal Maturation in an All-human System. *Stem Cell Reviews and Reports*, *17*(5), 1855–1873. [https://doi.org/10.1007/s12015-021-10179-x](https://doi.org/10.1007/s12015-021-10179-x)
+Cited by: 64
+
+Shin, H. J., Choi, S. G., Qu, F., et al. (2024). Peptide-mediated targeted delivery of SOX9 nanoparticles into astrocytes ameliorates ischemic brain injury. *Nanoscale*, *16*(2), 833–847. [https://doi.org/10.1039/d3nr01318a](https://doi.org/10.1039/d3nr01318a)
+Cited by: 10
+
+Sun, W., Cornwell, A., Li, J., et al. (2017). SOX9 Is an Astrocyte-Specific Nuclear Marker in the Adult Brain Outside the Neurogenic Regions. *The Journal of Neuroscience*, *37*(17), 4493–4507. [https://doi.org/10.1523/jneurosci.3199-16.2017](https://doi.org/10.1523/jneurosci.3199-16.2017)
+Cited by: 459

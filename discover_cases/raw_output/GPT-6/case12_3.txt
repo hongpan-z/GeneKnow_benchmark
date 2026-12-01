@@ -1,0 +1,39 @@
+### **Synopsis**
+
+Programmed cell death protein 1 (PD-1), encoded by *PDCD1*, regulates antitumor immune responses in melanoma. In patients with metastatic melanoma, tumor-infiltrating lymphocytes, including MART-1-specific CD8⁺ T cells, exhibited elevated PD-1 expression, which was associated with diminished effector cytokine production (Ahmadzadeh et al., 2009).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In advanced melanoma patients, simultaneous blockade of PD-1 and Tim-3 enhanced the proliferation and cytokine production of NY-ESO-1-specific CD8⁺ T cells following prolonged antigen stimulation ex vivo (Fourcade et al., 2010).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Analysis of melanoma biopsies from patients receiving pembrolizumab demonstrated that expansion of intratumoral CD8⁺ T cells correlated with tumor regression, while responders exhibited greater pretreatment densities of PD-1-, PD-L1-, and CD8-expressing cells (Tumeh et al., 2014).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;Additionally, Kleffel et al. (2015) identified PD-1-expressing melanoma cell subpopulations in human and murine tumors and demonstrated that melanoma-cell-intrinsic PD-1 promoted tumor growth in experimental mouse models independently of adaptive immunity. Melanoma-specific PD-1 knockdown reduced tumor growth, whereas its overexpression increased tumorigenicity; these effects involved downstream components of mTOR signaling (Kleffel et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Although these experiments established tumor-cell-intrinsic PD-1 functions in experimental models, they did not establish the magnitude of their contribution to clinical responses in melanoma patients.
+
+
+
+### **References (APA 7th edition)**
+
+Ahmadzadeh, M., Johnson, L. A., Heemskerk, B., Wunderlich, J. R., Dudley, M. E., White, D. E., & Rosenberg, S. A. (2009). Tumor antigen-specific CD8 T cells infiltrating the tumor express high levels of PD-1 and are functionally impaired. *Blood, 114*(8), 1537–1544. [https://doi.org/10.1182/blood-2008-12-195792](https://doi.org/10.1182/blood-2008-12-195792?utm_source=chatgpt.com)
+
+Fourcade, J., Sun, Z., Benallaoua, M., Guillaume, P., Luescher, I. F., Sander, C., Kirkwood, J. M., Kuchroo, V., & Zarour, H. M. (2010). Upregulation of Tim-3 and PD-1 expression is associated with tumor antigen-specific CD8+ T cell dysfunction in melanoma patients. *Journal of Experimental Medicine, 207*(10), 2175–2186. [https://doi.org/10.1084/jem.20100637](https://doi.org/10.1084/jem.20100637?utm_source=chatgpt.com)
+
+Kleffel, S., Posch, C., Barthel, S. R., Mueller, H., Schlapbach, C., Guenova, E., Elco, C. P., Lee, N., Juneja, V. R., Zhan, Q., Lian, C. G., Thomi, R., Hoetzenecker, W., Cozzio, A., Dummer, R., Mihm, M. C., Jr., Flaherty, K. T., Frank, M. H., Murphy, G. F., … Schatton, T. (2015). Melanoma cell-intrinsic PD-1 receptor functions promote tumor growth. *Cell, 162*(6), 1242–1256. [https://doi.org/10.1016/j.cell.2015.08.052](https://doi.org/10.1016/j.cell.2015.08.052?utm_source=chatgpt.com)
+
+Tumeh, P. C., Harview, C. L., Yearley, J. H., Shintaku, I. P., Taylor, E. J. M., Robert, L., Chmielowski, B., Spasic, M., Henry, G., Ciobanu, V., West, A. N., Carmona, M., Kivork, C., Seja, E., Cherry, G., Gutierrez, A. J., Grogan, T. R., Mateus, C., Tomasic, G., … Ribas, A. (2014). PD-1 blockade induces responses by inhibiting adaptive immune resistance. *Nature, 515*(7528), 568–571. [https://doi.org/10.1038/nature13954](https://doi.org/10.1038/nature13954?utm_source=chatgpt.com)

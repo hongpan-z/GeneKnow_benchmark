@@ -1,0 +1,16 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+15,MYOD1 repression is associated with muscle wasting in sarcopenic muscle fibers.,[6],Idk,evidence_absent,The cited passage does not connect MYOD1 repression with wasting in sarcopenic muscle fibers.
+16,MYOD1 repression is associated with weakness in sarcopenic muscle fibers.,[6],Idk,evidence_absent,The cited passage does not connect MYOD1 repression with weakness in sarcopenic muscle fibers.
+17,MYOD1 plays a role in regulating muscle wasting.,[9],Idk,evidence_absent,The cited paper does not discuss muscle wasting.
+18,MYOD1 knockout enhances the production of MYOD1-mediated steak-type cultivated meat.,[9],Idk,wrong_fact,"The paper concerns MSTN knockout, not MYOD1 knockout."
+19,MYOD1 is a potential target for the treatment of muscle disorders and diseases.,[9],Idk,evidence_absent,The cited passage does not discuss treating muscle disorders or diseases.
+32,Muscle differentiation is associated with a 10-20-fold increase in gene transcription for myogenin.,[2],Idk,overstated,The paper reports a marked transcription increase but does not give the claimed 10–20-fold figure.
+34,Myogenin is a member of the myc gene family.,[2],Idk,evidence_absent,The cited passage does not identify myogenin's gene family.
+35,MyoD1 is not influenced by the expression of myogenin.,[2],Idk,evidence_absent,The cited passage does not establish whether myogenin expression affects MYOD1.
+38,CL metabolism identifies the mechanism whereby MyoD1 is repressed in CL-deficient cells.,[3],Idk,wrong_fact,"The passage attributes identification of the repression mechanism to the study's findings, not to CL metabolism itself."
+39,MYOD1 is an important regulator of skeletal muscle cell differentiation.,[2],Idk,ambiguous_or_inconclusive,"The passage characterizes MYOD1's role as unclear, so it does not establish the claimed importance."
+40,MyoD1 expression is under the control of fibroblast growth factor (FGF).,[2],Idk,evidence_absent,The cited passage does not establish that FGF controls MYOD1 expression.
+43,MYOD1 is involved in regulating muscle protein degradation through activation of the PI3K/AKT pathway.,[7],Idk,evidence_absent,The cited passage does not discuss MYOD1 regulating muscle protein degradation.
+47,MyoD1 knockout reduces CCND2 expression in Guanling cattle.,[5],Idk,overstated,The paper reports reduced CCND2 in MDBK cells but does not establish that result in Guanling cattle.
+51,PIK3CA activation cooperates with MyoD1 L122R.,[7],Idk,overstated,The paper reports PI3K/AKT pathway cooperation but does not establish cooperation specifically with PIK3CA activation.
+52,TAK1 inhibition can ameliorate inflammation-induced muscle wasting by inhibiting the expression of MyoD1.,[8],No,wrong_fact,"TAK1 inhibition ameliorated wasting while enhancing, not inhibiting, MyoD1 expression."

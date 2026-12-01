@@ -1,0 +1,19 @@
+NEUROD1, a basic helix-loop-helix transcription factor, can make neurons form when expressed outside its normal setting. Misexpressing it in *Xenopus* embryos turned ectoderm into neurons (Lee et al., 1995). It is also required for normal neuron development: mice lacking *NeuroD* had defects in granule-cell differentiation in the cerebellum and the hippocampal dentate gyrus (Miyata et al., 1999). In the adult hippocampus, *Neurod1* is needed for newborn neurons to survive and mature (Gao et al., 2009). In human fibroblasts, NeuroD1 combined with Ascl1, Brn2 and Myt1l produced functional induced neuronal cells (Pang et al., 2011). At the molecular level, NeuroD1 binds closed chromatin, makes it accessible, and turns on a neuronal transcription program (Pataskar et al., 2016). One study reported that NeuroD1 delivered by retrovirus converted reactive glial cells into functional neurons in injured mouse cortex and in an Alzheimer's disease model (Guo et al., 2014). However, lineage-tracing experiments found that neurons labeled after AAV-delivered NeuroD1 came mostly from existing neurons, not converted astrocytes (Wang et al., 2021). Direct in vivo conversion of astrocytes to neurons by NeuroD1 is therefore contested and has not been firmly shown.
+
+**References**
+
+Gao, Z., Ure, K., Ables, J. L., Lagace, D. C., Nave, K.-A., Goebbels, S., Eisch, A. J., & Hsieh, J. (2009). Neurod1 is essential for the survival and maturation of adult-born neurons. *Nature Neuroscience, 12*(9), 1090–1092. https://doi.org/10.1038/nn.2385
+
+Guo, Z., Zhang, L., Wu, Z., Chen, Y., Wang, F., & Chen, G. (2014). In vivo direct reprogramming of reactive glial cells into functional neurons after brain injury and in an Alzheimer's disease model. *Cell Stem Cell, 14*(2), 188–202. https://doi.org/10.1016/j.stem.2013.12.001
+
+Lee, J. E., Hollenberg, S. M., Snider, L., Turner, D. L., Lipnick, N., & Weintraub, H. (1995). Conversion of *Xenopus* ectoderm into neurons by NeuroD, a basic helix-loop-helix protein. *Science, 268*(5212), 836–844. https://doi.org/10.1126/science.7754368
+
+Miyata, T., Maeda, T., & Lee, J. E. (1999). NeuroD is required for differentiation of the granule cells in the cerebellum and hippocampus. *Genes & Development, 13*(13), 1647–1652. https://doi.org/10.1101/gad.13.13.1647
+
+Pang, Z. P., Yang, N., Vierbuchen, T., Ostermeier, A., Fuentes, D. R., Yang, T. Q., Citri, A., Sebastiano, V., Marro, S., Südhof, T. C., & Wernig, M. (2011). Induction of human neuronal cells by defined transcription factors. *Nature, 476*(7359), 220–223. https://doi.org/10.1038/nature10202
+
+Pataskar, A., Jung, J., Smialowski, P., Noack, F., Calegari, F., Straub, T., & Tiwari, V. K. (2016). NeuroD1 reprograms chromatin and transcription factor landscapes to induce the neuronal program. *The EMBO Journal, 35*(1), 24–45. https://doi.org/10.15252/embj.201591206
+
+Wang, L.-L., Serrano, C., Zhong, X., Ma, S., Zou, Y., & Zhang, C.-L. (2021). Revisiting astrocyte to neuron conversion with lineage tracing in vivo. *Cell, 184*(21), 5465–5481.e16. https://doi.org/10.1016/j.cell.2021.09.005
+
+I wrote these references from memory and didn't search for them, so check each DOI before you use them. The Lee et al. (1995) DOI is the one I'm least sure of. It may instead be 10.1126/science.268.5212.836.

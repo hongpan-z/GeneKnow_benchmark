@@ -1,0 +1,15 @@
+The transcription factor NKX2-1 is a fundamental regulator of alveolar type 2 (AT2) cell identity, differentiation, and maintenance. In adult lungs, NKX2-1 drives the expression of essential AT2 functional markers, including surfactant proteins and ABCA3, which are critical for proper surfactant production and lamellar body formation (Liebler et al., 2016). The ability of NKX2-1 to control alveolar cell fate heavily relies on epigenetic modulation; for instance, the chromatin regulators PRDM3 and PRDM16 are required to mediate NKX2-1 activity, and their deletion results in reduced AT2 cell numbers and impaired maturation (He et al., 2024). Furthermore, the maintenance of the AT2 transcriptional program is co-regulated by CEBPA, which directly recruits NKX2-1 to specific chromatin sites to promote AT2 identity and restrict unwanted cellular plasticity toward progenitor states during development and injury repair (Hassan & Chen, 2024). Beyond baseline differentiation, NKX2-1 functions dynamically within facultative alveolar epithelial progenitor cells—which include AT2 cells—to actively maintain their progenitor-specific epigenomic state, ensuring proper epithelial regeneration and homeostasis (Toth et al., 2023). For additional information on genetic interactions, you can reference the file named Gene-context relationship.
+
+**References**
+
+Hassan, D., & Chen, J. (2024). CEBPA restricts alveolar type 2 cell plasticity during development and injury-repair. *Nature Communications*, *15*. [https://doi.org/10.1038/s41467-024-48632-3](https://doi.org/10.1038/s41467-024-48632-3)
+Cited by: 38
+
+He, H., Bell, S. M., Davis, A. K., Zhao, S., Sridharan, A., Na, C.-L., Guo, M., Xu, Y., Snowball, J., Swarr, D. T., Zacharias, W. J., & Whitsett, J. A. (2024). PRDM3/16 regulate chromatin accessibility required for NKX2-1 mediated alveolar epithelial differentiation and function. *Nature Communications*, *15*. [https://doi.org/10.1038/s41467-024-52154-3](https://doi.org/10.1038/s41467-024-52154-3)
+Cited by: 32
+
+Liebler, J. M., Marconett, C. N., Juul, N., Wang, H., Liu, Y., Flodby, P., Laird-Offringa, I. A., Minoo, P., & Zhou, B. (2016). Combinations of differentiation markers distinguish subpopulations of alveolar epithelial cells in adult lung. *American Journal of Physiology-Lung Cellular and Molecular Physiology*, *310*(2), L114–L120. [https://doi.org/10.1152/ajplung.00337.2015](https://doi.org/10.1152/ajplung.00337.2015)
+Cited by: 74
+
+Toth, A., Kannan, P., Snowball, J., Kofron, M., Wayman, J. A., Bridges, J. P., Miraldi, E. R., Swarr, D., & Zacharias, W. J. (2023). Alveolar epithelial progenitor cells require Nkx2-1 to maintain progenitor-specific epigenomic state during lung homeostasis and regeneration. *Nature Communications*, *14*. [https://doi.org/10.1038/s41467-023-44184-0](https://doi.org/10.1038/s41467-023-44184-0)
+Cited by: 76

@@ -1,0 +1,9 @@
+The apolipoprotein E4 (APOE4) allele is the strongest genetic risk factor for late-onset Alzheimer’s disease, driving pathogenesis through both amyloid-beta (Aβ) dependent and independent pathways (Raulin et al., 2022; Yamazaki et al., 2019). Functionally, APOE regulates lipid transport and metabolism; however, the APOE4 isoform severely disrupts these processes, leading to aberrant brain lipid homeostasis, such as the accumulation of damaging lipid droplets in microglia and reduced glucose oxidation (Raulin et al., 2022). In the context of classical Alzheimer's pathology, APOE4 directly interacts with Aβ, impairing its clearance from the brain and accelerating its aggregation into neurotoxic plaques (Yamazaki et al., 2019). Beyond Aβ, APOE4 independently exacerbates neurodegeneration by promoting tau protein accumulation, triggering hyper-reactive inflammatory states in astrocytes and microglia, and driving the breakdown of the blood-brain barrier (Raulin et al., 2022; Yamazaki et al., 2019). Consequently, the functional relationship between APOE4 and Alzheimer’s disease is multidimensional, wherein the variant systematically compromises lipid homeostasis, exacerbates protein aggregation, and induces widespread neurovascular and immune dysfunction within the central nervous system.
+
+**References**
+
+Raulin, A.-C., Doss, S. V., Trottier, Z. A., et al. (2022). ApoE in Alzheimer’s disease: pathophysiology and therapeutic strategies. *Molecular Neurodegeneration*, *17*. [https://doi.org/10.1186/s13024-022-00574-4](https://doi.org/10.1186/s13024-022-00574-4)
+Cited by: 1035
+
+Yamazaki, Y., Zhao, N., Caulfield, T. R., Liu, C.-C., & Bu, G. (2019). Apolipoprotein E and Alzheimer disease: pathobiology and targeting strategies. *Nature Reviews Neurology*, *15*(9), 501–518. [https://doi.org/10.1038/s41582-019-0228-7](https://doi.org/10.1038/s41582-019-0228-7)
+Cited by: 1791

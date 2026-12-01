@@ -1,0 +1,17 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PU.1 is a lineage-determining ETS-family transcription factor.,[1],Is PU.1 a lineage-determining ETS-family transcription factor?,Yes,Yes,
+2,PU.1 has a causal role in macrophage production.,[1],Does PU.1 have a causal role in macrophage production?,Yes,Yes,
+3,PU.1 has a causal role in macrophage function.,[1],Does PU.1 have a causal role in macrophage function?,Yes,Idk,"The passage establishes a role in macrophage development, not mature macrophage function."
+4,"In mouse progenitors, loss of PU.1 disrupts M-CSF responsiveness partly through failure to express the M-CSF receptor CSF1R/c-fms.",[1],Does loss of PU.1 in mouse progenitors disrupt M-CSF responsiveness partly by preventing CSF1R/c-fms expression?,Yes,Yes,
+5,"In mouse progenitors lacking PU.1, re-expression of PU.1 restores mature macrophage development.",[1],Does re-expressing PU.1 restore mature macrophage development in mouse progenitors lacking PU.1?,Yes,Yes,
+6,"In mouse progenitors lacking PU.1, supplying c-fms alone restores growth response.",[1],Does supplying c-fms alone restore growth response in mouse progenitors lacking PU.1?,Yes,Yes,
+7,"In mouse progenitors lacking PU.1, supplying c-fms alone does not restore macrophage differentiation.",[1],Does supplying c-fms alone fail to restore macrophage differentiation in mouse progenitors lacking PU.1?,Yes,Yes,
+8,"In macrophages, PU.1 collaborates with lineage factors such as C/EBPβ and AP-1 to establish accessible, H3K4me1-marked regulatory regions.",[2],"Does PU.1 collaborate with C/EBPβ and AP-1 to establish accessible, H3K4me1-marked regulatory regions in macrophages?",Yes,Yes,
+9,PU.1-dependent enhancer priming supports macrophage identity.,[2],Does PU.1-dependent enhancer priming support macrophage identity?,Yes,Yes,
+10,PU.1-dependent enhancer priming permits context-dependent macrophage responses to signals including LXR ligands and TLR4 agonists.,[2],Does PU.1-dependent enhancer priming permit context-dependent macrophage responses to LXR ligands and TLR4 agonists?,Yes,Yes,
+11,The regulatory role of PU.1 in macrophages varies with the tissue environment.,[3],Does the regulatory role of PU.1 in macrophages vary with the tissue environment?,Yes,Yes,
+12,Distinct partner factors help generate macrophage subtype programs rather than a single uniform macrophage state.,[3],Do distinct partner factors help generate macrophage subtype programs rather than one uniform state?,Yes,Yes,
+13,Distinct enhancer selection helps generate macrophage subtype programs rather than a single uniform macrophage state.,[3],Does distinct enhancer selection help generate macrophage subtype programs rather than one uniform state?,Yes,Yes,
+14,A zebrafish study provides in vivo evidence that Zbtb14 negatively regulates pu.1.,[4],Does a zebrafish study provide in vivo evidence that Zbtb14 negatively regulates pu.1?,Yes,Yes,
+15,"In zebrafish, loss of zbtb14 expands monocyte/macrophage populations.",[4],Does loss of zbtb14 expand monocyte/macrophage populations in zebrafish?,Yes,Yes,
+16,The findings that Zbtb14 negatively regulates pu.1 and that loss of zbtb14 expands monocyte/macrophage populations in zebrafish are consistent with pu.1 activity being dosage-sensitive in myelopoiesis.,[4],Are the zebrafish findings consistent with pu.1 activity being dosage-sensitive in myelopoiesis?,Yes,Yes,

@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,RUNX2 (runt-related transcription factor 2) was originally designated Cbfa1 or Osf2.,"(Ducy et al., 1997)",Idk,evidence_absent,The cited paper does not discuss RUNX2's original designation.
+5,Ducy et al. (1997) demonstrated that RUNX2 binds to the osteoblast-specific regulatory element OSE2 in the osteocalcin promoter.,"(Ducy et al., 1997)",Idk,evidence_absent,The cited paper does not mention Ducy or OSE2.
+6,Ducy et al. (1997) demonstrated that forced RUNX2 expression in nonosteoblastic cells induces osteoblast-associated gene expression.,"(Ducy et al., 1997)",Idk,evidence_absent,The cited paper does not identify Ducy or report this finding.
+10,"In mice with homozygous disruption of Runx2, immature osteoblasts exhibited no detectable osteopontin expression.","(Komori et al., 1997)",No,wrong_fact,"The results report weakly detectable osteopontin expression, contradicting the claim of no detectable expression."

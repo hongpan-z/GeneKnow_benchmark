@@ -1,0 +1,12 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,MYOD1 (MyoD) is a myogenic regulatory transcription factor.,[1],Is MYOD1 (MyoD) a myogenic regulatory transcription factor?,Yes,Yes,
+2,MYOD1 (MyoD) supports myoblast commitment.,[1],Does MYOD1 (MyoD) support myoblast commitment?,Yes,Yes,
+3,MYOD1 (MyoD) supports skeletal muscle differentiation.,[1],Does MYOD1 (MyoD) support skeletal muscle differentiation?,Yes,Yes,
+4,"In experimental systems, introducing MYOD1 can direct pluripotent stem cells toward skeletal myotubes under protocols using specific co-treatments or expression conditions.",[2];[3],Can introducing MYOD1 direct pluripotent stem cells toward skeletal myotubes under protocols with specific co-treatments or expression conditions?,Yes,Yes,
+5,"In experimental systems, introducing MYOD1 can direct pluripotent stem cells toward contractile muscle tissues under protocols using specific co-treatments or expression conditions.",[2];[3],Can introducing MYOD1 direct pluripotent stem cells toward contractile muscle tissues under protocols with specific co-treatments or expression conditions?,Yes,Yes,
+6,Reduced MyoD1 accompanies defective myogenesis in TAFAZZIN-deficient mouse C2C12 myoblasts.,[1],Does reduced MyoD1 accompany defective myogenesis in TAFAZZIN-deficient mouse C2C12 myoblasts?,Yes,Yes,
+7,MyoD1 re-expression rescues defective myogenesis in TAFAZZIN-deficient mouse C2C12 myoblasts.,[1],Does MyoD1 re-expression rescue defective myogenesis in TAFAZZIN-deficient mouse C2C12 myoblasts?,Yes,Yes,
+8,"In mouse muscle progenitors and activated stem cells, MyoD directly promotes Dll1 expression.",[4],Does MyoD directly promote Dll1 expression in mouse muscle progenitors and activated stem cells?,Yes,Yes,
+9,Dll1 dynamics help coordinate self-renewal and differentiation among myogenic cells.,[4],Do Dll1 dynamics help coordinate self-renewal and differentiation among myogenic cells?,Yes,Yes,
+10,The MYOD1 overexpression results demonstrate effects under particular experimental conditions.,,Do the MYOD1 overexpression results demonstrate effects under particular experimental conditions?,Yes,,
+11,The MYOD1 overexpression results do not establish that MYOD1 alone is sufficient in every muscle-cell context.,,Do the results leave MYOD1-alone sufficiency in every muscle-cell context unestablished?,Yes,,

@@ -1,0 +1,24 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,SOX9 is a transcription factor.,"(Stolt et al., 2003)",Is SOX9 a transcription factor?,Yes,Yes,
+2,SOX9 is involved in astrocyte development.,"(Stolt et al., 2003)",Is SOX9 involved in astrocyte development?,Yes,Yes,
+3,SOX9 is involved in adult astrocyte function.,"(Stolt et al., 2003)",Is SOX9 involved in adult astrocyte function?,Yes,Idk,"Sox9 persists in adult astrocytes, but its adult function is not established."
+4,"In mice where Sox9 was removed from neural stem cells, astrocyte numbers were severely reduced.","(Stolt et al., 2003)",Were astrocyte numbers severely reduced in mice with Sox9 removed from neural stem cells?,Yes,Yes,
+5,"In mice where Sox9 was removed from neural stem cells, astrocyte numbers did not recover at later stages of spinal cord development.","(Stolt et al., 2003)",Did astrocyte numbers remain unrecovered at later stages of spinal cord development in those mice?,Yes,Yes,
+6,SOX9 induces NFIA at the onset of gliogenesis.,"(Kang et al., 2012)",Does SOX9 induce NFIA at the onset of gliogenesis?,Yes,Yes,
+7,Sox9 and NFIA form a complex.,"(Kang et al., 2012)",Do Sox9 and NFIA form a complex?,Yes,Yes,
+8,Sox9 and NFIA coregulate a set of genes induced after glial initiation.,"(Kang et al., 2012)",Do Sox9 and NFIA coregulate genes induced after glial initiation?,Yes,Yes,
+9,Apcdd1 and Mmd2 are among the genes induced after glial initiation that are coregulated by Sox9 and NFIA.,"(Kang et al., 2012)",Are Apcdd1 and Mmd2 among the genes coregulated by Sox9 and NFIA after glial initiation?,Yes,Yes,
+10,Apcdd1 and Mmd2 perform key migratory and metabolic roles during astro-gliogenesis.,"(Kang et al., 2012)",Do Apcdd1 and Mmd2 have key migratory and metabolic roles during astro-gliogenesis?,Yes,Yes,
+11,"In the adult brain, SOX9 is almost exclusively expressed by astrocytes, except for ependymal cells and in the neurogenic regions.","(Sun et al., 2017)","Is SOX9 expressed almost exclusively by astrocytes in the adult brain, with the stated exceptions?",Yes,Yes,
+12,SOX9 was upregulated by reactive astrocytes in a number of settings.,"(Sun et al., 2017)",Is SOX9 upregulated by reactive astrocytes in multiple settings?,Yes,Yes,
+13,Deleting Sox9 in adult olfactory bulb astrocytes drastically altered astrocyte morphology.,"(Ung et al., 2021)",Does deleting Sox9 in adult olfactory bulb astrocytes drastically alter astrocyte morphology?,Yes,Yes,
+14,Deleting Sox9 in adult olfactory bulb astrocytes drastically altered astrocyte calcium handling activity.,"(Ung et al., 2021)",Does deleting Sox9 in adult olfactory bulb astrocytes drastically alter astrocyte calcium handling?,Yes,Yes,
+15,Deleting Sox9 in adult olfactory bulb astrocytes caused reduced GLT-1 expression.,"(Ung et al., 2021)",Does deleting Sox9 in adult olfactory bulb astrocytes reduce GLT-1 expression?,Yes,Yes,
+16,Reduced GLT-1 expression caused by deleting Sox9 in adult olfactory bulb astrocytes led to alterations in glutamate transport.,"(Ung et al., 2021)",Does Sox9 deletion-induced reduction in GLT-1 expression alter glutamate transport?,Yes,Yes,
+17,The glutamate transport alterations caused by deleting Sox9 in adult olfactory bulb astrocytes impaired odor detection.,"(Ung et al., 2021)",Do glutamate transport alterations from Sox9 deletion impair odor detection?,Yes,No,Sox9 deletion increased odor sensitivity; GLT-1 knockdown did not change detection thresholds.
+18,The glutamate transport alterations caused by deleting Sox9 in adult olfactory bulb astrocytes impaired odor discrimination.,"(Ung et al., 2021)",Do glutamate transport alterations from Sox9 deletion impair odor discrimination?,Yes,Idk,"Altered glutamate handling is suggested to contribute, but causation is not established."
+19,"After spinal cord injury, conditional Sox9 knockout mice expressed reduced levels of CSPG biosynthetic enzymes.","(McKillop et al., 2013)",Do conditional Sox9 knockout mice express reduced levels of CSPG biosynthetic enzymes after spinal cord injury?,Yes,Yes,
+20,"After spinal cord injury, conditional Sox9 knockout mice expressed reduced levels of CSPG core proteins.","(McKillop et al., 2013)",Do conditional Sox9 knockout mice express reduced levels of CSPG core proteins after spinal cord injury?,Yes,Yes,
+21,"After spinal cord injury, conditional Sox9 knockout mice expressed reduced levels of Gfap.","(McKillop et al., 2013)",Do conditional Sox9 knockout mice express reduced levels of Gfap after spinal cord injury?,Yes,Yes,
+22,"After spinal cord injury, conditional Sox9 knockout mice recovered motor function better.","(McKillop et al., 2013)",Do conditional Sox9 knockout mice recover motor function better after spinal cord injury?,Yes,Yes,
+23,The conditional Sox9 knockout in the spinal cord injury study was not limited to astrocytes.,,Was the conditional Sox9 knockout in the spinal cord injury study not limited to astrocytes?,Yes,,

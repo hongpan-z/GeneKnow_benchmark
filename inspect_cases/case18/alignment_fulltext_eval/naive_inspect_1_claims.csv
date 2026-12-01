@@ -1,0 +1,11 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,The T allele of the TCF7L2 rs7903146 variant is associated with increased risk of type 2 diabetes.,Is the TCF7L2 rs7903146 T allele associated with increased type 2 diabetes risk?,Yes,Yes,
+2,The T allele of the TCF7L2 rs7903146 variant has been associated with a diminished incretin effect.,Has the TCF7L2 rs7903146 T allele been associated with a diminished incretin effect?,Yes,Yes,
+3,"In the study, the association between the T allele of the TCF7L2 rs7903146 variant and diabetes risk was stronger at higher dietary fibre intakes.","In the study, was the TCF7L2 rs7903146 T allele’s association with diabetes risk stronger at higher fibre intakes?",Yes,Yes,
+4,"In the study, higher fibre intake was associated with lower diabetes incidence among TCF7L2 rs7903146 CC genotype carriers.","In the study, was higher fibre intake associated with lower diabetes incidence among TCF7L2 rs7903146 CC carriers?",Yes,Yes,
+5,"In the study, higher fibre intake was not associated with lower diabetes incidence among TCF7L2 rs7903146 CT or TT genotype carriers.","In the study, was higher fibre intake not associated with lower diabetes incidence among TCF7L2 rs7903146 T allele carriers?",Yes,Yes,
+6,"In the study, higher fibre intake was associated with lower HbA1c levels among TCF7L2 rs7903146 CC and CT genotype carriers.","In the study, was higher fibre intake associated with lower HbA1c among TCF7L2 rs7903146 carriers with at least one C allele?",Yes,Yes,
+7,"In the study, higher fibre intake was not associated with lower HbA1c levels among TCF7L2 rs7903146 TT genotype carriers.","In the study, was higher fibre intake not associated with lower HbA1c among TCF7L2 rs7903146 TT carriers?",Yes,Yes,
+8,The study’s interaction findings were not robust.,Were the study’s interaction findings not robust?,Yes,Yes,
+9,The study’s interaction findings require replication.,Do the study’s interaction findings require replication?,Yes,Yes,
+10,The mechanisms underlying the study’s interaction findings remain unclear.,Do the mechanisms underlying the study’s interaction findings remain unclear?,Yes,Yes,

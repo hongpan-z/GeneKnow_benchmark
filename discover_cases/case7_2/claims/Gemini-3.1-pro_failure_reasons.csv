@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,NKX2-1 is required for the differentiation of alveolar type 2 (AT2) cells.,"(Toth et al., 2023)",Idk,overstated,"The paper concerns maintaining a progenitor-specific epigenomic state, not a demonstrated requirement for AT2 differentiation."
+3,NKX2-1 is required for the functional maintenance of alveolar type 2 (AT2) cells.,"(Toth et al., 2023)",Idk,overstated,"The passage describes maintenance of AT2 identity, which is narrower than general functional maintenance."
+6,The progenitor-specific epigenomic state maintained by NKX2-1 in alveolar epithelial progenitor (AEP) cells is essential for healthy lung homeostasis and post-injury regeneration.,"(Toth et al., 2023)",Idk,overstated,The passage does not establish that the epigenomic state is essential for both homeostasis and regeneration.
+7,The functional activity of NKX2-1 in defining alveolar cell fate relies heavily on the dynamic chromatin binding profile of NKX2-1.,"(He et al., 2024)",Idk,overstated,The cited paper does not establish that NKX2-1’s alveolar cell-fate activity depends heavily on a dynamic binding profile.

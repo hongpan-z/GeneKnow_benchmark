@@ -1,0 +1,21 @@
+I'll check each citation against its source before writing the synopsis.
+
+Every statement below is based on what each paper's abstract reports. I checked each citation and DOI against PubMed or the publisher record.
+
+PD-L1's role in non-small cell lung cancer (NSCLC) has been studied in patient tissue, in experimental models and in clinical trials. In 52 surgically removed NSCLC tumors, PD-L1 (B7-H1) expression was focally observed in all specimens, and no relationship was found between its expression and clinicopathological variables or postoperative survival. In a subset of five patients, tumor regions positive for PD-L1 contained significantly fewer tumor-infiltrating lymphocytes than PD-L1-negative regions (Konishi et al., 2004). In NSCLC cell lines, expression of mutant EGFR in bronchial epithelial cells induced PD-L1, and EGFR inhibitors reduced PD-L1. In mice, EGFR-driven lung tumors activated the PD-1/PD-L1 pathway to suppress T-cell function (Akbay et al., 2013). Separately, both EML4–ALK and mutant EGFR raised PD-L1 levels by activating the PI3K–AKT and MEK–ERK signaling pathways, and PD-L1 levels were positively associated with EML4-ALK in NSCLC specimens (Ota et al., 2015). In the clinic, in patients with advanced NSCLC and PD-L1 on at least 50% of tumor cells, pembrolizumab gave significantly longer progression-free and overall survival than platinum chemotherapy (Reck et al., 2016). In previously treated squamous NSCLC, however, PD-L1 expression was neither prognostic nor predictive of benefit from nivolumab (Brahmer et al., 2015). So the evidence does not show that PD-L1 predicts benefit uniformly across NSCLC subtypes or treatments.
+
+**References**
+
+Akbay, E. A., Koyama, S., Carretero, J., Altabef, A., Tchaicha, J. H., Christensen, C. L., Mikse, O. R., Cherniack, A. D., Beauchamp, E. M., Pugh, T. J., Wilkerson, M. D., Fecci, P. E., Butaney, M., Reibel, J. B., Soucheray, M., Cohoon, T. J., Jänne, P. A., Meyerson, M., Hayes, D. N., . . . Wong, K.-K. (2013). Activation of the PD-1 pathway contributes to immune escape in EGFR-driven lung tumors. *Cancer Discovery, 3*(12), 1355–1363. https://doi.org/10.1158/2159-8290.CD-13-0310
+
+Brahmer, J., Reckamp, K. L., Baas, P., Crinò, L., Eberhardt, W. E. E., Poddubskaya, E., Antonia, S., Pluzanski, A., Vokes, E. E., Holgado, E., Waterhouse, D., Ready, N., Gainor, J., Arén Frontera, O., Havel, L., Steins, M., Garassino, M. C., Aerts, J. G., Domine, M., . . . Spigel, D. R. (2015). Nivolumab versus docetaxel in advanced squamous-cell non–small-cell lung cancer. *New England Journal of Medicine, 373*(2), 123–135. https://doi.org/10.1056/NEJMoa1504627
+
+Konishi, J., Yamazaki, K., Azuma, M., Kinoshita, I., Dosaka-Akita, H., & Nishimura, M. (2004). B7-H1 expression on non-small cell lung cancer cells and its relationship with tumor-infiltrating lymphocytes and their PD-1 expression. *Clinical Cancer Research, 10*(15), 5094–5100. https://doi.org/10.1158/1078-0432.CCR-04-0428
+
+Ota, K., Azuma, K., Kawahara, A., Hattori, S., Iwama, E., Tanizaki, J., Harada, T., Matsumoto, K., Takayama, K., Takamori, S., Kage, M., Hoshino, T., Nakanishi, Y., & Okamoto, I. (2015). Induction of PD-L1 expression by the EML4–ALK oncoprotein and downstream signaling pathways in non–small cell lung cancer. *Clinical Cancer Research, 21*(17), 4014–4021. https://doi.org/10.1158/1078-0432.CCR-15-0016
+
+Reck, M., Rodríguez-Abreu, D., Robinson, A. G., Hui, R., Csőszi, T., Fülöp, A., Gottfried, M., Peled, N., Tafreshi, A., Cuffe, S., O'Brien, M., Rao, S., Hotta, K., Leiby, M. A., Lubiniecki, G. M., Shentu, Y., Rangwala, R., & Brahmer, J. R. (2016). Pembrolizumab versus chemotherapy for PD-L1–positive non–small-cell lung cancer. *New England Journal of Medicine, 375*(19), 1823–1833. https://doi.org/10.1056/NEJMoa1606774
+
+**Notes on accuracy:**
+- I confirmed the KEYNOTE-024 (Reck et al.) title, journal, volume, pages and DOI, but not its full author list. Most of that list is from memory, so check it against the NEJM page before submitting.
+- The search results gave me only the abstracts, so the synopsis reports only what the abstracts say.

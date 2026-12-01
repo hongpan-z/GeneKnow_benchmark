@@ -1,0 +1,15 @@
+The PAX3-FOXO1 fusion protein is a chimeric transcription factor and the primary oncogenic driver in alveolar rhabdomyosarcoma (ARMS) (Linardic, 2008). Functionally, this fusion gene acts as an aberrant transcriptional regulator that fundamentally alters cellular identity by disrupting normal muscle development. Specifically, PAX3-FOXO1 inhibits terminal myogenic differentiation while simultaneously driving cellular proliferation and promoting cell survival (Linardic, 2008). Beyond direct transcriptional activation of oncogenic targets, the fusion protein modulates multiple critical signaling cascades to sustain malignancy. For instance, PAX3-FOXO1 promotes tumorigenesis by actively suppressing the tumor-suppressive Hippo signaling pathway (Crose et al., 2013). Furthermore, it directly interferes with the regular function of wild-type FOXO proteins and blunts the TGF-β signaling pathway, thereby stripping the cell of essential tumor-suppressive mechanisms and normal growth controls (Schmitt-Ney & Camussi, 2015). Ultimately, the profound and multifaceted transcriptional dysregulation caused by PAX3-FOXO1 translates to a highly aggressive clinical phenotype; consequently, fusion-positive ARMS is clinically intractable and is associated with a significantly worse patient prognosis compared to fusion-negative variants of the disease (Ahn et al., 2013).
+
+**References**
+
+Ahn, E. H., Mercado, G. E., Laé, M., & Ladanyi, M. (2013). Identification of target genes of PAX3-FOXO1 in alveolar rhabdomyosarcoma. *Oncology Reports*, *30*, 968–978. [https://doi.org/10.3892/or.2013.2513](https://doi.org/10.3892/or.2013.2513)
+Cited by: 33
+
+Crose, L. E. S., Galindo, K. A., Kephart, J. G., et al. (2013). Alveolar rhabdomyosarcoma–associated PAX3-FOXO1 promotes tumorigenesis via Hippo pathway suppression. *Journal of Clinical Investigation*, *124*, 285–296. [https://doi.org/10.1172/jci67087](https://doi.org/10.1172/jci67087)
+Cited by: 159
+
+Linardic, C. M. (2008). PAX3–FOXO1 fusion gene in rhabdomyosarcoma. *Cancer Letters*, *270*, 10–18. [https://doi.org/10.1016/j.canlet.2008.03.035](https://doi.org/10.1016/j.canlet.2008.03.035)
+Cited by: 210
+
+Schmitt-Ney, M., & Camussi, G. (2015). The PAX3-FOXO1 Fusion Protein Present in Rhabdomyosarcoma Interferes with Normal FOXO Activity and the TGF-β Pathway. *PLOS ONE*, *10*, e0121474. [https://doi.org/10.1371/journal.pone.0121474](https://doi.org/10.1371/journal.pone.0121474)
+Cited by: 42

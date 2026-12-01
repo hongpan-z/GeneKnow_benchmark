@@ -1,0 +1,53 @@
+### **Synopsis**
+
+The apolipoprotein E ε4 allele (*APOE4*) is associated with increased susceptibility to late-onset Alzheimer’s disease (AD) and earlier disease onset in an allele-dose-dependent manner, as demonstrated in a study of 42 families with late-onset AD (Corder et al., 1993).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In transgenic mouse models of amyloid pathology, human APOE4 expression reduced amyloid-β (Aβ) clearance from brain interstitial fluid compared with APOE3 and APOE2 expression, without significantly altering Aβ synthesis (Castellano et al., 2011).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Human induced pluripotent stem cell (iPSC)-derived neurons expressing APOE4 exhibited increased Aβ production, elevated tau phosphorylation, and degeneration of GABAergic neurons; genetic conversion of APOE4 to APOE3 reversed these phenotypes (Wang et al., 2018).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;Additionally, human iPSC-derived APOE4 astrocytes exhibited intracellular cholesterol accumulation and reduced Aβ uptake compared with genetically matched APOE3 astrocytes (Lin et al., 2018).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;In P301S tau-transgenic mice, APOE4 increased brain tau accumulation, neuroinflammation, and brain atrophy relative to other APOE isoforms, independently of amyloid pathology (Shi et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;The same study demonstrated increased inflammatory cytokine secretion and decreased neuronal survival when tau-expressing neurons were co-cultured with APOE4-expressing glial cells.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;These experimental findings demonstrate APOE4-dependent alterations in amyloid metabolism, tau pathology, lipid homeostasis, and neuronal survival within the specific cellular and animal models examined, rather than establishing that every mechanism occurs identically in human AD.
+
+
+
+### **References (APA 7th edition)**
+
+Castellano, J. M., Kim, J., Stewart, F. R., Jiang, H., DeMattos, R. B., Patterson, B. W., Fagan, A. M., Morris, J. C., Mawuenyega, K. G., Cruchaga, C., Goate, A. M., Bales, K. R., Paul, S. M., Bateman, R. J., & Holtzman, D. M. (2011). Human apoE isoforms differentially regulate brain amyloid-β peptide clearance. *Science Translational Medicine, 3*(89), 89ra57. [https://doi.org/10.1126/scitranslmed.3002156](https://doi.org/10.1126/scitranslmed.3002156?utm_source=chatgpt.com)
+
+Corder, E. H., Saunders, A. M., Strittmatter, W. J., Schmechel, D. E., Gaskell, P. C., Small, G. W., Roses, A. D., Haines, J. L., & Pericak-Vance, M. A. (1993). Gene dose of apolipoprotein E type 4 allele and the risk of Alzheimer's disease in late onset families. *Science, 261*(5123), 921–923. [https://doi.org/10.1126/science.8346443](https://doi.org/10.1126/science.8346443?utm_source=chatgpt.com)
+
+Lin, Y.-T., Seo, J., Gao, F., Feldman, H. M., Wen, H.-L., Penney, J., Cam, H. P., Gjoneska, E., Raja, W. K., Cheng, J., Rueda, R., Kritskiy, O., Abdurrob, F., Peng, Z., Milo, B., Yu, C. J., Elmsaouri, S., Dey, D., Ko, T., … Tsai, L.-H. (2018). APOE4 causes widespread molecular and cellular alterations associated with Alzheimer’s disease phenotypes in human iPSC-derived brain cell types. *Neuron, 98*(6), 1141–1154.e7. [https://doi.org/10.1016/j.neuron.2018.05.008](https://doi.org/10.1016/j.neuron.2018.05.008?utm_source=chatgpt.com)
+
+Shi, Y., Yamada, K., Liddelow, S. A., Smith, S. T., Zhao, L., Luo, W., Tsai, R. M., Spina, S., Grinberg, L. T., Rojas, J. C., Gallardo, G., Wang, K., Roh, J., Robinson, G., Finn, M. B., Jiang, H., Sullivan, P. M., Baufeld, C., Wood, M. W., … Holtzman, D. M. (2017). ApoE4 markedly exacerbates tau-mediated neurodegeneration in a mouse model of tauopathy. *Nature, 549*(7673), 523–527. [https://doi.org/10.1038/nature24016](https://doi.org/10.1038/nature24016?utm_source=chatgpt.com)
+
+Wang, C., Najm, R., Xu, Q., Jeong, D.-E., Walker, D., Balestra, M. E., Yoon, S. Y., Yuan, H., Li, G., Miller, Z. A., Miller, B. L., Malloy, M. J., & Huang, Y. (2018). Gain of toxic apolipoprotein E4 effects in human iPSC-derived neurons is ameliorated by a small-molecule structure corrector. *Nature Medicine, 24*(5), 647–657. [https://doi.org/10.1038/s41591-018-0004-z](https://doi.org/10.1038/s41591-018-0004-z?utm_source=chatgpt.com)

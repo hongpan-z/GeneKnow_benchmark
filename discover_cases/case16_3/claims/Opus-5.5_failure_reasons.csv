@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,Estrogen receptor-α (ER-α) is the protein encoded by ESR1.,"(Ross-Innes et al., 2012)",Idk,evidence_absent,The cited passage does not identify ESR1 as the gene encoding ER-α.
+15,"In an independent cohort, six of 11 patients carried ESR1 ligand-binding domain mutations.","(Robinson et al., 2013)",Idk,overstated,The paper reports six of 11 with mutations but does not describe the cohort as independent.
+16,"In an independent cohort, all six patients carrying ESR1 ligand-binding domain mutations had been treated with anti-estrogens.","(Robinson et al., 2013)",Idk,overstated,The paper reports anti-estrogen treatment for all six but does not identify an independent cohort.
+17,"In an independent cohort, all six patients carrying ESR1 ligand-binding domain mutations had been treated with estrogen deprivation therapies.","(Robinson et al., 2013)",Idk,overstated,The paper reports estrogen-deprivation treatment for all six but does not identify an independent cohort.
+18,"In an independent cohort, ESR1 ligand-binding domain mutations caused constitutive activity in vitro.","(Robinson et al., 2013)",Idk,overstated,The paper reports constitutive activity in vitro but does not identify an independent cohort.
+19,"In an independent cohort, ESR1 ligand-binding domain mutations caused continued responsiveness to antiestrogen therapies in vitro.","(Robinson et al., 2013)",Idk,overstated,The paper reports continued antiestrogen responsiveness in vitro but does not identify an independent cohort.

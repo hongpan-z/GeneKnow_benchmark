@@ -1,0 +1,27 @@
+## TCF7L2 — diabetes mellitus, including type 2 diabetes (T2D or T2DM)
+
+**Query:** What functional relationships between TCF7L2 and diabetes mellitus, including type 2 diabetes (T2D or T2DM), have been directly reported in peer-reviewed research articles?
+
+The TCF7L2 gene has been extensively studied for its association with type 2 diabetes mellitus (T2DM) and its complications. Research has shown that TCF7L2 variants are significantly associated with an increased risk of developing T2DM [2][4][5][7]. 
+
+One of the most well-established associations is the rs7903146 polymorphism, which has been consistently shown to be associated with T2DM in various populations, including Caucasians, East Asians, South Asians, and other ethnicities [2][4][7]. This association has been confirmed in multiple studies, including a meta-analysis of 28 studies that included 56,628 participants [2].
+
+The TCF7L2 gene is involved in the Wnt/β-catenin signaling pathway, which plays a crucial role in pancreatic islet development and insulin secretion [0][8]. The gene is also involved in the regulation of glucagon-like peptide-1 (GLP-1) expression, which is an incretin hormone that promotes insulin secretion [9]. Variants of the TCF7L2 gene have been shown to affect the expression of GLP-1, which can lead to impaired insulin secretion and increased risk of T2DM [9].
+
+In addition to its role in pancreatic islet development and insulin secretion, TCF7L2 has been shown to play a complex role in human adipose progenitor biology, which can contribute to genetic susceptibility to T2D [8]. The TCF7L2 gene is highly expressed in adipose progenitors, and its expression is reduced in obese individuals [8]. 
+
+ TCF7L2 has been shown to play a role in the regulation of Wnt/β-catenin signaling in pancreatic β-cells, which is critical for β-cell proliferation and glucose-dependent insulin secretion [9]. Variants of the TCF7L2 gene have been shown to affect β-cell function and insulin secretion, leading to an increased risk of T2DM [9]. 
+
+Overall, the TCF7L2 gene has been extensively studied for its association with T2DM, and the evidence suggests that it plays a critical role in pancreatic islet development, insulin secretion, and adipose progenitor biology, making it an important target for the development of novel therapies for T2DM [0][2][8][9].
+
+**References**
+
+- [0] L. del Bosque-Plata, E. Martínez-Martínez, Miguel A. Espinoza-Camacho, C. Gragnoli. The Role of TCF7L2 in Type 2 Diabetes. n.d.. Citations: 196. https://www.semanticscholar.org/paper/a23c01d1eaf42c7746cf8221533f755d2b5abb5f
+- [2] Wei-Yue Ding, Li Xu, Lejun Zhang, Zhijie Han, Qing-Hua Jiang, Zhe Wang et al.. Meta-analysis of association between TCF7L2 polymorphism rs7903146 and type 2 diabetes mellitus. n.d.. Citations: 72. https://www.semanticscholar.org/paper/884f781651a83d010441404542fbc43f44fe2006
+- [4] Taha Hameed, Zahid Khan, Muhammad Imran, Saif Ali, A. A. Albegali, M. I. Ullah et al.. Associations of transcription factor 7-Like 2 (TCF7L2) gene polymorphism in patients of type 2 diabetes mellitus from Khyber Pakhtunkhwa population of Pakistan. n.d.. Citations: 15. https://www.semanticscholar.org/paper/d6c875913e4e339c3a1dd8a1fd8c785313890d29
+- [5] A. Seif, A. Hamed, A. Bahaaeldin, W. Kabiel, Mohamed Ahmed Abo El Azm. Transcription Factor 7-Like-2 (TCF7L2) rs7903146 (C/T) Polymorphism in Patients with Type 2 Diabetes Mellitus. n.d.. Citations: 13. https://www.semanticscholar.org/paper/a2e4601fa23f4b5c9fbbd37f18fdef8cdd1dd773
+- [7] Jin-Jin Wang, Jian-Feng Zhang, Lin-Lin Li, Yan Wang, Qian Wang, Y. Zhai et al.. Association of rs12255372 in the TCF7L2 gene with type 2 diabetes mellitus: a meta-analysis. n.d.. Citations: 36. https://www.semanticscholar.org/paper/bbb132495d95c7210244d60b9f66ec2008a14c8a
+- [8] Manu Verma, N. Loh, R. Sabaratnam, S. Vasan, A. V. van Dam, M. Todorčević et al.. TCF7L2 plays a complex role in human adipose progenitor biology, which might contribute to genetic susceptibility to type 2 diabetes.. n.d.. Citations: 17. https://www.semanticscholar.org/paper/7d225fd7a43f4a6454562959db32cebdb794cabc
+- [9] A. Migliorini, H. Lickert. Beyond association: A functional role for Tcf7l2 in β-cell development. n.d.. Citations: 16. https://www.semanticscholar.org/paper/3d30db073fed853edb4e5997f42b371e4dd2987d
+
+---

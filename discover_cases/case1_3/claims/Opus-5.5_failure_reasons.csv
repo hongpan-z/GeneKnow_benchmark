@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,SOX9 helps maintain astrocyte function in the adult brain.,"(Stolt et al., 2003)",Idk,overstated,The paper reports adult SOX9 expression but does not establish that SOX9 maintains astrocyte function.
+10,SOX9 levels did not fall with age in adult mouse and human brain tissue.,"(Sun et al., 2017)",Idk,overstated,"The paper examined aging-related SOX9 expression in mice, not human brain tissue."

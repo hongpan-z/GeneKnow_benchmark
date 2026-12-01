@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+27,"In a computational colorectal cancer regulatory network, KLF4 regulates JUN at the motif level.",[3],Idk,evidence_absent,The paper passage does not provide evidence for a KLF4–JUN motif.
+28,"In a computational colorectal cancer regulatory network, KLF4 regulates AKT1 at the motif level.",[3],Idk,evidence_absent,The paper passage does not provide evidence for a KLF4–AKT1 motif.
+29,"In a computational colorectal cancer regulatory network, KLF4 regulates EGFR at the motif level.",[3],Idk,evidence_absent,The paper passage does not provide evidence for a KLF4–EGFR motif.

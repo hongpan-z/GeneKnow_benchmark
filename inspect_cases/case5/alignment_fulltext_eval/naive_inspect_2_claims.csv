@@ -1,0 +1,12 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,MyoD1 is a myogenic regulatory factor.,Is MyoD1 a myogenic regulatory factor?,Yes,Yes,
+2,MyoD1 is essential for myogenic lineage progression in muscle cells.,Is MyoD1 essential for myogenic lineage progression in muscle cells?,Yes,Yes,
+3,MyoD1 functions as a transcription factor.,Does MyoD1 function as a transcription factor?,Yes,Yes,
+4,MyoD1 functions as a co-activator of several genes responsible for myocyte differentiation.,Does MyoD1 co-activate several genes responsible for myocyte differentiation?,Yes,Yes,
+5,"In TAFAZZIN-deficient (TAZ-KO) cells, β-catenin levels are unchanged.",Are β-catenin levels unchanged in TAFAZZIN-deficient (TAZ-KO) cells?,Yes,Idk,"Levels were not significantly different, but exact equality was not established."
+6,"In TAZ-KO cells, unchanged β-catenin levels indicate that noncanonical, β-catenin-independent Wnt signaling underlies dysfunctional MKX–MyoD1 regulation.",Do unchanged β-catenin levels in TAZ-KO cells indicate that noncanonical Wnt signaling underlies dysfunctional MKX–MyoD1 regulation?,Yes,Yes,
+7,"In TAZ-KO cells, decreased Wnt/β-catenin signaling is hypothesized to upregulate MKX.",Is decreased Wnt/β-catenin signaling hypothesized to upregulate MKX in TAZ-KO cells?,Yes,Yes,
+8,MKX inhibits MyoD1 transcription.,Does MKX inhibit MyoD1 transcription?,Yes,Yes,
+9,TAZ-KO cells with decreased MyoD1 levels exhibit myogenesis defects in response to myogenic stimuli.,Do TAZ-KO cells with decreased MyoD1 exhibit myogenesis defects in response to myogenic stimuli?,Yes,Yes,
+10,Loss of MyoD1 results in muscle regeneration defects in a Duchenne muscular dystrophy mouse model.,Does MyoD1 loss cause muscle regeneration defects in a Duchenne muscular dystrophy mouse model?,Yes,Yes,
+11,Decreased MyoD1 in TAFAZZIN-deficient myoblasts may serve as the mechanism underlying the development of skeletal myopathy in BTHS patients.,Could decreased MyoD1 in TAFAZZIN-deficient myoblasts underlie skeletal myopathy in BTHS patients?,Yes,Yes,

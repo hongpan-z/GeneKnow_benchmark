@@ -1,0 +1,11 @@
+## Synopsis
+
+PD-L1 (CD274) is both an immune-regulatory ligand and a context-dependent feature of NSCLC: PD-L1 binding to PD-1 dampens antitumor immunity, while expression varies by histology and has an inconsistent, limited standalone prognostic interpretation. [1] Preclinical work also implicates tumor-cell and exosomal PD-L1 in immune evasion and tumor phenotypes; experimentally altering its production or upstream regulators can change T-cell activity, EMT/vasculogenic mimicry, and response to PD-(L)1 blockade. [2, 3, 4, 5]
+
+## References
+
+- [1] Miyazawa T, Marushima H, Saji H, Kojima K, Hoshikawa M, Takagi M, Nakamura H (2019). [PD-L1 Expression in Non-Small-Cell Lung Cancer Including Various Adenocarcinoma Subtypes.](https://pubmed.ncbi.nlm.nih.gov/30282880/). Annals of thoracic and cardiovascular surgery : official journal of the Association of Thoracic and Cardiovascular Surgeons of Asia. https://doi.org/10.5761/atcs.oa.18-00163
+- [2] Wu B, Huang X, Shi X, Jiang M, Liu H, Zhao L (2024). [LAMTOR1 decreased exosomal PD-L1 to enhance immunotherapy efficacy in non-small cell lung cancer.](https://pubmed.ncbi.nlm.nih.gov/39223601/). Molecular cancer. https://doi.org/10.1186/s12943-024-02099-4
+- [3] Li W, Wu J, Jia Q, Shi Y, Li F, Zhang L, Shi F, Wang X, Wu S (2024). [PD-L1 knockdown suppresses vasculogenic mimicry of non-small cell lung cancer by modulating ZEB1-triggered EMT.](https://pubmed.ncbi.nlm.nih.gov/38783271/). BMC cancer. https://doi.org/10.1186/s12885-024-12390-8
+- [4] He X, Liu Y, Gao X, Tang F, Tian Y, Gong S, Shen J, Wang A, Sun L, Wei W, Weng L (2024). [N-terminal acetylation of transcription factor LIP induces immune therapy resistance via suppression of PD-L1 expression in non-small cell lung cancer.](https://pubmed.ncbi.nlm.nih.gov/39615895/). Journal for immunotherapy of cancer. https://doi.org/10.1136/jitc-2024-009905
+- [5] Feng X, Shi Y, Yuan F, Hu Y, Tang X, Zhang W, Gan J, Sun L, Cao L (2025). [CRTC1 enhances PD-L1-mediated tumor immunosuppression in non-small cell lung cancer via the Notch1/Akt signaling pathway.](https://pubmed.ncbi.nlm.nih.gov/40977688/). Frontiers in immunology. https://doi.org/10.3389/fimmu.2025.1658679

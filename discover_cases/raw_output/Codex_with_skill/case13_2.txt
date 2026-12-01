@@ -1,0 +1,18 @@
+# PD-L1 in non-small cell lung cancer
+
+## Synopsis
+
+Across these studies, tumor-associated PD-L1 contributes to NSCLC immune escape by limiting CD8+ T-cell responses; its abundance can be raised through distinct regulatory mechanisms, including circIGF2BP3–PKP3–OTUB1 signaling and B4GALT1-mediated glycosylation and transcriptional regulation in lung adenocarcinoma models. [1, 2] PD-L1 also has reported tumor-cell-intrinsic effects: interaction with ITGB1 was linked to NF-κB activation and chemotherapy resistance, while LAMTOR1-dependent lysosomal routing reduced exosomal PD-L1 release in NSCLC models. [3, 4] In preclinical EGFR-activated NSCLC models, PD-L1 inhibition enhanced antitumor immunity, and the benefit of combining it with ILT4 inhibition differed between wild-type and mutant EGFR settings. [5] This discovery review inspected five distinct accessible full-text studies (four NSCLC-wide and one focused on lung adenocarcinoma); mechanistic evidence is largely preclinical, and these results do not establish that every reported pathway is active across NSCLC subtypes or predict individual clinical response. An additional relevant candidate, PMID 28288138, was excluded after full-text retrieval failed (S3 access error and Europe PMC HTTP 500).
+
+## References
+
+[1] Liu Z, Wang T, She Y, Wu K, Gu S, Li L, Dong C, Chen C, Zhou Y (2021). [N 6 -methyladenosine-modified circIGF2BP3 inhibits CD8 + T-cell responses to facilitate tumor immune evasion by promoting the deubiquitination of PD-L1 in non-small cell lung cancer.](https://pubmed.ncbi.nlm.nih.gov/34416901/). Molecular cancer. https://doi.org/10.1186/s12943-021-01398-4
+
+[2] Cui Y, Li J, Zhang P, Yin D, Wang Z, Dai J, Wang W, Zhang E, Guo R (2023). [B4GALT1 promotes immune escape by regulating the expression of PD-L1 at multiple levels in lung adenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/37303063/). Journal of experimental & clinical cancer research : CR. https://doi.org/10.1186/s13046-023-02711-3
+
+[3] Li J, Xiao X, Ou Y, Cao L, Guo M, Qi C, Wang Z, Liu Y, Shuai Q, Wang H, Sun P, Shi Y, Yang G, Yang S (2023). [USP51/PD-L1/ITGB1-deployed juxtacrine interaction plays a cell-intrinsic role in promoting chemoresistant phenotypes in non-small cell lung cancer.](https://pubmed.ncbi.nlm.nih.gov/37386737/). Cancer communications (London, England). https://doi.org/10.1002/cac2.12460
+
+[4] Wu B, Huang X, Shi X, Jiang M, Liu H, Zhao L (2024). [LAMTOR1 decreased exosomal PD-L1 to enhance immunotherapy efficacy in non-small cell lung cancer.](https://pubmed.ncbi.nlm.nih.gov/39223601/). Molecular cancer. https://doi.org/10.1186/s12943-024-02099-4
+
+[5] Chen X, Gao A, Zhang F, Yang Z, Wang S, Fang Y, Li J, Wang J, Shi W, Wang L, Zheng Y, Sun Y (2021). [ILT4 inhibition prevents TAM- and dysfunctional T cell-mediated immunosuppression and enhances the efficacy of anti-PD-L1 therapy in NSCLC with EGFR activation.](https://pubmed.ncbi.nlm.nih.gov/33537094/). Theranostics. https://doi.org/10.7150/thno.52435
+

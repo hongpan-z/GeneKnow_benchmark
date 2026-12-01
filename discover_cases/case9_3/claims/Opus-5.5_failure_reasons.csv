@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,OLIG2 was first identified because OLIG2 is expressed in oligodendrocytes and the cells that give rise to oligodendrocytes in the central nervous system.,"(Lu et al., 2000);(Zhou et al., 2000)",No,wrong_fact,"The paper says OLIG2 was initially identified through a database screen, not because of its expression pattern."
+19,The only human evidence in these studies is that OLIG2 is present in maturing oligodendrocytes in multiple sclerosis lesions.,"(Wegener et al., 2015)",No,overstated,"The paper reports additional human findings in immature cells and differences by lesion activity, so the evidence was not limited to maturing oligodendrocytes."

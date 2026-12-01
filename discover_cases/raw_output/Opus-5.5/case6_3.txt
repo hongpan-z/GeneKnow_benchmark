@@ -1,0 +1,19 @@
+I'll check the key papers and their DOIs before writing.
+
+NEUROD1, first identified as NeuroD, is a basic helix-loop-helix transcription factor. It is expressed transiently in subsets of central and peripheral neurons around the time they terminally differentiate. When expressed ectopically in Xenopus embryos, it can turn presumptive epidermal cells into neurons, converting most of the embryonic ectoderm (Lee et al., 1995). In mice, the loss-of-function evidence matches. In NeuroD-null mice rescued from neonatal lethality, postnatally generated granule cells of the cerebellum and hippocampus fail to differentiate properly and die (Miyata et al., 1999). Inner ear sensory neurons also depend on NeuroD to survive during development, and mice lacking it are profoundly deaf (Kim et al., 2001). In adult neurogenesis, deleting Neurod1 from stem cells on induction left substantially fewer newborn neurons in the hippocampus and olfactory bulb. The authors concluded that Neurod1 is required cell-intrinsically for adult-born neurons to survive and mature (Gao et al., 2009). At the mechanistic level, NeuroD1 binds regulatory elements of neuronal genes that were silenced epigenetically during development, which is enough to convert heterochromatin to euchromatin and open up chromatin. The induced neuronal genes stay on through epigenetic memory even though NeuroD1 is expressed only transiently (Pataskar et al., 2016). One claim is contested: that NEUROD1 converts astrocytes into neurons in vivo. Using stringent lineage tracing, Wang et al. (2021) found that the labeled neurons could not be traced back to astrocytes and instead came from endogenous neurons.
+
+**References**
+
+Gao, Z., Ure, K., Ables, J. L., Lagace, D. C., Nave, K.-A., Goebbels, S., Eisch, A. J., & Hsieh, J. (2009). Neurod1 is essential for the survival and maturation of adult-born neurons. *Nature Neuroscience, 12*(9), 1090–1092. https://doi.org/10.1038/nn.2385
+
+Kim, W.-Y., Fritzsch, B., Serls, A., Bakel, L. A., Huang, E. J., Reichardt, L. F., Barth, D. S., & Lee, J. E. (2001). NeuroD-null mice are deaf due to a severe loss of the inner ear sensory neurons during development. *Development, 128*(3), 417–426. https://doi.org/10.1242/dev.128.3.417
+
+Lee, J. E., Hollenberg, S. M., Snider, L., Turner, D. L., Lipnick, N., & Weintraub, H. (1995). Conversion of *Xenopus* ectoderm into neurons by NeuroD, a basic helix-loop-helix protein. *Science, 268*(5212), 836–844. https://doi.org/10.1126/science.7754368
+
+Miyata, T., Maeda, T., & Lee, J. E. (1999). NeuroD is required for differentiation of the granule cells in the cerebellum and hippocampus. *Genes & Development, 13*(13), 1647–1652. https://doi.org/10.1101/gad.13.13.1647
+
+Pataskar, A., Jung, J., Smialowski, P., Noack, F., Calegari, F., Straub, T., & Tiwari, V. K. (2016). NeuroD1 reprograms chromatin and transcription factor landscapes to induce the neuronal program. *The EMBO Journal, 35*(1), 24–45. https://doi.org/10.15252/embj.201591206
+
+Wang, L.-L., Serrano, C., Zhong, X., Ma, S., Zou, Y., & Zhang, C.-L. (2021). Revisiting astrocyte to neuron conversion with lineage tracing in vivo. *Cell, 184*(21), 5465–5481.e16. https://doi.org/10.1016/j.cell.2021.09.005
+
+I checked each title, volume, page range and DOI against PubMed or the publisher's record. The claims come from the abstracts and the summaries of the papers' own findings, not from full-text figures. Most of the evidence is from mice and Xenopus. I didn't include direct evidence about human neurons, so the synopsis doesn't make claims about them.

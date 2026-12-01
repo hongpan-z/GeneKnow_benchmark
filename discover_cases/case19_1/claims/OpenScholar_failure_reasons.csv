@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,FOXR2 has been identified as an oncogene for medulloblastoma and CNS-PNET.,[1],Idk,overstated,The paper identifies FOXR2 as a medulloblastoma oncogene but only suggests a role in CNS-PNET.
+4,FOXR2 interaction with N-MYC increases C-MYC protein stability.,[2],Idk,overstated,The passage does not support the claimed link between N-MYC interaction and C-MYC protein stabilization.
+21,FOXR2 interaction with MYCN and other signaling pathways contributes to tumor progression in neuroblastoma.,[1];[2],Idk,evidence_absent,The cited passage does not establish the claimed contribution to neuroblastoma progression.
+22,The identification of CNS NB-FOXR2 and other distinct molecular entities of CNS tumors is essential for developing targeted therapies.,[4],Idk,overstated,The paper does not establish that identifying these entities is essential for developing targeted therapies.
+23,The identification of CNS NB-FOXR2 and other distinct molecular entities of CNS tumors is essential for improving patient outcomes.,[4],Idk,overstated,The paper does not establish that identifying these entities is essential for improving patient outcomes.
+25,A case series and systematic review of CNS NB-FOXR2 revealed imaging features suggesting high-grade malignancy and less aggressive behavior.,[3];[8],Idk,overstated,The paper does not link the imaging features to less aggressive behavior.

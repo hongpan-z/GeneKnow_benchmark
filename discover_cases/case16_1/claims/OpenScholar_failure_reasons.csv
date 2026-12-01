@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+20,ESR1 mutations play a critical role in the development of breast cancer.,[0],Idk,overstated,The paper concerns metastatic disease and does not establish a critical role in initial breast cancer development.
+21,ESR1 mutations play a critical role in the progression of breast cancer.,[0],Idk,overstated,The paper indicates effects on metastatic progression but does not establish that ESR1 mutations play a critical role.

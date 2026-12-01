@@ -1,0 +1,20 @@
+## Synopsis
+
+FOXP3 (forkhead box P3) is a transcription factor experimentally demonstrated to regulate the development and suppressive function of regulatory T cells (Tregs). In mice, Foxp3 deficiency impairs CD4⁺CD25⁺ Treg development and results in fatal autoimmune disease, which can be prevented by transferring functional Tregs into neonatal Foxp3-deficient mice (Fontenot et al., 2003).
+
+Retroviral introduction of Foxp3 into naïve murine T cells induces a phenotype resembling naturally occurring Tregs (Hori et al., 2003).
+
+Furthermore, experimentally induced Foxp3 expression confers suppressive activity on murine peripheral CD4⁺CD25⁻ T cells (Fontenot et al., 2003).
+
+Conditional deletion of Foxp3 in mature murine Tregs abolishes their suppressive activity in vivo, alters Foxp3-dependent gene expression, and enables the production of interleukin-2 and type 1 helper T-cell cytokines, demonstrating that continued Foxp3 expression is required to maintain their regulatory function (Williams & Rudensky, 2007).
+
+In human T cells, however, activation-induced FOXP3 expression can occur transiently in nonsuppressive CD4⁺ T cells, whereas sustained expression was observed in naturally occurring Tregs and activated T cells exhibiting suppressive activity (Wang et al., 2007).
+
+These human experiments demonstrate that endogenous FOXP3 expression alone is insufficient to establish suppressive activity or reliably identify functional Tregs (Wang et al., 2007).
+
+## References
+
+- Fontenot, J. D., Gavin, M. A., & Rudensky, A. Y. (2003). Foxp3 programs the development and function of CD4⁺CD25⁺ regulatory T cells. *Nature Immunology, 4*(4), 330–336. [https://doi.org/10.1038/ni904](https://doi.org/10.1038/ni904?utm_source=chatgpt.com)
+- Hori, S., Nomura, T., & Sakaguchi, S. (2003). Control of regulatory T cell development by the transcription factor Foxp3. *Science, 299*(5609), 1057–1061. [https://doi.org/10.1126/science.1079490](https://doi.org/10.1126/science.1079490?utm_source=chatgpt.com)
+- Wang, J., Ioan-Facsinay, A., van der Voort, E. I. H., Huizinga, T. W. J., & Toes, R. E. M. (2007). Transient expression of FOXP3 in human activated nonregulatory CD4⁺ T cells. *European Journal of Immunology, 37*(1), 129–138. [https://doi.org/10.1002/eji.200636435](https://doi.org/10.1002/eji.200636435?utm_source=chatgpt.com)
+- Williams, L. M., & Rudensky, A. Y. (2007). Maintenance of the Foxp3-dependent developmental program in mature regulatory T cells requires continued expression of Foxp3. *Nature Immunology, 8*(3), 277–284. [https://doi.org/10.1038/ni1437](https://doi.org/10.1038/ni1437?utm_source=chatgpt.com)

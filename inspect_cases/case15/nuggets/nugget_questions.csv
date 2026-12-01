@@ -1,0 +1,9 @@
+id,claim,question,claim_answer,category
+1,"FOXA1 acts as a pioneer factor that induces open chromatin, facilitating transcription factor binding.",Does FOXA1 promote chromatin opening in prostate cancer?,Yes,mechanism
+2,FOXA1 interacts with the androgen receptor and helps shape its signaling in prostate cancer.,Does FOXA1 regulate androgen receptor signaling in prostate cancer?,Yes,role
+3,"Different FOXA1 mutations have been reported to promote or inhibit androgen receptor signaling, depending on the mutation and model.",Can FOXA1 mutations either promote or inhibit androgen receptor signaling in prostate cancer?,Yes,mechanism
+4,Noncoding mutations affecting FOXA1 regulatory elements can alter its expression across prostate cancer stages.,Can noncoding mutations alter FOXA1 expression in prostate cancer?,Yes,mechanism
+5,FOXA1 has an androgen receptor-independent function that inhibits epithelial-to-mesenchymal transition in prostate cancer.,Does FOXA1 inhibit epithelial-to-mesenchymal transition independently of androgen receptor signaling in prostate cancer?,Yes,role
+6,LSD1-mediated protein demethylation is a post-translational mechanism that modulates FOXA1 activity in prostate cancer.,Can LSD1-mediated demethylation modulate FOXA1 activity in prostate cancer?,Yes,mechanism
+7,FOXA1 mutants can remodel accessible chromatin landscapes in prostate cancer.,Can FOXA1 mutants remodel chromatin accessibility in prostate cancer?,Yes,mechanism
+8,FOXA1 loss can promote neuroendocrine prostate cancer progression.,Does FOXA1 loss promote neuroendocrine prostate cancer progression?,Yes,outcome

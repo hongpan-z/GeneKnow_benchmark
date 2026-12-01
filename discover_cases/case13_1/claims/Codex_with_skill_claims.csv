@@ -1,0 +1,11 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PD-L1 (CD274) is an immune-regulatory ligand.,[1],Is PD-L1 (CD274) an immune-regulatory ligand?,Yes,Yes,
+2,PD-L1 (CD274) is a context-dependent feature of NSCLC.,[1],Is PD-L1 (CD274) a context-dependent feature of NSCLC?,Yes,Yes,
+3,PD-L1 binding to PD-1 dampens antitumor immunity.,[1],Does PD-L1 binding to PD-1 dampen antitumor immunity?,Yes,Yes,
+4,PD-L1 expression in NSCLC varies by histology.,[1],Does PD-L1 expression in NSCLC vary by histology?,Yes,Yes,
+5,"PD-L1 expression in NSCLC has an inconsistent, limited standalone prognostic interpretation.",[1],Is the standalone prognostic interpretation of PD-L1 expression in NSCLC limited and inconsistent?,Yes,Yes,
+6,Preclinical work implicates tumor-cell and exosomal PD-L1 in immune evasion.,[2];[3];[4];[5],Does preclinical work implicate tumor-cell and exosomal PD-L1 in immune evasion?,Yes,Yes,
+7,Preclinical work implicates tumor-cell and exosomal PD-L1 in tumor phenotypes.,[2];[3];[4];[5],Does preclinical work implicate tumor-cell and exosomal PD-L1 in tumor phenotypes?,Yes,Yes,
+8,Experimentally altering PD-L1 production or upstream regulators can change T-cell activity.,[2];[3];[4];[5],Can experimental alteration of PD-L1 production or upstream regulators change T-cell activity?,Yes,Yes,
+9,Experimentally altering PD-L1 production or upstream regulators can change EMT/vasculogenic mimicry.,[2];[3];[4];[5],Can experimental alteration of PD-L1 production or upstream regulators change EMT-related tumor phenotypes?,Yes,Yes,
+10,Experimentally altering PD-L1 production or upstream regulators can change response to PD-(L)1 blockade.,[2];[3];[4];[5],Can experimental alteration of PD-L1 production or upstream regulators change response to PD-(L)1 blockade?,Yes,Yes,

@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+11,ESR1 mutations may be associated with a higher rate of rising mutations over time.,[4],Idk,evidence_absent,The cited passage does not connect existing ESR1 mutations with a higher rate of mutations rising over time.
+24,"ESR1 mutations have been associated with changes in the expression of genes involved in the cell cycle, including SNAI2 and FYN.",[6],Idk,evidence_absent,The cited passage does not associate ESR1 mutations with expression changes in SNAI2 or FYN.
+27,ESR1 mutations have been shown to be predictive of treatment outcome in patients receiving adjuvant tamoxifen mono-therapy.,[4],Idk,evidence_absent,The cited passage does not address treatment outcomes with adjuvant tamoxifen monotherapy.
+28,The presence of ESR1 mutations has been correlated with a higher rate of rising bESR1mut detection.,[4],Idk,evidence_absent,The cited passage does not report a correlation between ESR1 mutations and rising bESR1mut detection.
+33,Detection of ESR1 mutations in tumor tissue biopsy samples is a crucial step in guiding treatment with novel oral selective estrogen receptor degraders (SERDs) like camizestrant or elacestrant.,[2],No,overstated,"The paper favors ctDNA testing; tissue biopsy is an alternative, not the crucial approach claimed."

@@ -1,0 +1,9 @@
+## Synopsis
+
+Human genetic studies identify the TCF7L2 locus as a strong and repeatedly replicated susceptibility locus for type 2 diabetes. [1] The rs7903146 risk allele is associated with increased type 2 diabetes susceptibility across populations, including Chinese cohorts, although effect estimates and population patterns vary. [2, 3] TCF7L2 encodes a transcription factor in the Wnt signaling pathway, but how TCF7L2 exerts its effect on type 2 diabetes remains poorly understood. [1]
+
+## References
+
+- [1] Del Bosque-Plata L, Martínez-Martínez E, Espinoza-Camacho MÁ, Gragnoli C (2021). [The Role of TCF7L2 in Type 2 Diabetes.](https://pubmed.ncbi.nlm.nih.gov/34016596/). Diabetes. https://doi.org/10.2337/db20-0573
+- [2] Ding W, Xu L, Zhang L, Han Z, Jiang Q, Wang Z, Jin S (2018). [Meta-analysis of association between TCF7L2 polymorphism rs7903146 and type 2 diabetes mellitus.](https://pubmed.ncbi.nlm.nih.gov/29514658/). BMC medical genetics. https://doi.org/10.1186/s12881-018-0553-5
+- [3] Wang J, Hu F, Feng T, Zhao J, Yin L, Li L, Wang Y, Wang Q, Hu D (2013). [Meta-analysis of associations between TCF7L2 polymorphisms and risk of type 2 diabetes mellitus in the Chinese population.](https://pubmed.ncbi.nlm.nih.gov/23311683/). BMC medical genetics. https://doi.org/10.1186/1471-2350-14-8

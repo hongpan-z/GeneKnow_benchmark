@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+9,SOX9 expression is upregulated in reactive astrocytes in response to spinal cord injury (SCI) and other pathological conditions.,[3],Idk,overstated,The paper supports an increase after spinal cord injury but does not specify reactive astrocytes or other pathological conditions.
+10,"SOX9 regulates the expression of genes involved in astrocytic differentiation, including the neurotrophic factor NF-α1.",[6],Idk,evidence_absent,The passage does not provide evidence that SOX9 regulates NF-α1.
+16,Astrocyte dysfunction is associated with nearly every form of neurological disease.,[3],Idk,overstated,"The passage links astrocyte dysfunction to many diseases, not nearly every neurological disease."
+31,Astrocyte contribution to the development of an altered neural matrix disrupts neuronal signaling.,[5],Idk,overstated,"The passage presents disruption as a possibility, not an established outcome."
+32,Astrocyte contribution to the development of an altered neural matrix exacerbates the dopamine–glutamate imbalance.,[5],Idk,overstated,"The passage presents exacerbation as a possibility, not an established outcome."

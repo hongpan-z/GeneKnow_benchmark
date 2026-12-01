@@ -120,7 +120,7 @@ Input format:
     return questions
 
 
-def generate_questions(claims_file: str, model: str = "gpt-5-mini", tracker=None) -> None:
+def generate_questions(claims_file: str, model: str = "gpt-6-luna", tracker=None) -> None:
     """
     Process claims file: generate questions and add claim_answer column.
 
@@ -197,7 +197,7 @@ def generate_questions(claims_file: str, model: str = "gpt-5-mini", tracker=None
     if empty_indices:
         empty_ids = [str(df.iloc[i]['id']) for i in empty_indices]
         print(
-            f"\n⚠️  Warning: {len(empty_ids)} claim(s) did not generate a question:")
+            f"\nWarning: {len(empty_ids)} claim(s) did not generate a question:")
         print(f"   Claim IDs: {', '.join(empty_ids)}")
 
 
@@ -211,8 +211,8 @@ def main():
     )
     parser.add_argument(
         "--model",
-        default="gpt-5-mini",
-        help="LLM model to use for question generation (default: gpt-5-mini)"
+        default="gpt-6-luna",
+        help="LLM model to use for question generation (default: gpt-6-luna)"
     )
 
     args = parser.parse_args()

@@ -1,0 +1,10 @@
+id,claim,question,claim_answer,category
+1,The review identifies FOXP3 as a lineage-determining transcription factor for regulatory T cells.,Is FOXP3 a lineage-determining transcription factor for regulatory T cells?,Yes,role
+2,FOXP3 forms a complex with transcription factors and enzymatic subunits that dynamically regulates Treg function.,Does FOXP3 regulate regulatory T cell function within a molecular complex?,Yes,mechanism
+3,The review describes tumour-associated Treg immunosuppression as suppressing anti-tumour responses and potentially facilitating immune escape.,Do FOXP3-positive regulatory T cells suppress anti-tumour immunity?,Yes,outcome
+4,FOXP3-positive Tregs have essential roles in maintaining immune homeostasis in healthy people.,Do FOXP3-positive regulatory T cells help maintain immune homeostasis?,Yes,role
+5,The review reports an association between FOXP3-positive Treg levels and metastasis across human cancers.,Are FOXP3-positive regulatory T cell levels associated with cancer metastasis?,Yes,outcome
+6,The review proposes that tumour-derived factors may modulate the immunosuppressive function of FOXP3-positive Tregs.,Can tumour-derived factors modulate FOXP3-positive regulatory T cell immunosuppressive function?,Yes,mechanism
+7,Expansion of FOXP3-low non-suppressive pro-inflammatory Tregs in colorectal cancer is associated with better patient survival.,"In colorectal cancer, is expansion of FOXP3-low non-suppressive Tregs associated with better survival?",Yes,outcome
+8,"Hypoxia-induced CCL28 recruits intratumoural FOXP3+ Tregs, which upregulate VEGFA to directly promote angiogenesis in ovarian and breast cancer.",Does hypoxia-induced CCL28 recruit FOXP3+ Tregs that promote angiogenesis in ovarian and breast cancer?,Yes,mechanism
+9,Antiangiogenic therapy blocking VEGFR is associated with a reduction of tumour-infiltrating FOXP3+ Treg cells.,Does VEGFR blockade reduce tumour-infiltrating FOXP3+ Tregs?,Yes,outcome

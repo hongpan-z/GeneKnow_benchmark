@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,High FOXA1 expression in primary prostate tumors is directly associated with higher Gleason scores.,"(Dong et al., 2022)",Idk,ambiguous_or_inconclusive,The paper reports an association but does not specify whether it is positive or negative.
+7,High FOXA1 expression in primary prostate tumors is directly associated with progression to metastatic disease.,"(Dong et al., 2022)",Idk,evidence_absent,The passage does not link primary-tumor FOXA1 expression to progression to metastatic disease.
+10,Activating missense mutations in the FOXA1 Wing2 domain are significantly enriched in metastatic prostate cancers.,"(Parolia et al., 2019);(Teng et al., 2020)",Idk,evidence_absent,The paper does not report Wing2-specific enrichment in metastatic cancers.
+12,"Activating missense mutations in the FOXA1 Wing2 domain and FOXA1 C-terminal truncating frameshifts enable dominant, rapid chromatin opening.","(Parolia et al., 2019);(Teng et al., 2020)",Idk,overstated,"The passage describes increased mobility and dominant binding, not dominant, rapid chromatin opening."

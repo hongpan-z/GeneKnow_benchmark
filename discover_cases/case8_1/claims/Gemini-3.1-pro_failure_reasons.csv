@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,"RUNX2 is a direct, primary transcriptional activator of osteoblast differentiation.","(Ducy et al., 1997)",Idk,overstated,The paper identifies RUNX2 as a regulator but does not establish it as a primary activator.
+3,RUNX2 initiates cellular maturation.,"(Kawane et al., 2018)",Idk,evidence_absent,"The cited paper addresses progenitor proliferation, not RUNX2 initiating cellular maturation."

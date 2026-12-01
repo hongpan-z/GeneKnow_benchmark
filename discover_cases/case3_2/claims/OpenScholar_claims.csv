@@ -1,0 +1,26 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PAX5 is a transcription factor.,[0],Is PAX5 a transcription factor?,Yes,Yes,
+2,"PAX5 is crucial for B cell development, commitment, and differentiation.",[0],"Is PAX5 crucial for B cell development, commitment, and differentiation?",Yes,Yes,
+3,PAX5 is a key regulator of B cell-specific gene expression.,[0],Is PAX5 a key regulator of B cell-specific gene expression?,Yes,Yes,
+4,PAX5 promotes commitment to the B cell lineage.,[0],Does PAX5 promote commitment to the B cell lineage?,Yes,Yes,
+5,PAX5 represses alternate lineage programs.,[0],Does PAX5 repress alternate lineage programs?,Yes,Yes,
+6,PAX5 function is regulated by acetylation and deacetylation.,[0],Is PAX5 function regulated by acetylation and deacetylation?,Yes,Yes,
+7,SIRT7-mediated deacetylation at K198 promotes Pax5 protein stability.,[0],Does SIRT7-mediated deacetylation at K198 promote Pax5 protein stability?,Yes,Yes,
+8,SIRT7-mediated deacetylation at K198 promotes Pax5 transcriptional activity.,[0],Does SIRT7-mediated deacetylation at K198 promote Pax5 transcriptional activity?,Yes,Yes,
+9,PAX5 is involved in B cell-specific glucose metabolism.,[2],Is PAX5 involved in B cell-specific glucose metabolism?,Yes,Yes,
+10,PAX5 regulates the pentose phosphate pathway in B cells.,[2],Does PAX5 regulate the pentose phosphate pathway in B cells?,Yes,Yes,
+11,PAX5 regulates glycolysis in B cells.,[2],Does PAX5 regulate glycolysis in B cells?,Yes,Idk,"PAX5 skews glucose utilization toward glycolysis, but direct regulation of glycolysis is not established."
+12,"In B cell acute lymphoblastic leukemia (B-ALL), PAX5 expression correlates with good prognosis.",[0],Does PAX5 expression correlate with good prognosis in B-ALL?,Yes,Idk,"The passage links SIRT7 expression, not PAX5 expression, to good prognosis."
+13,"PAX5 promotes the expression of certain genes, such as MCOLN2.",[3],Does PAX5 promote the expression of genes such as MCOLN2?,Yes,Yes,
+14,MCOLN2 is a protein involved in the immune system.,[3],Is MCOLN2 a protein involved in the immune system?,Yes,Idk,"MCOLN2 encodes TRPML2, whose immune system involvement remains possible but unconfirmed."
+15,The C-terminal domain of PAX5 is essential for controlling B cell commitment and development.,[5],Is the C-terminal domain of PAX5 essential for controlling B cell commitment and development?,Yes,Yes,
+16,Aryl hydrocarbon receptor (AHR) activation suppresses EBF1.,[6],Does AHR activation suppress EBF1?,Yes,Yes,
+17,Aryl hydrocarbon receptor (AHR) activation suppresses PAX5.,[6],Does AHR activation suppress PAX5?,Yes,Yes,
+18,Aryl hydrocarbon receptor (AHR) activation impairs human B lymphopoiesis.,[6],Does AHR activation impair human B lymphopoiesis?,Yes,Yes,
+19,The miR-155–PU.1 axis acts on Pax5 to enable efficient terminal B cell differentiation.,[7],Does the miR-155–PU.1 axis act on Pax5 to enable efficient terminal B cell differentiation?,Yes,Yes,
+20,Alternative splicing of PAX5 generates different isoforms.,[8],Does alternative splicing of PAX5 generate different isoforms?,Yes,Yes,
+21,PAX5 isoforms have distinct functions in B cells.,[8],Do PAX5 isoforms have distinct functions in B cells?,Yes,Idk,The functions of specific PAX5 isoforms remain unknown.
+22,PAX5 isoforms have distinct expression patterns in B cells.,[8],Do PAX5 isoforms have distinct expression patterns in B cells?,Yes,Yes,
+23,"PAX5 isoforms could be used as biomarkers for malignancy, infectious disease, and disease resistance.",[8],"Could PAX5 isoforms be used as biomarkers for malignancy, infectious disease, and disease resistance?",Yes,Yes,
+24,"PAX5, EBF1, and MYC are essential transcription factors regulating B cell development.",[9],"Are PAX5, EBF1, and MYC essential transcription factors regulating B cell development?",Yes,Yes,
+25,"PAX5, EBF1, and MYC are associated with hematologic neoplasms.",[9],"Are PAX5, EBF1, and MYC associated with hematologic neoplasms?",Yes,Yes,

@@ -1,0 +1,18 @@
+## Synopsis
+
+RUNX2 (runt-related transcription factor 2), historically termed CBFA1 or OSF2, regulates osteoblast differentiation, gene expression, and bone formation. Targeted disruption of *Runx2* in mice prevented osteoblast maturation and resulted in a complete absence of skeletal ossification, demonstrating its essential role in osteoblast development (Komori et al., 1997).
+
+RUNX2 binds the osteoblast-specific regulatory element OSE2 within the osteocalcin promoter, regulates multiple osteoblast-associated genes, and induces osteoblast-specific gene expression when experimentally introduced into nonosteoblastic cells (Ducy et al., 1997).
+
+However, sustained RUNX2 overexpression in osteoblasts of transgenic mice inhibited terminal differentiation, reduced bone matrix production and mineralization, and caused osteopenia and multiple skeletal fractures. These mice exhibited an accumulation of immature, osteopontin-expressing osteoblasts and reduced numbers of mature, osteocalcin-expressing osteoblasts and osteocytes (Liu et al., 2001).
+
+Conditional inactivation of RUNX2 in committed osteoblasts did not detectably impair embryonic skeletal development but reduced cortical and trabecular bone volumes by approximately 50% in four-week-old mice and decreased bone mineralization (Adhami et al., 2014).
+
+These experiments demonstrate that RUNX2 promotes osteoblast differentiation and postnatal bone formation, whereas its experimentally sustained overexpression inhibits late-stage osteoblast maturation (Komori et al., 1997; Liu et al., 2001; Adhami et al., 2014).
+
+## References
+
+- Adhami, M. D., Rashid, H., Chen, H., & Javed, A. (2014). Runx2 activity in committed osteoblasts is not essential for embryonic skeletogenesis. *Connective Tissue Research, 55*(Suppl. 1), 102–106. [https://doi.org/10.3109/03008207.2014.923873](https://doi.org/10.3109/03008207.2014.923873?utm_source=chatgpt.com)
+- Ducy, P., Zhang, R., Geoffroy, V., Ridall, A. L., & Karsenty, G. (1997). Osf2/Cbfa1: A transcriptional activator of osteoblast differentiation. *Cell, 89*(5), 747–754. [https://doi.org/10.1016/S0092-8674(00)80257-3](https://doi.org/10.1016/S0092-8674\(00\)80257-3?utm_source=chatgpt.com)
+- Komori, T., Yagi, H., Nomura, S., Yamaguchi, A., Sasaki, K., Deguchi, K., Shimizu, Y., Bronson, R. T., Gao, Y. H., Inada, M., Sato, M., Okamoto, R., Kitamura, Y., Yoshiki, S., & Kishimoto, T. (1997). Targeted disruption of Cbfa1 results in a complete lack of bone formation owing to maturational arrest of osteoblasts. *Cell, 89*(5), 755–764. [https://doi.org/10.1016/S0092-8674(00)80258-5](https://doi.org/10.1016/S0092-8674\(00\)80258-5?utm_source=chatgpt.com)
+- Liu, W., Toyosawa, S., Furuichi, T., Kanatani, N., Yoshida, C., Liu, Y., Himeno, M., Narai, S., Yamaguchi, A., & Komori, T. (2001). Overexpression of Cbfa1 in osteoblasts inhibits osteoblast maturation and causes osteopenia with multiple fractures. *Journal of Cell Biology, 155*(1), 157–166. [https://doi.org/10.1083/jcb.200105052](https://doi.org/10.1083/jcb.200105052?utm_source=chatgpt.com)

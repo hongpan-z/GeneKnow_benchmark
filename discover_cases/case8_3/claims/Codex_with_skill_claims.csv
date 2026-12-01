@@ -1,0 +1,10 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,RUNX2 is a central transcriptional regulator of osteoblast lineage commitment.,[1];[2],Is RUNX2 a central transcriptional regulator of osteoblast lineage commitment?,Yes,Yes,
+2,RUNX2 is a central transcriptional regulator of osteoblast differentiation.,[1];[2],Is RUNX2 a central transcriptional regulator of osteoblast differentiation?,Yes,Yes,
+3,"RUNX2 supports functions of mature osteoblasts, including expression of bone matrix genes.",[1];[2],"Does RUNX2 support mature osteoblast functions, including expression of bone matrix genes?",Yes,Yes,
+4,Loss of RUNX2 function is associated with impaired skeletal development.,[3];[4],Is loss of RUNX2 function associated with impaired skeletal development?,Yes,Yes,
+5,Experimental systems connect RUNX2-linked transcriptional mechanisms to osteoblast differentiation.,[3];[4],Do experimental systems connect RUNX2-linked transcriptional mechanisms to osteoblast differentiation?,Yes,Yes,
+6,The effects associated with loss of RUNX2 function and RUNX2-linked transcriptional mechanisms depend on the cellular and physiological context.,[3];[4],Do the effects of RUNX2 loss and RUNX2-linked transcriptional mechanisms depend on cellular and physiological context?,Yes,Yes,
+7,RUNX2 produced by multiple myeloma cells can indirectly suppress osteoblast activity.,[5],Can RUNX2 produced by multiple myeloma cells indirectly suppress osteoblast activity?,Yes,Yes,
+8,RUNX2 produced by multiple myeloma cells can indirectly increase osteoclast activity.,[5],Can RUNX2 produced by multiple myeloma cells indirectly increase osteoclast activity?,Yes,Yes,
+9,The indirect suppression of osteoblast activity and increase in osteoclast activity by RUNX2 produced by multiple myeloma cells contribute to bone loss.,[5],Do these indirect effects of multiple-myeloma-cell RUNX2 contribute to bone loss?,Yes,Yes,

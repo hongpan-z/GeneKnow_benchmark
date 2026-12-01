@@ -1,0 +1,15 @@
+As relevant to the concepts in the Gene-context relationship file, the transcription factor TCF7L2 influences the risk and pathophysiology of type 2 diabetes through several distinct tissue-specific mechanisms. In the pancreas, common variants in the *TCF7L2* gene—and the resulting enhanced expression of the gene in human islets—reduce glucose-stimulated insulin secretion, leading directly to impaired beta-cell function (Lyssenko et al., 2007). Specifically, risk-conferring genotypes such as rs7903146 lower the sensitivity of beta cells to incretin hormones rather than reducing the actual secretion levels of GLP-1 or GIP (Villareal et al., 2009). Furthermore, temporal studies indicate that abnormalities in alpha-cell function, namely the defective suppression of glucagon secretion by glucose, are strongly associated with this variant and may actually emerge prior to beta-cell dysfunction (Zeini et al., 2024). Beyond pancreatic islets, TCF7L2 operates as a critical Wnt pathway effector that regulates adipocyte development and function, directly contributing to altered glucose metabolism and insulin resistance in peripheral tissues (Chen et al., 2018).
+
+**References**
+
+Chen, X., Ayala, I., Shannon, C., et al. (2018). The diabetes gene and Wnt pathway effector TCF7L2 regulates adipocyte development and function. *Diabetes*, *67*(4), 554–568. [https://doi.org/10.2337/db17-0318](https://doi.org/10.2337/db17-0318)
+Cited by: 177
+
+Lyssenko, V., Lupi, R., Marchetti, P., et al. (2007). Mechanisms by which common variants in the TCF7L2 gene increase risk of type 2 diabetes. *Journal of Clinical Investigation*, *117*(8), 2155–2163. [https://doi.org/10.1172/jci30706](https://doi.org/10.1172/jci30706)
+Cited by: 1186
+
+Villareal, D. T., Robertson, H., Bell, G. I., et al. (2009). TCF7L2 variant rs7903146 affects the risk of type 2 diabetes by modulating incretin action. *Diabetes*, *59*(2), 479–485. [https://doi.org/10.2337/db09-1169](https://doi.org/10.2337/db09-1169)
+Cited by: 218
+
+Zeini, M., Laurenti, M. C., Egan, A. M., et al. (2024). The longitudinal effect of diabetes-associated variation in TCF7L2 on islet function in humans. *Diabetes*, *73*(9), 1440–1446. [https://doi.org/10.2337/db24-0192](https://doi.org/10.2337/db24-0192)
+Cited by: 10

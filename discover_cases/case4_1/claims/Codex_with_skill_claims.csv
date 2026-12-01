@@ -1,0 +1,15 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,FOXP3 is a defining transcription factor for regulatory T cells (Tregs).,[1];[2],Is FOXP3 a defining transcription factor for regulatory T cells?,Yes,Yes,
+2,FOXP3 loss-of-function disrupts Treg development.,[1];[2],Does FOXP3 loss-of-function disrupt Treg development?,Yes,Yes,
+3,FOXP3 loss-of-function disrupts Treg suppressive activity.,[1];[2],Does FOXP3 loss-of-function disrupt Treg suppressive activity?,Yes,Yes,
+4,Experimental FOXP3 restoration can rescue function in a tested FOXP3-deficient mouse Treg system.,[1];[2],Can experimental FOXP3 restoration rescue function in a tested FOXP3-deficient mouse Treg system?,Yes,Idk,"Rnf20 knockout rescued Foxp3 expression, but the passage does not report functional rescue."
+5,FOXP3 dependence in mature Tregs is context-sensitive.,[1],Is FOXP3 dependence in mature Tregs context-sensitive?,Yes,Yes,
+6,Short-term FOXP3 depletion in steady-state adult mice left substantial mature Treg suppression.,[1],Did short-term FOXP3 depletion in steady-state adult mice leave substantial mature Treg suppression?,Yes,Yes,
+7,Inflammatory Tregs were acutely dependent on FOXP3 for maintenance.,[1],Were inflammatory Tregs acutely dependent on FOXP3 for maintenance?,Yes,Yes,
+8,FOXP3 shapes gene expression as an activation-dependent regulator in mature Tregs.,[1],Does FOXP3 shape gene expression as an activation-dependent regulator in mature Tregs?,Yes,Yes,
+9,FOXP3-positive induced Tregs can arise through context-specific signaling that increases FOXP3 transcription.,[3];[4],Can context-specific signaling increase FOXP3 transcription and generate FOXP3-positive induced Tregs?,Yes,Yes,
+10,"In tumor-associated and human Treg systems, FOXP3-associated transcription supports suppressive programs, including through a reported interaction with Ku70.",[3];[4],"Does FOXP3-associated transcription support suppressive programs in tumor-associated and human Treg systems, including through a reported interaction with Ku70?",Yes,Yes,
+11,The evidence reviewed comprised six relevant full-text studies.,,Did the evidence reviewed comprise six relevant full-text studies?,Yes,,
+12,The six relevant full-text studies reviewed consisted mostly of mouse experiments with selected human ex vivo or observational data.,,Did the six relevant full-text studies reviewed consist mostly of mouse experiments with selected human ex vivo or observational data?,Yes,,
+13,"FOXP3 effects vary by developmental stage, tissue, inflammatory setting, and induced versus naturally occurring Treg model.",,"Do FOXP3 effects vary by developmental stage, tissue, inflammatory setting, and induced versus naturally occurring Treg model?",Yes,,
+14,Acute FOXP3 depletion findings do not negate severe phenotypes from developmental or constitutive FOXP3 deficiency.,,Do acute FOXP3 depletion findings leave intact the evidence of severe phenotypes from developmental or constitutive FOXP3 deficiency?,Yes,,

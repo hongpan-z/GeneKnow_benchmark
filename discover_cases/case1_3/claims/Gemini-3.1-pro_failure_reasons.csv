@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,The transcription factor SOX9 is fundamentally linked to the functional maturation of astrocytes.,"(Stolt et al., 2003)",Idk,overstated,"The paper addresses glial fate choice, but does not establish SOX9's role in astrocyte functional maturation."
+6,"During central nervous system development, SOX9 represses neuronal differentiation traits.","(Stolt et al., 2003)",Idk,overstated,"Neuronal-trait repression was shown in tissue culture, not during CNS development."
+8,"In the adult brain, SOX9 maintains astrocytic identity outside of neurogenic regions.","(Sun et al., 2017)",Idk,overstated,"The paper identifies SOX9 as an astrocyte marker, but does not establish that it maintains astrocytic identity."

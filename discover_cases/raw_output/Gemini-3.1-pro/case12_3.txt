@@ -1,0 +1,16 @@
+Programmed Cell Death 1 (PD-1) is a critical co-inhibitory receptor that normally restrains immune system hyperactivation and maintains self-tolerance by suppressing T-cell activity. In malignant melanoma, tumor cells frequently exploit this checkpoint by overexpressing PD-L1, which binds to PD-1 and induces negative regulation of T cells, allowing the cancer to evade immune surveillance. Mechanistically, PD-1 activation inhibits the T-cell receptor (TCR) signalosome by suppressing PI3K and ZAP70 activities, ultimately altering T-cell metabolism and impairing clonal expansion. Further contributing to this immune evasion, advanced melanoma is associated with the intracellular accumulation of PD-1 molecules within circulating T lymphocytes. Targeted immunotherapy using anti-PD-1 monoclonal antibodies disrupts this interaction, counteracting T-cell exhaustion and revitalizing the immune response against melanoma cells. However, the efficacy of this blockade can be limited by primary or secondary resistance; melanomas often adapt to immune pressure through mechanisms such as alterations in the interferon-gamma (IFN-γ) signaling pathway or the formation of an immunosuppressive tumor microenvironment. For additional data regarding these specific genetic interactions and tumor dynamics, refer to the "Gene-context relationship" file.
+
+**References**
+
+1. Liu, R., Li, H.-F., & Li, S. (2024). PD-1-mediated inhibition of T cell activation: Mechanisms and strategies for cancer combination immunotherapy. *Cell Insight*, *3*(1), 100146. [https://doi.org/10.1016/j.cellin.2024.100146](https://doi.org/10.1016/j.cellin.2024.100146)
+Cited by: 111
+2. Zielińska, M. K., Ciążyńska, M., Sulejczak, D., Rutkowski, P., & Czarnecka, A. M. (2025). Mechanisms of Resistance to Anti-PD-1 Immunotherapy in Melanoma and Strategies to Overcome It. *Biomolecules*, *15*(2), 269. [https://doi.org/10.3390/biom15020269](https://doi.org/10.3390/biom15020269)
+Cited by: 39
+3. Scherrer, E., Rau, R., Lorenzi, M., Shui, I., Townson, S., & Larkin, J. (2021). Systematic literature Review for the Association of Biomarkers with Efficacy of Anti-PD-1 Inhibitors in Advanced Melanoma. *Future Oncology*, *17*(21), 2683–2692. [https://doi.org/10.2217/fon-2021-0154](https://doi.org/10.2217/fon-2021-0154)
+Cited by: 4
+4. Arasanz, H., Gato-Cañas, M., Zuazo, M., Ibañez-Vea, M., Breckpot, K., Kochan, G., & Escors, D. (2017). PD1 signal transduction pathways in T cells. *Oncotarget*, *8*(31), 51936–51945. [https://doi.org/10.18632/oncotarget.17232](https://doi.org/10.18632/oncotarget.17232)
+Cited by: 391
+5. Takahashi, R., Sato, Y., Kimishima, M., Shiohara, T., & Ohyama, M. (2020). Intracellular accumulation of PD-1 molecules in circulating T lymphocytes in advanced malignant melanoma: an implication for immune evasion mechanism. *International Journal of Clinical Oncology*, *25*(10), 1861–1869. [https://doi.org/10.1007/s10147-020-01732-8](https://doi.org/10.1007/s10147-020-01732-8)
+Cited by: 7
+6. Wang, T., Ma, W., Zou, Z., Zhong, J., Lin, X., Liu, W., Sun, W., Hu, T., Xu, Y., & Chen, Y. (2024). PD‐1 blockade treatment in melanoma: Mechanism of response and tumor‐intrinsic resistance. *Cancer Science*, *116*(2), 329–337. [https://doi.org/10.1111/cas.16398](https://doi.org/10.1111/cas.16398)
+Cited by: 12

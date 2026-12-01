@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,"In Danish and US cohorts, people carrying one copy of the at-risk TCF7L2 allele had a relative risk of 1.45 for T2D.","(Grant et al., 2006)",Idk,overstated,"The 1.45 estimate combines Danish, US, and Icelandic cohorts, not just Danish and US cohorts."
+4,"In Danish and US cohorts, people carrying two copies of the at-risk TCF7L2 allele had a relative risk of 2.41 for T2D.","(Grant et al., 2006)",Idk,overstated,"The 2.41 estimate combines Danish, US, and Icelandic cohorts, not just Danish and US cohorts."
+17,TCF-4 is the former name of TCF7L2.,"(Yi et al., 2005)",Idk,evidence_absent,The cited passage does not mention TCF7L2 or state that TCF-4 was its former name.

@@ -1,0 +1,12 @@
+The *ESR1* gene, which encodes estrogen receptor alpha (ERα), plays a critical role in the progression and treatment resistance of estrogen receptor-positive breast cancer. While *ESR1* mutations are exceptionally rare in early-stage, treatment-naïve primary tumors, their presence at diagnosis is significantly associated with subsequent resistance to standard endocrine therapy and poor relapse-free survival. The acquisition of these somatic mutations is a major driver of therapeutic resistance during tumor progression, with mutations frequently clustering in the ligand-binding domain of the receptor. Functionally, these genetic alterations stabilize an active, agonist conformation of the receptor, which enables constitutive, ligand-independent (estrogen-independent) transcriptional activity. As a result, mutant ERα continuously drives the transcription of canonical estrogen-responsive genes even in the absence of estrogen. Furthermore, mutant *ESR1* alters broader cellular transcriptional networks by upregulating hallmark cancer pathways, which fosters a more aggressive and metastatic tumor phenotype. Ultimately, this constitutive receptor activation directly circumvents estrogen-deprivation therapies, such as aromatase inhibitors, firmly establishing *ESR1* mutations as a primary mechanism of acquired endocrine resistance in metastatic breast cancer.
+
+**References**
+
+Dustin, D., Gu, G., & Fuqua, S. A. W. (2019). *ESR1* mutations in breast cancer. *Cancer*, *125*(21), 3714–3728. [https://doi.org/10.1002/cncr.32345](https://doi.org/10.1002/cncr.32345)
+Cited by: 411
+
+Dahlgren, M., George, A. M., Brueffer, C., Gladchuk, S., Chen, Y., Vallon-Christersson, J., Hegardt, C., Häkkinen, J., Rydén, L., Malmberg, M., Larsson, C., Gruvberger-Saal, S. K., Ehinger, A., Loman, N., Borg, Å., & Saal, L. H. (2021). Preexisting Somatic Mutations of Estrogen Receptor Alpha (*ESR1*) in Early-Stage Primary Breast Cancer. *JNCI Cancer Spectrum*, *5*(2). [https://doi.org/10.1093/jncics/pkab028](https://doi.org/10.1093/jncics/pkab028)
+Cited by: 38
+
+Oesterreich, S., & Davidson, N. E. (2013). The search for ESR1 mutations in breast cancer. *Nature Genetics*, *45*(12), 1415–1416. [https://doi.org/10.1038/ng.2831](https://doi.org/10.1038/ng.2831)
+Cited by: 109

@@ -1,0 +1,15 @@
+### **Synopsis**
+
+PAX5 (paired box protein 5) is a transcription factor experimentally demonstrated to regulate B-cell lineage commitment, differentiation, and maintenance of cellular identity in mice. Pax5-deficient pro-B cells exhibit developmental arrest and fail to differentiate further along the B-cell lineage unless Pax5 expression is restored through retroviral transduction (Nutt et al., 1999). These deficient cells retain the capacity to differentiate into macrophages, osteoclasts, dendritic cells, granulocytes, and natural killer cells under appropriate culture conditions (Nutt et al., 1999). Conditional inactivation of Pax5 in previously committed pro-B cells restores their alternative lineage differentiation potential, demonstrating that continuous Pax5 expression is required to maintain early B-cell commitment (Mikkola et al., 2002). Genome-wide analyses demonstrated that Pax5 activates B-cell-specific genes and represses lineage-inappropriate genes, regulating distinct transcriptional programs in pro-B and mature B cells (Revilla-I-Domingo et al., 2012). Furthermore, conditional deletion of Pax5 in mature B cells induces their dedifferentiation into uncommitted hematopoietic progenitors capable of generating functional T cells in vivo (Cobaleda et al., 2007). The resulting T cells retain immunoglobulin heavy- and light-chain gene rearrangements, providing experimental evidence of their B-cell origin (Cobaleda et al., 2007). These experimentally established findings demonstrate the requirement for Pax5 in establishing and maintaining B-cell lineage identity in the investigated mouse models.
+
+### **References (APA 7th edition)**
+
+Cobaleda, C., Jochum, W., & Busslinger, M. (2007). Conversion of mature B cells into T cells by dedifferentiation to uncommitted progenitors. *Nature, 449*(7161), 473–477. [https://doi.org/10.1038/nature06159](https://doi.org/10.1038/nature06159?utm_source=chatgpt.com)
+
+Mikkola, I., Heavey, B., Horcher, M., & Busslinger, M. (2002). Reversion of B cell commitment upon loss of Pax5 expression. *Science, 297*(5578), 110–113. [https://doi.org/10.1126/science.1067518](https://doi.org/10.1126/science.1067518?utm_source=chatgpt.com)
+
+Nutt, S. L., Heavey, B., Rolink, A. G., & Busslinger, M. (1999). Commitment to the B-lymphoid lineage depends on the transcription factor Pax5. *Nature, 401*(6753), 556–562. [https://doi.org/10.1038/44076](https://doi.org/10.1038/44076?utm_source=chatgpt.com)
+
+Revilla-I-Domingo, R., Bilic, I., Vilagos, B., Tagoh, H., Ebert, A., Tamir, I. M., Smeenk, L., Trupke, J., Sommer, A., Jaritz, M., & Busslinger, M. (2012). The B-cell identity factor Pax5 regulates distinct transcriptional programmes in early and late B lymphopoiesis. *The EMBO Journal, 31*(14), 3130–3146. [https://doi.org/10.1038/emboj.2012.155](https://doi.org/10.1038/emboj.2012.155?utm_source=chatgpt.com)
+
+**Evidence scope:** All four references are peer-reviewed original research articles with verified DOIs. The synopsis is restricted to experimentally reported findings in mouse models without extrapolation to human B cells.

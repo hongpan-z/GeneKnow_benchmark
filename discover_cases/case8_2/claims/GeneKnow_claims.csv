@@ -1,0 +1,21 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,RUNX2 specifies the osteoblast lineage.,[1];[2];[3],Does RUNX2 specify the osteoblast lineage?,Yes,Yes,
+2,RUNX2 promotes osteoblast differentiation.,[1];[2];[3],Does RUNX2 promote osteoblast differentiation?,Yes,Yes,
+3,RUNX2 promotes early osteoblast differentiation.,[1],Does RUNX2 promote early osteoblast differentiation?,Yes,Yes,
+4,RUNX2 inhibits late osteoblast differentiation.,[1],Does RUNX2 inhibit late osteoblast differentiation?,Yes,Yes,
+5,RUNX2 upregulates PI3K–Akt components.,[1],Does RUNX2 upregulate PI3K–Akt components?,Yes,Yes,
+6,PI3K–Akt enhances RUNX2 DNA binding.,[1],Does PI3K–Akt enhance RUNX2 DNA binding?,Yes,Yes,
+7,PI3K–Akt enhances RUNX2 transcription.,[1],Does PI3K–Akt enhance RUNX2 transcription?,Yes,Idk,"The passage describes RUNX2-dependent transcription, not transcription of RUNX2 itself."
+8,Feedback between RUNX2 and PI3K–Akt augments osteoblast differentiation.,[1],Does feedback between RUNX2 and PI3K–Akt augment osteoblast differentiation?,Yes,Yes,
+9,Feedback between RUNX2 and PI3K–Akt augments osteoblast migration.,[1],Does feedback between RUNX2 and PI3K–Akt augment osteoblast migration?,Yes,Yes,
+10,"After fracture, chemotaxis enhanced by RUNX2 may aid osteoblast migration.",[1],May RUNX2-enhanced chemotaxis aid osteoblast migration after fracture?,Yes,Yes,
+11,RUNX2 enhances osteoblast-progenitor proliferation by directly regulating Fgfr2 and Fgfr3.,[2],Does RUNX2 enhance osteoblast-progenitor proliferation by directly regulating Fgfr2 and Fgfr3?,Yes,Yes,
+12,"In suture mesenchymal cells, RUNX2 induces commitment to the osteoblast lineage through direct regulation of signaling-pathway genes and Dlx5.",[2],Does RUNX2 induce osteoblast-lineage commitment in suture mesenchymal cells by directly regulating signaling-pathway genes and Dlx5?,Yes,Yes,
+13,"During bone development, RUNX2 marks the onset of osteoblast differentiation.",[3],Does RUNX2 mark the onset of osteoblast differentiation during bone development?,Yes,Yes,
+14,"During bone development, RUNX2 activates stromal stem-cell differentiation into osteoblasts.",[3],Does RUNX2 activate stromal stem-cell differentiation into osteoblasts during bone development?,Yes,Yes,
+15,"In early osteoblasts, RUNX2 binds cis-acting elements to activate bone-matrix protein transcription.",[3],Does RUNX2 bind cis-acting elements to activate bone-matrix protein transcription in early osteoblasts?,Yes,Yes,
+16,"During MC3T3 osteoblast differentiation, a Wdr5/Utx-containing Mll/COMPASS-like complex binds the Runx2 P1 promoter.",[4],Does a Wdr5/Utx-containing Mll/COMPASS-like complex bind the Runx2 P1 promoter during MC3T3 osteoblast differentiation?,Yes,Yes,
+17,"During MC3T3 osteoblast differentiation, a Wdr5/Utx-containing Mll/COMPASS-like complex enhances Runx2/p57 expression.",[4],Does a Wdr5/Utx-containing Mll/COMPASS-like complex enhance Runx2/p57 expression during MC3T3 osteoblast differentiation?,Yes,Yes,
+18,"During MC3T3 osteoblast differentiation, Wdr5 or Utx knockdown reduces Runx2/p57 expression.",[4],Does Wdr5 or Utx knockdown reduce Runx2/p57 expression during MC3T3 osteoblast differentiation?,Yes,Yes,
+19,"During MC3T3 osteoblast differentiation, Wdr5 or Utx knockdown impairs differentiation.",[4],Does Wdr5 or Utx knockdown impair differentiation during MC3T3 osteoblast differentiation?,Yes,Yes,
+20,"In committed osteoblast-lineage cells, Jarid1b knockdown marginally increases Runx2/p57 indirectly.",[4],Does Jarid1b knockdown indirectly and marginally increase Runx2/p57 in committed osteoblast-lineage cells?,Yes,Idk,"The increase was marginal, but an indirect effect was suggested, not established."

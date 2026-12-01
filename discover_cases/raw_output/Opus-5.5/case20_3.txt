@@ -1,0 +1,29 @@
+Let me verify the one DOI I don't yet have confirmed.
+
+## Synopsis
+
+Alveolar rhabdomyosarcoma carries a hallmark t(2;13)(q35;q14) translocation fusing *PAX3* to the forkhead-domain gene *FKHR* (now *FOXO1*); a 5′PAX3–3′FKHR chimeric transcript was expressed in all eight alveolar rhabdomyosarcomas investigated, and the predicted fusion protein retains intact PAX3 DNA-binding domains, a truncated fork head DNA-binding domain, and C-terminal FKHR regions. Functionally, the fusion protein is a much more potent transcriptional activator than PAX3 in transient cotransfection assays, even though DNA binding of PAX3-FKHR at a canonical PAX binding site is significantly impaired relative to PAX3 despite identical PAX DNA-binding domains; this gain of function is attributable to domain swapping, as N-terminal sequences are inhibitory and a bipartite cis-acting inhibitory domain maps to the same subregions of both proteins. At the chromatin level, PAX3-FOXO1 reprograms the cis-regulatory landscape by inducing de novo super enhancers and uses them to establish autoregulatory loops with the master transcription factors MYOG, MYOD, and MYCN, and it recruits and requires BRD4 to function at super enhancers, conferring susceptibility to BET bromodomain inhibition. In vivo, a conditional Pax3:Fkhr knock-in targeted to terminally differentiating Myf6-expressing muscle produced alveolar rhabdomyosarcomas only at low frequency, whereas accompanying Ink4a/ARF or Trp53 loss of function substantially increased tumor frequencies. Clinically, among nonmetastatic patients, PAX3/FOXO1-positive cases had significantly poorer outcome than both alveolar fusion-negative and PAX7/FOXO1-positive cases.
+
+## References
+
+Bennicelli, J. L., Edwards, R. H., & Barr, F. G. (1996). Mechanism for transcriptional gain of function resulting from chromosomal translocation in alveolar rhabdomyosarcoma. *Proceedings of the National Academy of Sciences, 93*(11), 5455–5459. https://doi.org/10.1073/pnas.93.11.5455
+
+Fredericks, W. J., Galili, N., Mukhopadhyay, S., Rovera, G., Bennicelli, J., Barr, F. G., & Rauscher, F. J., III. (1995). The PAX3-FKHR fusion protein created by the t(2;13) translocation in alveolar rhabdomyosarcomas is a more potent transcriptional activator than PAX3. *Molecular and Cellular Biology, 15*(3), 1522–1535. https://doi.org/10.1128/mcb.15.3.1522
+
+Galili, N., Davis, R. J., Fredericks, W. J., Mukhopadhyay, S., Rauscher, F. J., III, Emanuel, B. S., Rovera, G., & Barr, F. G. (1993). Fusion of a fork head domain gene to PAX3 in the solid tumour alveolar rhabdomyosarcoma. *Nature Genetics, 5*(3), 230–235. https://doi.org/10.1038/ng1193-230
+
+Gryder, B. E., Yohe, M. E., Chou, H.-C., Zhang, X., Marques, J., Wachtel, M., Schaefer, B., Sen, N., Song, Y., Gualtieri, A., Pomella, S., Rota, R., Cleveland, A., Wen, X., Sindiri, S., Wei, J. S., Barr, F. G., Das, S., Andresson, T., … Khan, J. (2017). PAX3-FOXO1 establishes myogenic super enhancers and confers BET bromodomain vulnerability. *Cancer Discovery, 7*(8), 884–899. https://doi.org/10.1158/2159-8290.CD-16-1297
+
+Keller, C., Arenkiel, B. R., Coffin, C. M., El-Bardeesy, N., DePinho, R. A., & Capecchi, M. R. (2004). Alveolar rhabdomyosarcomas in conditional Pax3:Fkhr mice: Cooperativity of Ink4a/ARF and Trp53 loss of function. *Genes & Development, 18*(21), 2614–2626. https://doi.org/10.1101/gad.1244004
+
+Missiaglia, E., Williamson, D., Chisholm, J., Wirapati, P., Pierron, G., Petel, F., Concordet, J.-P., Thway, K., Oberlin, O., Pritchard-Jones, K., Delattre, O., Delorenzi, M., & Shipley, J. (2012). PAX3/FOXO1 fusion gene status is the key prognostic molecular marker in rhabdomyosarcoma and significantly improves current risk stratification. *Journal of Clinical Oncology, 30*(14), 1670–1677. https://doi.org/10.1200/jco.2011.38.5591
+
+## Claims deliberately not made
+
+Three things I left out rather than extrapolate:
+
+- **Sufficiency.** No claim that PAX3-FOXO1 alone transforms human myoblasts. The cited mouse evidence shows the opposite directionally — tumor frequency rose substantially only when Ink4a/ARF or Trp53 pathways were also disrupted — and the fusion gene was described as not a robust oncogene in earlier germline Pax3:Fkhr mice.
+- **Mechanism of the prognostic association.** Missiaglia et al. establish fusion status as a prognostic marker; I did not state that the fusion *causes* treatment resistance, which is a separate claim their design does not test.
+- **Clinical benefit of targeting it.** Gryder et al. frame BET inhibition as a mechanistic rationale for exploring BET inhibitors in PAX-fusion rhabdomyosarcoma — preclinical rationale, not demonstrated patient benefit. I found no basis in these sources for asserting any approved or proven PAX3-FOXO1-directed therapy.
+
+One scope note: the Galili prevalence figure (8/8) is from a small 1993 series and should not be read as a population frequency; larger surveys report lower proportions, which I avoided citing since I did not verify a primary source for them here.

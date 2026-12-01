@@ -1,0 +1,12 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,SOX9 has been found to play a crucial role in astrocyte function.,[3],Idk,overstated,"The paper says SOX9’s adult CNS function is poorly understood, rather than establishing a crucial role in astrocyte function."
+19,Overexpression of SOX9 in astrocytes has been shown to promote phagocytosis of Aβ plaques.,[7],Idk,evidence_absent,The cited paper does not discuss Aβ plaque phagocytosis.
+20,SOX9-overexpression-promoted phagocytosis of Aβ plaques leads to clearance of the toxic aggregates.,[7],Idk,evidence_absent,The cited paper does not discuss phagocytosis or clearance of amyloid aggregates.
+21,SOX9-overexpression-promoted phagocytosis of Aβ plaques leads to preservation of cognitive function.,[7],Idk,evidence_absent,The cited paper does not discuss phagocytosis or preservation of cognitive function.
+24,The study using CRISPR/Cas9-mediated inducible expression of NFIA or NFIA plus SOX9 in human pluripotent stem cells highlights the potential of SOX9 as a key regulator of astrocytic differentiation.,[8],Idk,evidence_absent,The cited paper does not describe the hPSC study or investigate SOX9 in that context.
+34,SOX9 has been implicated in the regulation of astrocyte subtypes in Alzheimer's disease.,[2],Idk,evidence_absent,The cited passage does not link SOX9 to regulation of astrocyte subtypes.
+35,"In Alzheimer's disease, SOX9 promotes phagocytosis of Aβ plaques by astrocytes through regulation of the phagocytic receptor MEGF10.",[1],Idk,evidence_absent,The cited paper does not discuss MEGF10 or amyloid plaque phagocytosis.
+37,SOX9 has been directly reported to be involved in the regulation of astrocyte subtypes.,[0];[2],Idk,overstated,"The cited evidence supports SOX9’s role in astrocyte differentiation, but not subtype-specific regulation."
+39,"SOX9 regulation of astrocytic differentiation, phagocytosis, and function has been shown in various studies.",[3],Idk,evidence_absent,The cited passage does not discuss SOX9 regulation of astrocytic phagocytosis.
+41,"SOX9 expression is essential for regulation of astrocyte function, as shown in mouse models of spinal cord injury.",[4],Idk,overstated,The paper reports SOX9 expression but does not establish that it is essential for astrocyte function.
+42,"SOX9 is involved in the regulation of astrocytic subtype differentiation, as shown in studies on spinal cord injury.",[4],Idk,overstated,The paper does not establish that SOX9 regulates astrocytic subtype differentiation after spinal cord injury.

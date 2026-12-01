@@ -1,0 +1,11 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,Runx2 induces the commitment of multipotent mesenchymal cells to the osteoblast lineage.,Does Runx2 induce multipotent mesenchymal cells to commit to the osteoblast lineage?,Yes,Yes,
+2,Runx2 is required for osteoblast formation in mice.,Is Runx2 required for osteoblast formation in mice?,Yes,Yes,
+3,Germline Runx2 deletion abolishes osteoblasts in mice.,Does germline Runx2 deletion abolish osteoblasts in mice?,Yes,Yes,
+4,Runx2 induces Sp7 expression.,Does Runx2 induce Sp7 expression?,Yes,Yes,
+5,Runx2+ osteoprogenitors progress to Runx2+Sp7+ preosteoblasts.,Do Runx2+ osteoprogenitors progress to Runx2+Sp7+ preosteoblasts?,Yes,Yes,
+6,Runx2 induces Fgfr2/Fgfr3 to enhance osteoprogenitor proliferation.,Does Runx2 induce Fgfr2/Fgfr3 to enhance osteoprogenitor proliferation?,Yes,Yes,
+7,"Runx2 integrates reciprocal regulation with Hedgehog, Fgf, Wnt, Pthlh signaling and Dlx5 to drive progression from preosteoblast to immature and mature osteoblast.",Does Runx2 integrate reciprocal regulatory signals to drive osteoblast maturation?,Yes,Yes,
+8,"In osteoblasts, Runx2 is required for bone formation by inducing the major bone matrix protein genes Col1a1, Col1a2, Spp1, Ibsp, and Bglap/Bglap2.",Does Runx2 induce major bone matrix protein genes in osteoblasts to support bone formation?,Yes,Yes,
+9,"Cbfb enhances Runx2 DNA-binding capacity, supporting Runx2 functions.",Does Cbfb enhance Runx2's DNA-binding capacity?,Yes,Yes,
+10,"Cbfb stabilizes Runx2 protein, supporting Runx2 functions.",Does Cbfb stabilize Runx2 protein?,Yes,Yes,

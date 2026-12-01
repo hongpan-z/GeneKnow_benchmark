@@ -1,0 +1,32 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NKX2-1 is also known as TTF-1.,[0];[2];[6],Is NKX2-1 also known as TTF-1?,Yes,Yes,
+2,NKX2-1 plays a crucial role in regulating alveolar epithelial cell differentiation.,[0];[2];[6],Does NKX2-1 play a crucial role in regulating alveolar epithelial cell differentiation?,Yes,Yes,
+3,NKX2-1 plays a crucial role in regulating alveolar epithelial cell function.,[0];[2];[6],Does NKX2-1 play a crucial role in regulating alveolar epithelial cell function?,Yes,Yes,
+4,NKX2-1 is essential for the development of the alveolar epithelium.,[0];[2];[6],Is NKX2-1 essential for alveolar epithelium development?,Yes,Yes,
+5,NKX2-1 is essential for the maintenance of the alveolar epithelium.,[0];[2];[6],Is NKX2-1 essential for maintaining the alveolar epithelium?,Yes,Yes,
+6,"NKX2-1 dysfunction has been linked to lung diseases, including pulmonary fibrosis and cancer.",[0];[2];[6],Has NKX2-1 dysfunction been linked to pulmonary fibrosis and cancer?,Yes,Idk,The passage links NKX2-1 to cancer but does not mention pulmonary fibrosis.
+7,A key functional relationship between NKX2-1 and AT2 cells involves NKX2-1 regulation of chromatin accessibility and the epigenetic landscape.,[2];[5],Does NKX2-1 regulate chromatin accessibility and the epigenetic landscape in AT2 cells?,Yes,Idk,The passage attributes chromatin accessibility regulation to PRDM3/16 at NKX2-1 targets.
+8,NKX2-1-dependent regulation of alveolar epithelial cell differentiation is mediated by epigenomic modulation via PRDM3/16.,[2];[5],Is NKX2-1-dependent alveolar epithelial cell differentiation mediated by PRDM3/16 epigenomic modulation?,Yes,Yes,
+9,PRDM3/16 regulate chromatin accessibility at NKX2-1 transcriptional targets critical for perinatal AT2 cell differentiation.,[2];[5],Do PRDM3/16 regulate chromatin accessibility at NKX2-1 targets critical for perinatal AT2 cell differentiation?,Yes,Yes,
+10,PRDM3/16 regulate chromatin accessibility at NKX2-1 transcriptional targets critical for surfactant homeostasis.,[2];[5],Do PRDM3/16 regulate chromatin accessibility at NKX2-1 targets critical for surfactant homeostasis?,Yes,Yes,
+11,Differential chromatin binding of NKX2-1 determines opposing alveolar cell fates in the murine lung.,[1],Does differential NKX2-1 chromatin binding determine opposing alveolar cell fates in the murine lung?,Yes,Yes,
+12,Loss of YAP/TAZ directs NKX2-1 to alternative binding sites in the murine lung.,[1],Does loss of YAP/TAZ direct NKX2-1 to alternative binding sites in the murine lung?,Yes,Yes,
+13,The direction of NKX2-1 to alternative binding sites following loss of YAP/TAZ leads to cell fate conversion in the murine lung.,[1],Does NKX2-1 redirection to alternative binding sites after YAP/TAZ loss lead to cell fate conversion in the murine lung?,Yes,Yes,
+14,NKX2-1 interacts with co-activators required for alveolar epithelial cell differentiation and function.,[2];[5],Does NKX2-1 interact with co-activators required for alveolar epithelial cell differentiation and function?,Yes,Yes,
+15,PRDM3/16 enhance chromatin accessibility at NKX2-1 transcriptional targets in peripheral epithelial cells.,[2];[5],Do PRDM3/16 enhance chromatin accessibility at NKX2-1 targets in peripheral epithelial cells?,Yes,Yes,
+16,Lineage-specific deletion of PRDM3/16 in AT2 cells leads to lineage infidelity.,[2];[5],Does lineage-specific deletion of PRDM3/16 in AT2 cells lead to lineage infidelity?,Yes,Yes,
+17,PRDM3/16 null AT2 cells acquire partial AT1 fate.,[2];[5],Do PRDM3/16-null AT2 cells acquire partial AT1 fate?,Yes,Yes,
+18,NKX2-1 interacts with C/EBPA.,[3],Does NKX2-1 interact with C/EBPA?,Yes,Yes,
+19,C/EBPA restricts AT2 cell plasticity in the mouse lung.,[3],Does C/EBPA restrict AT2 cell plasticity in the mouse lung?,Yes,Yes,
+20,C/EBPA promotes the AT2 program by recruiting NKX2-1.,[3],Does C/EBPA promote the AT2 program by recruiting NKX2-1?,Yes,Yes,
+21,NKX2-1 regulates cell-cell interaction genes in lung carcinoma cells.,[6],Does NKX2-1 regulate cell-cell interaction genes in lung carcinoma cells?,Yes,Idk,"The passage attributes regulation of cell-cell interaction genes to NKX2-1-AS1, not NKX2-1."
+22,NKX2-1 limits cell migration in lung carcinoma cells.,[6],Does NKX2-1 limit cell migration in lung carcinoma cells?,Yes,Idk,"The passage attributes reduced migration to NKX2-1-AS1, not NKX2-1."
+23,NKX2-1-AS1 is an antisense lncRNA.,[6],Is NKX2-1-AS1 an antisense lncRNA?,Yes,Yes,
+24,NKX2-1-AS1 negatively regulates CD274/PD-L1.,[6],Does NKX2-1-AS1 negatively regulate CD274/PD-L1?,Yes,Yes,
+25,CD274/PD-L1 is a known target of NKX2-1.,[6],Is CD274/PD-L1 a known target of NKX2-1?,Yes,Yes,
+26,"NKX2-1-AS1 interferes with NKX2-1 protein binding to the CD274-promoter, likely through NKX2-1 protein-NKX2-1-AS1 interactions.",[6],"Does NKX2-1-AS1 interfere with NKX2-1 protein binding to the CD274 promoter, likely through protein–RNA interactions?",Yes,Yes,
+27,Understanding the functional relationships between NKX2-1 and AT2 cells is crucial for developing effective therapeutic strategies for lung diseases associated with NKX2-1 dysregulation.,[0],Is understanding NKX2-1 and AT2 cell relationships crucial for developing therapies for lung diseases associated with NKX2-1 dysregulation?,Yes,Idk,The passage discusses therapeutic strategies but does not establish this specific requirement.
+28,NKX2-1 can be involved in regulating alveolar epithelial cell differentiation and function through epigenetic modification.,[0],Can NKX2-1 regulate alveolar epithelial cell differentiation and function through epigenetic modification?,Yes,Yes,
+29,PRDM3/16 regulate chromatin accessibility to mediate cell differentiation decisions during lung morphogenesis.,[5],Do PRDM3/16 regulate chromatin accessibility to mediate cell differentiation decisions during lung morphogenesis?,Yes,Yes,
+30,NKX2-1 plays a central role in regulating alveolar epithelial cell fate.,[1];[3];[5];[6],Does NKX2-1 play a central role in regulating alveolar epithelial cell fate?,Yes,Yes,
+31,The functional relationships between NKX2-1 and AT2 cells involve cell-cell interaction genes.,[1];[3];[5];[6],Do NKX2-1 and AT2 cells have functional relationships involving cell-cell interaction genes?,Yes,Idk,The passage does not link NKX2-1 and AT2 cells through cell-cell interaction genes.

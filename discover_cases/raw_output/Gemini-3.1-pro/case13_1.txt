@@ -1,0 +1,15 @@
+Programmed death-ligand 1 (PD-L1) operates as a primary mediator of immune evasion in non-small cell lung cancer (NSCLC). Malignant cells within the NSCLC tumor microenvironment upregulate the surface expression of PD-L1, which then physically binds to the programmed cell death protein 1 (PD-1) receptor located on the surface of cytotoxic T lymphocytes. This specific ligand-receptor engagement triggers inhibitory signaling that hampers the proliferation of activated effector T cells and induces cytotoxic T cell dysfunction, effectively suppressing the host’s anti-tumor immune response and allowing the tumor to evade elimination. The overexpression of PD-L1 in NSCLC cells is driven by various regulatory pathways; for instance, transforming growth factor-beta (TGF-β) treatment has been shown to stimulate PD-L1 transcription and expression directly through the MRTF-A-NF-κB/p65 signaling axis. To counteract this profound immunosuppressive phenotype, targeted immunotherapies utilizing anti-PD-1 or anti-PD-L1 monoclonal antibodies have been developed to physically disrupt the PD-1/PD-L1 interaction. By blocking this specific checkpoint pathway, these therapeutic agents successfully unleash the effector functions of tumor-specific T cells, restoring their capacity to recognize and actively eliminate NSCLC cells.
+
+**References**
+
+Du, F., Qi, X., Zhang, A., et al. (2021). MRTF-A-NF-κB/p65 axis-mediated PDL1 transcription and expression contributes to immune evasion of non-small-cell lung cancer via TGF-β. *Experimental & Molecular Medicine*, *53*, 1366-1378. [https://doi.org/10.1038/s12276-021-00670-3](https://doi.org/10.1038/s12276-021-00670-3)
+Cited by: 91
+
+Ji, M., Liu, Y., Li, Q., et al. (2015). PD-1/PD-L1 pathway in non-small-cell lung cancer and its relation with EGFR mutation. *Journal of Translational Medicine*, *13*. [https://doi.org/10.1186/s12967-014-0373-0](https://doi.org/10.1186/s12967-014-0373-0)
+Cited by: 131
+
+Passiglia, F., Bronte, G., Bazan, V., et al. (2016). PD-L1 expression as predictive biomarker in patients with NSCLC: a pooled analysis. *Oncotarget*, *7*, 19738-19747. [https://doi.org/10.18632/oncotarget.7582](https://doi.org/10.18632/oncotarget.7582)
+Cited by: 192
+
+Zhang, J., Gao, J., Li, Y., et al. (2015). Circulating PD-L1 in NSCLC patients and the correlation between the level of PD-L1 expression and the clinical characteristics. *Thoracic Cancer*, *6*, 534-538. [https://doi.org/10.1111/1759-7714.12247](https://doi.org/10.1111/1759-7714.12247)
+Cited by: 167

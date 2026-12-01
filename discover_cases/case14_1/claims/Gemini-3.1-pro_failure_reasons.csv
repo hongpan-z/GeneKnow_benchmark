@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,"Krüppel-like factor 4 (KLF4) functions as a crucial tumor suppressor in colorectal cancer (CRC) by regulating cell proliferation, metastasis, and intestinal homeostasis.","(Ma et al., 2017)",Idk,overstated,The paper supports a role in colorectal cancer cell proliferation but does not establish regulation of metastasis or intestinal homeostasis.
+7,Epithelial-mesenchymal transition (EMT) is a primary cellular mechanism driving cancer cell metastasis.,"(Agbo et al., 2019)",Idk,overstated,"The passage supports EMT as important for metastasis, but does not identify it as the primary mechanism."

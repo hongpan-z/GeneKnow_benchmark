@@ -1,0 +1,26 @@
+## NEUROD1 — neurons or neuronal differentiation
+
+**Query:** What functional relationships between NEUROD1 (NEUROD) and neurons or neuronal differentiation have been directly reported in peer-reviewed research articles?
+
+NEUROD1, a transcription factor, plays a crucial role in regulating neuronal differentiation and development [1]. Research studies have demonstrated that NEUROD1 promotes neuronal differentiation in vitro and in vivo, particularly in the context of reprogramming glial cells into neuronal cells [1][2][3][5][7]. 
+
+NEUROD1's functional relationships with neurons or neuronal differentiation have been directly reported in several peer-reviewed research articles. For instance, a study found that NEUROD1 overexpression contributes to NG2 glial cells differentiating into mature neurons by activating the MAPK signaling pathway [0]. Another study showed that NEUROD1 overexpression in spinal neurons accelerates axonal regeneration after sciatic nerve injury [4]. In addition, NEUROD1 has been found to reprogram Müller cells in the retina into different types of retinal neurons [5]. Furthermore, NEUROD1 has been shown to convert reactive astrocytes into neurons in the dorsal horn of the spinal cord after spinal cord injury [7], demonstrating its potential in regenerative medicine.
+
+Moreover, miR-124 regulates NeuroD1 during the transition between neuronal differentiation and maturation [6]. RFX4, a transcription factor, directly interacts with the promoters of POU3F2 and NEUROD1, and ectopic expression of RFX4 can drive human embryonic stem cells toward a neuronal fate [8]. Additionally, miR-30a-5p and miR-153-3p, which target NeuroD1, have been found to regulate LPS-induced neuroinflammatory response and neuronal apoptosis by targeting NeuroD1 [9]
+
+Notably, the functional immaturity of NEUROD1-converted neurons has been reported, and further studies are needed to fully understand the mechanisms and potential therapeutic applications of NEUROD1-mediated neuronal differentiation [2]. Overall, the current understanding suggests that NEUROD1 plays a significant role in regulating neuronal differentiation and development, and its dysregulation is implicated in various diseases and disorders [1].
+
+**References**
+
+- [0] Min Wei, Zhe-xia Hu, Zhenggang Lu, Zheng-Cun Yan, Lun Dong, Yun-Long Pei et al.. Neurod1 mediates the reprogramming of NG2 glial into neurons in vitro.. n.d.. Citations: 10. https://www.semanticscholar.org/paper/3cd48d635ac99f02b5bfd5cedbdc3ac94574898e
+- [1] G. Pavlínková, O. Smolík. NEUROD1: transcriptional and epigenetic regulator of human and mouse neuronal and endocrine cell lineage programs. n.d.. Citations: 19. https://www.semanticscholar.org/paper/483552567fe921b912a26e2d07dc6d01ec832bfb
+- [2] Fang-Bing Chen, Xi Liu, Xiao-Wen Zhong, Xiaoqing Chen, Eva Nicholson, Kai-Yi Liu et al.. Neurons derived from NeuroD1-expressing astrocytes transition through transit-amplifying intermediates but lack functional maturity. n.d.. Citations: 12. https://www.semanticscholar.org/paper/1593fbdf079048b29853a5fd5c13393d10200988
+- [3] W. Choi, Ji-Hyun Hwang, Ann-Na Cho, Andrew J. Lee, Inkyung Jung, Seung-Woo Cho et al.. NEUROD1 Intrinsically Initiates Differentiation of Induced Pluripotent Stem Cells into Neural Progenitor Cells. n.d.. Citations: 18. https://www.semanticscholar.org/paper/a224d5718c2b503e3b66bcfb1de9501387ecb4be
+- [4] Muhua Lai, Mengjie Pan, Longjiao Ge, Jing-Min Liu, Junyao Deng, Xiang-Hai Wang et al.. NeuroD1 overexpression in spinal neurons accelerates axonal regeneration after sciatic nerve injury.. n.d.. Citations: 25. https://www.semanticscholar.org/paper/798229796fa846a88c54e24dbafe1ebcbe3ec41f
+- [5] Di Xu, L. Zhong, Haiyang Cheng, Zeng-Qiang Wang, Xiong-Ming Chen, Ai-Ying Feng et al.. Overexpressing NeuroD1 reprograms Müller cells into various types of retinal neurons. n.d.. Citations: 30. https://www.semanticscholar.org/paper/5f17e8bd2d724529fc5e0b25e127bc789cfa3788
+- [6] K. Konrad, Jia L. Song. microRNA-124 regulates Notch and NeuroD1 to mediate transition states of neuronal development. n.d.. Citations: 10. https://www.semanticscholar.org/paper/e89058a1ed05a1b25d50f30f4354f24cbcf99fdd
+- [7] B. Puls, Yan Ding, Fengyu Zhang, Mengjie Pan, Zhuofan Lei, Zifei Pei et al.. Regeneration of Functional Neurons After Spinal Cord Injury via in situ NeuroD1-Mediated Astrocyte-to-Neuron Conversion. n.d.. Citations: 108. https://www.semanticscholar.org/paper/c0817caba8780a1488a298567b59f35843b74f2b
+- [8] Wonyoung Choi, M. Choe, Su Min Kim, So Jin Kim, Jiyeon Lee, Yeongun Lee et al.. RFX4 is an intrinsic factor for neuronal differentiation through induction of proneural genes POU3F2 and NEUROD1. n.d.. Citations: 23. https://www.semanticscholar.org/paper/adddc1d5b885ea518b6d0e06d53b3db8d792ebeb
+- [9] Hye-Rim Choi, Sun-Ha Ji, Eun-A Kim, Sungwoo Cho, Seung-Ju Yang. MiR-30a-5p and miR-153-3p regulate LPS-induced neuroinflammatory response and neuronal apoptosis by targeting NeuroD1. n.d.. Citations: 17. https://www.semanticscholar.org/paper/4929b557bb0484aa94772fdcc4fcac9362ef89a3
+
+---

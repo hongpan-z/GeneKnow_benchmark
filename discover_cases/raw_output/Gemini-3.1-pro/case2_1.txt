@@ -1,0 +1,12 @@
+The transcription factor PU.1 is an essential, lineage-determining regulator responsible for the development and molecular identity of macrophages. During early hematopoiesis, PU.1 directs multipotent hematopoietic progenitors toward myeloid lineage commitment by simultaneously activating myeloid-specific genes and suppressing non-myeloid master regulators, such as GATA-1. Following this initial commitment, PU.1 is absolutely required for the subsequent differentiation of these precursors into mature macrophages; notably, genetic disruption of the PU.1 DNA-binding domain completely halts normal macrophage development and leads to fatal septicemia. Mechanistically, PU.1 dictates this cell identity by establishing the necessary epigenetic landscape. It acts in simple combinations with other lineage-determining transcription factors to prime *cis*-regulatory elements and distal enhancers across the genome, structurally enabling the macrophage-specific gene expression program.
+
+**References**
+
+Heinz, S., Benner, C., Spann, N., et al. (2010). Simple Combinations of Lineage-Determining Transcription Factors Prime cis-Regulatory Elements Required for Macrophage and B Cell Identities. *Molecular Cell*, *38*, 576–589. [https://doi.org/10.1016/j.molcel.2010.05.004](https://doi.org/10.1016/j.molcel.2010.05.004)
+Cited by: 15790
+
+McKercher, S. R., Torbett, B. E., Anderson, K. L., et al. (1996). Targeted disruption of the PU.1 gene results in multiple hematopoietic abnormalities. *The EMBO Journal*, *15*, 5647–5658. [https://doi.org/10.1002/j.1460-2075.1996.tb00949.x](https://doi.org/10.1002/j.1460-2075.1996.tb00949.x)
+Cited by: 1536
+
+Nerlov, C., & Graf, T. (1998). PU.1 induces myeloid lineage commitment in multipotent hematopoietic progenitors. *Genes & Development*, *12*, 2403–2412. [https://doi.org/10.1101/gad.12.15.2403](https://doi.org/10.1101/gad.12.15.2403)
+Cited by: 632

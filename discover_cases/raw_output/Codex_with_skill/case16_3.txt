@@ -1,0 +1,16 @@
+# ESR1 in breast cancer
+
+## Synopsis
+
+ESR1 encodes estrogen receptor alpha (ERα), whose signaling is a driver in ER-positive breast cancer and a major therapeutic target. [1, 2] In advanced ER-positive disease, acquired ESR1 ligand-binding-domain mutations can make ER constitutively active, helping tumors evade estrogen deprivation by aromatase inhibitors; these mutations are enriched after treatment, but represent only one part of a heterogeneous resistance landscape and their treatment effects vary. [3, 4] ESR1 expression is also regulated: experimental work implicated a Hippo–YAP/TEAD–VGLL3 mechanism in transcriptional repression, while ER degradation inhibited wild-type and mutant ESR1 preclinical models. These findings suggest therapeutic opportunities, but the cited model results do not by themselves establish clinical benefit. [1, 2] The five reviewed full texts include three reviews and two experimental studies. Several initially selected papers could not be fetched because the configured PMC/Europe PMC endpoints returned network errors; their abstracts were not used as substitutes. ESR1 is most directly relevant to ER-positive breast cancer, and resistance also arises through other pathways.
+
+## References
+
+[1] Ma S, Tang T, Probst G, Konradi A, Jin C, Li F, Gutkind JS, Fu XD, Guan KL (2022). [Transcriptional repression of estrogen receptor alpha by YAP reveals the Hippo pathway as therapeutic target for ER + breast cancer.](https://pubmed.ncbi.nlm.nih.gov/35217640/). Nature communications. https://doi.org/10.1038/s41467-022-28691-0
+
+[2] Gough SM, Flanagan JJ, Teh J, Andreoli M, Rousseau E, Pannone M, Bookbinder M, Willard R, Davenport K, Bortolon E, Cadelina G, Gordon D, Pizzano J, Macaluso J, Soto L, Corradi J, Digianantonio K, Drulyte I, Morgan A, Quinn C, Békés M, Ferraro C, Chen X, Wang G, Dong H, Wang J, Langley DR, Houston J, Gedrich R, Taylor IC (2024). [Oral Estrogen Receptor PROTAC Vepdegestrant (ARV-471) Is Highly Efficacious as Monotherapy and in Combination with CDK4/6 or PI3K/mTOR Pathway Inhibitors in Preclinical ER+ Breast Cancer Models.](https://pubmed.ncbi.nlm.nih.gov/38819400/). Clinical cancer research : an official journal of the American Association for Cancer Research. https://doi.org/10.1158/1078-0432.ccr-23-3465
+
+[3] Brett JO, Spring LM, Bardia A, Wander SA (2021). [ESR1 mutation as an emerging clinical biomarker in metastatic hormone receptor-positive breast cancer.](https://pubmed.ncbi.nlm.nih.gov/34392831/). Breast cancer research : BCR. https://doi.org/10.1186/s13058-021-01462-3
+
+[4] Clusan L, Ferrière F, Flouriot G, Pakdel F (2023). [A Basic Review on Estrogen Receptor Signaling Pathways in Breast Cancer.](https://pubmed.ncbi.nlm.nih.gov/37047814/). International journal of molecular sciences. https://doi.org/10.3390/ijms24076834
+

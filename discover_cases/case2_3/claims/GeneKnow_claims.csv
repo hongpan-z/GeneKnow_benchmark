@@ -1,0 +1,15 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PU.1 supports macrophage development.,[1];[2],Does PU.1 support macrophage development?,Yes,Yes,
+2,"At macrophage-specific regions, PU.1 is required for nearby LXRβ recruitment.",[3],Is PU.1 required for nearby LXRβ recruitment at macrophage-specific regions?,Yes,Yes,
+3,"At macrophage-specific regions, PU.1 is associated with increased H3K4me1.",[3],Is PU.1 associated with increased H3K4me1 at macrophage-specific regions?,Yes,Yes,
+4,"In myeloid progenitors, PU.1 loss reduces C/EBPβ binding at sites associated with PU.1-bound regions in macrophages.",[3],Does PU.1 loss reduce C/EBPβ binding at relevant sites in myeloid progenitors?,Yes,Yes,
+5,"In primary macrophages, PU.1 is an essential lineage-determining factor.",[4],Is PU.1 an essential lineage-determining factor in primary macrophages?,Yes,Yes,
+6,"In primary macrophages, PU.1 collaborates with macrophage-restricted C/EBP and AP-1 to select cell-specific enhancer-like elements.",[4],Does PU.1 collaborate with macrophage-restricted C/EBP and AP-1 to select cell-specific enhancer-like elements?,Yes,Yes,
+7,PU.1 maintains macrophage-gene accessibility during monocytic differentiation.,[1],Does PU.1 maintain macrophage-gene accessibility during monocytic differentiation?,Yes,Yes,
+8,"In zebrafish, reduced PU.1 transactivation coincided with fewer macrophages.",[1],Did reduced PU.1 transactivation coincide with fewer macrophages in zebrafish?,Yes,Yes,
+9,"In zebrafish, full-length PU.1 overexpression expanded macrophages in wild-type embryos.",[1],Did full-length PU.1 overexpression expand macrophages in wild-type zebrafish embryos?,Yes,Idk,The passage does not report full-length PU.1 overexpression in wild-type embryos.
+10,Zbtb14 directly targets pu.1.,[1],Does Zbtb14 directly target pu.1?,Yes,Yes,
+11,PU.1 is required for the development of Lyve1⁺ CD45low perivascular macrophages.,[2],Is PU.1 required for the development of Lyve1⁺ CD45low perivascular macrophages?,Yes,Yes,
+12,"When PU.1 is inactive, Lyve1⁺ CD45low perivascular macrophages are absent from the brain parenchyma.",[2],Are Lyve1⁺ CD45low perivascular macrophages absent from the brain parenchyma when PU.1 is inactive?,Yes,Yes,
+13,PU.1 showed stronger association with open chromatin in monocyte-derived alveolar macrophages than in tissue-resident macrophages.,[5],Is PU.1 more strongly associated with open chromatin in monocyte-derived alveolar macrophages than in tissue-resident macrophages?,Yes,Yes,
+14,PU.1 showed stronger genome-wide binding in monocyte-derived alveolar macrophages than in tissue-resident macrophages.,[5],Does PU.1 show stronger genome-wide binding in monocyte-derived alveolar macrophages than in tissue-resident macrophages?,Yes,Yes,

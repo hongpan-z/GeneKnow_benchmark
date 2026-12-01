@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,"PAX3-FOXO1, formerly PAX3-FKHR, is an oncogenic fusion transcription factor.","(Galili et al., 1993)",Idk,overstated,"The paper describes the fusion as potentially oncogenic, not definitively oncogenic."
+4,PAX3-FOXO1 retains the transcriptional activation region of FOXO1.,"(Galili et al., 1993)",Idk,overstated,The paper suggests retained FOXO1 regions may regulate transcription but does not establish transcriptional activation.
+11,PAX3-FOXO1 directly activates FOXF1 expression through enhancer binding.,"(Gryder et al., 2017)",Idk,evidence_absent,The paper passage does not discuss FOXF1 expression or its regulation.

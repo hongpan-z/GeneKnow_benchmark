@@ -1,0 +1,10 @@
+## Synopsis
+
+NEUROD1 functions as a neuronal-lineage, neuron-specific transcription factor [1,2]. During compound-mediated transformation of somatic cells into neurons, activation of NEUROD1 and other neuron-specific transcription factors is followed by downstream gene transcription, culminating in transformation [1]. In mouse lung, neurons innervating neuroendocrine bodies derive from the Neurod1 lineage, although NEUROD1 is absent from pulmonary neuroendocrine cells [3]. In SCLC, NEUROD1 regulates genes mostly distinct from ASCL1 targets, and these genes commonly contribute to neuronal function [3]. NEUROD1-induced mCherry-positive neurons were not traced to astrocytes [4]. Tamoxifen treatment before or after viral injection did not block NEUROD1’s induction of mCherry-positive, NeuN-positive neurons [4].
+
+## References
+
+- [1] Jastrzębski, M. K., Wójcik, P., Stępnicki, P., & Kaczor, A. A. (2024). Effects of small molecules on neurogenesis: Neuronal proliferation and differentiation. <i>Acta Pharm Sin B</i>, <i>14(1)</i>, 20-37. https://doi.org/10.1016/j.apsb.2023.10.007
+- [2] Redin, E., Sridhar, H., Zhan, Y. A., Pereira, M. e. l. l. o. B., Zhong, H., Durani, V., Sabet, A., Manoj, P., Linkov, I., Qiu, J., Koche, R. P., de Stanchina, E., Astorkia, M., Betel, D., Quintanal-Villalonga, Á., & Rudin, C. M. (2024). SMARCA4 controls state plasticity in small cell lung cancer through regulation of neuroendocrine transcription factors and REST splicing. <i>J Hematol Oncol</i>, <i>17(1)</i>, 58. https://doi.org/10.1186/s13045-024-01572-3
+- [3] Borromeo, M. D., Savage, T. K., Kollipara, R. K., He, M., Augustyn, A., Osborne, J. K., Girard, L., Minna, J. D., Gazdar, A. F., Cobb, M. H., & Johnson, J. E. (2016). ASCL1 and NEUROD1 Reveal Heterogeneity in Pulmonary Neuroendocrine Tumors and Regulate Distinct Genetic Programs. <i>Cell Rep</i>, <i>16(5)</i>, 1259-1272. https://doi.org/10.1016/j.celrep.2016.06.081
+- [4] Wang, L. L., Serrano, C., Zhong, X., Ma, S., Zou, Y., & Zhang, C. L. (2021). Revisiting astrocyte to neuron conversion with lineage tracing in vivo. <i>Cell</i>, <i>184(21)</i>, 5465-5481.e16. https://doi.org/10.1016/j.cell.2021.09.005

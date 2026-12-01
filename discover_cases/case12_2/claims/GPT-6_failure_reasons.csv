@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,Experimental evidence identifies tumor-cell-intrinsic functions of programmed cell death protein 1 (PD-1) in melanoma.,"(Fourcade et al., 2010)",Idk,evidence_absent,"The cited paper studies PD-1 in tumor-specific CD8⁺ T cells, not tumor-cell-intrinsic PD-1 functions."
+15,The effects of experimental inhibition and overexpression of melanoma-cell-intrinsic PD-1 on tumor growth and tumorigenicity involved modulation of downstream mammalian target of rapamycin (mTOR) signaling.,"(Kleffel et al., 2015)",Idk,overstated,The paper reports changes in mTOR signaling but does not establish that they mediated the tumor-growth effects.

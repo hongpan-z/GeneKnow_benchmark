@@ -1,0 +1,19 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,SOX9 contributes to astrocyte differentiation.,[1];[2],Does SOX9 contribute to astrocyte differentiation?,Yes,Yes,
+2,SOX9 contributes to astrocyte morphogenesis.,[1];[3],Does SOX9 contribute to astrocyte morphogenesis?,Yes,Yes,
+3,"During astrocyte development, SOX9 region-specifically regulates Gabbr1 within a transcriptional program for astrocytogenesis.",[1],Does SOX9 region-specifically regulate Gabbr1 during astrocyte development within a transcriptional program for astrocytogenesis?,Yes,Yes,
+4,"During astrocyte development, the olfactory bulb depends on SOX9 for Gabbr1 regulation within a transcriptional program for astrocytogenesis.",[1],Does the olfactory bulb depend on SOX9 for Gabbr1 regulation during astrocyte development?,Yes,Yes,
+5,"During astrocyte development, the cortex and hippocampus depend on NFIA for Gabbr1 regulation within a transcriptional program for astrocytogenesis.",[1],Do the cortex and hippocampus depend on NFIA for Gabbr1 regulation during astrocyte development?,Yes,Idk,"NFIA regulates cortical Gabbr1, but hippocampal Gabbr1 regulation is not established."
+6,SOX9 and NFIA contribute to neuronal-cue responsiveness.,[1],Do SOX9 and NFIA contribute to neuronal-cue responsiveness?,Yes,Yes,
+7,"After nerve injury, SOX9 phosphorylation enhances SOX9 nuclear translocation.",[4],Does SOX9 phosphorylation enhance SOX9 nuclear translocation after nerve injury?,Yes,Yes,
+8,"After nerve injury, SOX9 phosphorylation enhances SOX9 transcriptional activity.",[4],Does SOX9 phosphorylation enhance SOX9 transcriptional activity after nerve injury?,Yes,Yes,
+9,"After nerve injury, SOX9 phosphorylation increases astrocytic Hk1.",[4],Does SOX9 phosphorylation increase astrocytic Hk1 after nerve injury?,Yes,Yes,
+10,"After nerve injury, SOX9 phosphorylation increases astrocytic glycolytic flux.",[4],Does SOX9 phosphorylation increase astrocytic glycolytic flux after nerve injury?,Yes,Yes,
+11,Phosphorylated SOX9 contributes to reactive astrocyte states.,[4],Does phosphorylated SOX9 contribute to reactive astrocyte states?,Yes,Yes,
+12,Phosphorylated SOX9 contributes to neuropathic pain.,[4],Does phosphorylated SOX9 contribute to neuropathic pain?,Yes,Yes,
+13,"In aged mice, astrocytic Sox9 loss reduced hippocampal astrocyte Ca²⁺ activity.",[3],Did astrocytic Sox9 loss reduce hippocampal astrocyte Ca²⁺ activity in aged mice?,Yes,Yes,
+14,"In aged mice, Sox9 overexpression enhanced hippocampal astrocyte Ca²⁺ activity.",[3],Did Sox9 overexpression enhance hippocampal astrocyte Ca²⁺ activity in aged mice?,Yes,Yes,
+15,"In aged mice, Sox9 overexpression promoted Aβ plaque clearance.",[3],Did Sox9 overexpression promote Aβ plaque clearance in aged mice?,Yes,Idk,"Plaque clearance was assessed in AD-model mice, not the aged mice."
+16,"In aged mice, Sox9 overexpression did not affect LTP.",[3],Did Sox9 overexpression leave LTP unaffected in aged mice?,Yes,Yes,
+17,SOX9-positive astrocytes were observed in opossum cortex at P16–18 and P30.,[5],Were SOX9-positive astrocytes observed in opossum cortex at P16–18 and P30?,Yes,Yes,
+18,"In adult mice, SOX9 was expressed almost exclusively in astrocytes outside neurogenic regions.",[5],Was SOX9 expressed almost exclusively in astrocytes outside neurogenic regions in adult mice?,Yes,Yes,

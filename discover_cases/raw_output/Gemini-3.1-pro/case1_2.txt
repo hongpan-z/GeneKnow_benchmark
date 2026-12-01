@@ -1,0 +1,15 @@
+SOX9 is a transcription factor that plays a critical role in both the developmental specification and mature function of astrocytes. During central nervous system development, SOX9 acts as a key determinant of glial fate, actively promoting astrogenesis by inducing the expression of glial marker genes while simultaneously repressing neuronal traits (Stolt et al., 2003). Ectopic expression of SOX9 in neural progenitor cells is even sufficient to drive their differentiation into functional astrocytes that support neuronal maturation (Neyrinck et al., 2021). Beyond its developmental role, SOX9 serves as a highly specific nuclear marker for mature astrocytes throughout the adult brain outside of neurogenic niches (Sun et al., 2017). Unlike many developmental factors, SOX9 expression does not decline with age; instead, it is maintained in the adult brain and is upregulated in reactive astrocytes following injury or in neurodegenerative conditions (Sun et al., 2017). In mature astrocytes, SOX9 is not merely a structural marker but actively regulates gene networks associated with synaptic regulation and immune function, mediating non-cell-autonomous crosstalk between astrocytes, immune cells, and oligodendrocytes to maintain central nervous system homeostasis (Natarajan et al., 2024).
+
+**References**
+
+Natarajan, P., Koupourtidou, C., de Resseguier, T., et al. (2024). Single Cell Deletion of the Transcription Factors Trps1 and Sox9 in Astrocytes Reveals Novel Functions in the Adult Cerebral Cortex. *Glia*, *73*, 737–758. [https://doi.org/10.1002/glia.24645](https://doi.org/10.1002/glia.24645)
+Cited by: 14
+
+Neyrinck, K., Van Den Daele, J., Vervliet, T., et al. (2021). SOX9-induced Generation of Functional Astrocytes Supporting Neuronal Maturation in an All-human System. *Stem Cell Reviews and Reports*, *17*, 1855–1873. [https://doi.org/10.1007/s12015-021-10179-x](https://doi.org/10.1007/s12015-021-10179-x)
+Cited by: 64
+
+Stolt, C. C., Lommes, P., Sock, E., et al. (2003). The Sox9 transcription factor determines glial fate choice in the developing spinal cord. *Genes & Development*, *17*, 1677–1689. [https://doi.org/10.1101/gad.259003](https://doi.org/10.1101/gad.259003)
+Cited by: 827
+
+Sun, W., Cornwell, A., Li, J., et al. (2017). SOX9 Is an Astrocyte-Specific Nuclear Marker in the Adult Brain Outside the Neurogenic Regions. *The Journal of Neuroscience*, *37*, 4493–4507. [https://doi.org/10.1523/jneurosci.3199-16.2017](https://doi.org/10.1523/jneurosci.3199-16.2017)
+Cited by: 459

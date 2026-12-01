@@ -1,0 +1,52 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,C/EBPα is a crucial transcription factor.,[0],Is C/EBPα a crucial transcription factor?,Yes,Yes,
+2,C/EBPα plays a significant role in regulating granulocyte development.,[0],Does C/EBPα play a significant role in regulating granulocyte development?,Yes,Yes,
+3,C/EBPα plays a significant role in regulating monocyte development.,[0],Does C/EBPα play a significant role in regulating monocyte development?,Yes,Yes,
+4,CEBPA is required for the formation of granulocyte-monocyte progenitors.,[0],Is CEBPA required for the formation of granulocyte-monocyte progenitors?,Yes,Yes,
+5,CEBPA is necessary for granulocyte development.,[0],Is CEBPA necessary for granulocyte development?,Yes,Yes,
+6,CEBPA is essential for specification of the granulocytic lineage.,[0],Is CEBPA essential for specification of the granulocytic lineage?,Yes,Yes,
+7,CEBPA dysregulation can lead to abnormal granulopoiesis.,[0],Can CEBPA dysregulation lead to abnormal granulopoiesis?,Yes,Yes,
+8,"CEBPA promotes the expression of genes involved in granulocyte development, such as CEBPE, Gfi1, Ets1, and Klf5.",[0],"Does CEBPA promote expression of genes involved in granulocyte development, such as CEBPE, Gfi1, Ets1, and Klf5?",Yes,Yes,
+9,"The CEBPA gene plays a crucial role in regulating the expression of genes involved in granulocyte differentiation, including HK3 and KLF5.",[3],"Does CEBPA play a crucial role in regulating genes involved in granulocyte differentiation, including HK3 and KLF5?",Yes,Yes,
+10,CEBPA is essential for granulocyte function.,[3],Is CEBPA essential for granulocyte function?,Yes,Idk,"The passage establishes CEBPA's role in granulocyte production, not mature granulocyte function."
+11,CEBPA dysregulation can contribute to granulocytic disorders.,[3],Can CEBPA dysregulation contribute to granulocytic disorders?,Yes,Yes,
+12,CEBPA expression is tightly regulated during granulocytic differentiation.,[2],Is CEBPA expression tightly regulated during granulocytic differentiation?,Yes,Idk,The passage describes stage-specific expression but does not establish how tightly it is regulated.
+13,CEBPA dysregulation has been implicated in various hematological disorders.,[9],Has CEBPA dysregulation been implicated in various hematological disorders?,Yes,Yes,
+14,Mutations in the CEBPA gene have been found in acute myeloid leukemia (AML).,[9],Have mutations in the CEBPA gene been found in acute myeloid leukemia (AML)?,Yes,Yes,
+15,CEBPA has been shown to play a crucial role in AML development.,[9],Has CEBPA been shown to play a crucial role in AML development?,Yes,Idk,"CEBPA mutations contribute to AML formation, but a crucial role is not established."
+16,CEBPA has been shown to play a crucial role in AML progression.,[9],Has CEBPA been shown to play a crucial role in AML progression?,Yes,Idk,The passage does not establish a crucial role in AML progression.
+17,CEBPA has been implicated in regulating cell cycle exit during granulocytic differentiation.,[2],Has CEBPA been implicated in regulating cell cycle exit during granulocytic differentiation?,Yes,Yes,
+18,CEBPA has been implicated in regulating lineage-specification during granulocytic differentiation.,[2],Has CEBPA been implicated in regulating lineage specification during granulocytic differentiation?,Yes,Yes,
+19,CEBPA plays a crucial role in regulating myeloid lineage specification.,[0],Does CEBPA play a crucial role in regulating myeloid lineage specification?,Yes,Yes,
+20,CEBPA knockdown can lead to an increase in monocyte colonies.,[0],Can CEBPA knockdown lead to an increase in monocyte colonies?,Yes,Yes,
+21,CEBPA knockdown can lead to a decrease in granulocyte colonies.,[0],Can CEBPA knockdown lead to a decrease in granulocyte colonies?,Yes,Yes,
+22,CEBPA-dependent lineage specification is involved in regulating myeloid development.,[9],Is CEBPA-dependent lineage specification involved in regulating myeloid development?,Yes,Yes,
+23,CEBPA is a critical regulator of myeloid development.,[9],Is CEBPA a critical regulator of myeloid development?,Yes,Yes,
+24,CEBPA directs granulocyte differentiation.,[9],Does CEBPA direct granulocyte differentiation?,Yes,Yes,
+25,CEBPA directs monocyte differentiation.,[9],Does CEBPA direct monocyte differentiation?,Yes,Yes,
+26,CEBPA dysregulation is a common feature in acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL).,[9],Is CEBPA dysregulation a common feature in acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL)?,Yes,Idk,The passage does not establish that CEBPA dysregulation is common in ALL.
+27,CEBPA is involved in regulating adipocyte differentiation via long-range loop formation.,[6],Is CEBPA involved in regulating adipocyte differentiation via long-range loop formation?,Yes,Yes,
+28,CEBPA is involved in regulating adipose tissue development via long-range loop formation.,[6],Is CEBPA involved in regulating adipose tissue development via long-range loop formation?,Yes,Yes,
+29,CEBPA restricts alveolar type 2 (AT2) cell plasticity during development and injury-repair.,[8],Does CEBPA restrict alveolar type 2 (AT2) cell plasticity during development and injury-repair?,Yes,Yes,
+30,CEBPA is a target of EVI1.,[7],Is CEBPA a target of EVI1?,Yes,Yes,
+31,CEBPA dysregulation can contribute to leukemia.,[7],Can CEBPA dysregulation contribute to leukemia?,Yes,Yes,
+32,EVI1 is a zinc finger oncoprotein.,[7],Is EVI1 a zinc finger oncoprotein?,Yes,Yes,
+33,EVI1 interferes with myeloid maturation by suppressing CEBPA transcription through binding to two far downstream regulatory elements.,[7],Does EVI1 interfere with myeloid maturation by suppressing CEBPA transcription through binding to two far downstream regulatory elements?,Yes,Yes,
+34,CEBPA dysregulation can lead to a block in myeloid maturation.,[0],Can CEBPA dysregulation lead to a block in myeloid maturation?,Yes,Yes,
+35,The basic leucine zipper transcription factor CCAAT/enhancer binding protein alpha (CEBPA) codes for a critical regulator during neutrophil differentiation.,[3],Does CEBPA code for a critical regulator during neutrophil differentiation?,Yes,Yes,
+36,Aberrant expression or function of CCAAT/enhancer binding protein alpha (CEBPA) contributes to the development of acute myeloid leukemia (AML).,[3],Can aberrant expression or function of CEBPA contribute to the development of acute myeloid leukemia (AML)?,Yes,Yes,
+37,CEBPA is required for the formation of granulocytes.,[0],Is CEBPA required for the formation of granulocytes?,Yes,Yes,
+38,The interaction between CEBPA and EVI1 is crucial for regulating myeloid differentiation.,[7],Is the interaction between CEBPA and EVI1 crucial for regulating myeloid differentiation?,Yes,Yes,
+39,Dysregulation of the interaction between CEBPA and EVI1 can contribute to leukemia development.,[7],Can dysregulation of the interaction between CEBPA and EVI1 contribute to leukemia development?,Yes,Yes,
+40,Repression of CEBPA by EVI1 is necessary for leukemia development.,[7],Is repression of CEBPA by EVI1 necessary for leukemia development?,Yes,Idk,The passage does not establish that CEBPA repression is necessary for leukemia development.
+41,AT2 cells undergo transcriptional maturation postnatally.,[0],Do AT2 cells undergo transcriptional maturation postnatally?,Yes,Idk,The passage does not discuss AT2 cells.
+42,AT2 cells undergo epigenetic maturation postnatally.,[0],Do AT2 cells undergo epigenetic maturation postnatally?,Yes,Idk,The passage does not discuss AT2 cells.
+43,CEBPA promotes the AT2 program by recruiting the lung lineage TF NKX2-1.,[0],Does CEBPA promote the AT2 program by recruiting the lung lineage TF NKX2-1?,Yes,Idk,The passage does not discuss AT2 cells or NKX2-1.
+44,The temporal change in CEBPA-dependent plasticity reflects AT2 cell developmental history.,[0],Does the temporal change in CEBPA-dependent plasticity reflect AT2 cell developmental history?,Yes,Idk,The passage does not discuss AT2 cells or their developmental history.
+45,CEBPA is dysregulated in over half of patients with acute myeloid leukemia (AML).,[9],Is CEBPA dysregulated in over half of patients with acute myeloid leukemia (AML)?,Yes,Yes,
+46,"C/EBPα expression is suppressed as a result of common leukemia-associated genetic and epigenetic alterations, such as AML1-ETO, BCR-ABL, FLT3-ITD, or CEBPA promoter methylation.",[9],"Is C/EBPα expression suppressed by common leukemia-associated genetic and epigenetic alterations, such as AML1-ETO, BCR-ABL, FLT3-ITD, or CEBPA promoter methylation?",Yes,Yes,
+47,10–15% of patients with AML with intermediate risk cytogenetics are characterized by mutations of the CEBPA gene.,[9],Are 10–15% of patients with AML and intermediate-risk cytogenetics characterized by CEBPA gene mutations?,Yes,Yes,
+48,CEBPα regulates the expression of genes involved in granulocyte differentiation.,[1];[2],Does CEBPα regulate the expression of genes involved in granulocyte differentiation?,Yes,Yes,
+49,CEBPα is involved in regulating myeloid lineage specification.,[1];[2],Is CEBPα involved in regulating myeloid lineage specification?,Yes,Yes,
+50,"CEBPα is a target of EVI1, an oncoprotein involved in leukemia.",[7],"Is CEBPα a target of EVI1, an oncoprotein involved in leukemia?",Yes,Yes,
+51,CEBPα dysregulation is associated with AML and ALL.,[9],Is CEBPα dysregulation associated with AML and ALL?,Yes,Yes,

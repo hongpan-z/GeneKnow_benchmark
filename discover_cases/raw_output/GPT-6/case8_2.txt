@@ -1,0 +1,47 @@
+### **Synopsis**
+
+RUNX2 (runt-related transcription factor 2), historically designated Cbfa1 or Osf2, is a transcription factor that regulates osteoblast differentiation and bone formation. Ducy et al. (1997) demonstrated that RUNX2 binds to a regulatory element in the osteocalcin promoter and that its forced expression in nonosteoblastic cells induces the expression of osteoblast-associated genes.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Targeted disruption of *Runx2* in mice resulted in arrested osteoblast maturation and a complete absence of bone formation, establishing its requirement for normal osteoblast differentiation during embryonic development (Komori et al., 1997).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Conversely, transgenic overexpression of *Runx2* in mouse osteoblasts impaired bone matrix production and mineralization, reduced the number of mature osteoblasts and osteocytes, and caused osteopenia with multiple fractures (Liu et al., 2001).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Conditional inactivation of *Runx2* in committed mouse osteoblasts reduced postnatal bone formation, impaired collagen organization within the extracellular matrix, and decreased skeletal stiffness (Adhami et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://onlinelibrary.wiley.com\&sz=32)
+
+Wiley Online Library
+
+&#x20;Furthermore, these conditional mutants exhibited approximately 50–60% lower expression of bone sialoprotein and osteocalcin at one month of age, alongside reduced expression of the osteoblast-associated transcription factor SP7 (Adhami et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://onlinelibrary.wiley.com\&sz=32)
+
+Wiley Online Library
+
+&#x20;These experimental findings directly establish RUNX2 involvement in osteoblast differentiation, maturation, gene expression, and postnatal bone formation within the investigated models.
+
+
+
+### **References (APA 7th edition)**
+
+Adhami, M. D., Rashid, H., Chen, H., Clarke, J. C., Yang, Y., & Javed, A. (2015). Loss of Runx2 in committed osteoblasts impairs postnatal skeletogenesis. *Journal of Bone and Mineral Research, 30*(1), 71–82. [https://doi.org/10.1002/jbmr.2321](https://doi.org/10.1002/jbmr.2321?utm_source=chatgpt.com)
+
+Ducy, P., Zhang, R., Geoffroy, V., Ridall, A. L., & Karsenty, G. (1997). Osf2/Cbfa1: A transcriptional activator of osteoblast differentiation. *Cell, 89*(5), 747–754. [https://doi.org/10.1016/S0092-8674(00)80257-3](https://doi.org/10.1016/S0092-8674\(00\)80257-3?utm_source=chatgpt.com)
+
+Komori, T., Yagi, H., Nomura, S., Yamaguchi, A., Sasaki, K., Deguchi, K., Shimizu, Y., Bronson, R. T., Gao, Y. H., Inada, M., Sato, M., Okamoto, R., Kitamura, Y., Yoshiki, S., & Kishimoto, T. (1997). Targeted disruption of Cbfa1 results in a complete lack of bone formation owing to maturational arrest of osteoblasts. *Cell, 89*(5), 755–764. [https://doi.org/10.1016/S0092-8674(00)80258-5](https://doi.org/10.1016/S0092-8674\(00\)80258-5?utm_source=chatgpt.com)
+
+Liu, W., Toyosawa, S., Furuichi, T., Kanatani, N., Yoshida, C., Liu, Y., Himeno, M., Narai, S., Yamaguchi, A., & Komori, T. (2001). Overexpression of Cbfa1 in osteoblasts inhibits osteoblast maturation and causes osteopenia with multiple fractures. *Journal of Cell Biology, 155*(1), 157–166. [https://doi.org/10.1083/jcb.200105052](https://doi.org/10.1083/jcb.200105052?utm_source=chatgpt.com)
+
+**Evidence limitation:** All four references are primary research articles. The synopsis is restricted to their reported experimental findings and does not extrapolate mouse phenotypes to human osteoblasts.

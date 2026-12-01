@@ -21,6 +21,13 @@ from openai import OpenAI
 from jsonschema import validate
 from html_processing import extract_full_text_from_html_file
 from markdown_processing import extract_full_text_from_markdown_file
+from paper_availability import (
+    STATUS_SUMMARY_ONLY,
+    assess_paper_availability,
+    load_summary_only_manifest,
+    resolve_manifest_path,
+    value_is_false,
+)
 from token_tracker import TokenTracker
 
 
@@ -128,6 +135,26 @@ def check_papers_exist(references_df: pd.DataFrame, papers_path: str) -> None:
     if missing:
         print(f"Error: Missing paper files for hash_ids: {', '.join(missing)}")
         sys.exit(1)
+
+
+def reference_is_summary_only(ref_row, has_full_text_column: bool,
+                              papers_path: str, manifest: dict) -> tuple:
+    """
+    Return (is_summary_only, reason) for a reference row.
+
+    A populated ``full_text`` column is authoritative. When it is missing or
+    blank, fall back to the manifest/size/word heuristic.
+    """
+    if has_full_text_column:
+        value = ref_row.get('full_text')
+        if value_is_false(value):
+            return True, "full_text=false"
+        if str(value).strip().lower() == "true":
+            return False, "full_text=true"
+
+    status, source = assess_paper_availability(
+        ref_row.get('hash_id'), papers_path, manifest)
+    return status == STATUS_SUMMARY_ONLY, source
 
 
 def get_claims_for_reference(claims_df: pd.DataFrame, citation,
@@ -266,7 +293,7 @@ Return [] if there's no question in the input.
 
 
 def verify_claims(claims_file: str, references_path: str, papers_path: str,
-                  model: str = "gpt-5-mini") -> None:
+                  model: str = "gpt-6.1-terra") -> None:
     """
     Main verification logic.
 
@@ -296,6 +323,12 @@ def verify_claims(claims_file: str, references_path: str, papers_path: str,
         sys.exit(1)
     references_df = pd.read_csv(ref_file)
 
+    manifest_path = resolve_manifest_path(papers_path)
+    summary_manifest = load_summary_only_manifest(manifest_path)
+    if summary_manifest:
+        print(f"Loaded {len(summary_manifest)} summary-only papers from: {manifest_path}")
+    has_full_text_column = 'full_text' in references_df.columns
+
     # Check all papers exist
     print("Checking paper files...")
     check_papers_exist(references_df, papers_path)
@@ -307,6 +340,7 @@ def verify_claims(claims_file: str, references_path: str, papers_path: str,
 
     # Track which claims have been answered "yes" (using claim IDs, not df indices)
     claims_answered_yes_ids = set()
+    skipped_summary_only = 0
 
     # Process each reference
     for idx in references_df.index:
@@ -326,6 +360,18 @@ def verify_claims(claims_file: str, references_path: str, papers_path: str,
             print(f"Skipping {citation} - no paper file")
             continue
 
+        hash_id_str = str(hash_id).strip()
+
+        # Summary-only papers cannot support claim verification.
+        summary_only, reason = reference_is_summary_only(
+            ref_row, has_full_text_column, papers_path, summary_manifest)
+        if summary_only:
+            skipped_summary_only += 1
+            print(
+                f"Skipping {citation} ({hash_id_str}) - "
+                f"summary-only source ({reason})")
+            continue
+
         # Find claims for this reference that haven't been answered "yes"
         claim_info = get_claims_for_reference(claims_df, citation,
                                               claims_answered_yes_ids)
@@ -334,7 +380,6 @@ def verify_claims(claims_file: str, references_path: str, papers_path: str,
             print(f"Skipping {citation} - no remaining claims to verify")
             continue
 
-        hash_id_str = str(hash_id).strip()
         print(
             f"\nProcessing {citation} ({hash_id_str}): {len(claim_info)} claims")
 
@@ -406,9 +451,14 @@ def verify_claims(claims_file: str, references_path: str, papers_path: str,
     # Calculate and display final statistics
     total_claims = len(claims_df)
     yes_count = len(claims_answered_yes_ids)
+    non_verifiable = int(
+        (claims_df['paper_answer'].astype(str).str.strip() == "").sum())
     percentage = (yes_count / total_claims * 100) if total_claims > 0 else 0
     print(
         f"\nResults: {yes_count} out of {total_claims} claims verified Yes ({percentage:.1f}%)")
+    print(
+        f"Skipped {skipped_summary_only} summary-only reference(s); "
+        f"{non_verifiable} claim(s) left non-verifiable")
 
     # Print token report
     tracker.print_report()
@@ -432,8 +482,8 @@ def main():
     )
     parser.add_argument(
         "--model",
-        default="gpt-5-mini",
-        help="LLM model to use (default: gpt-5-mini)"
+        default="gpt-6.1-terra",
+        help="LLM model to use (default: gpt-6.1-terra)"
     )
 
     args = parser.parse_args()

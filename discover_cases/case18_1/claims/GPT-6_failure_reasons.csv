@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,The rs7903146 T allele exhibited greater chromatin accessibility in pancreatic β-cell lines than the C allele.,"(Gaulton et al., 2010)",Idk,wrong_fact,"The paper measured chromatin accessibility in human islet samples, not β-cell lines."
+9,Experimental silencing of *TCF7L2* in rodent islets and β-cell lines decreased Munc18-1 expression.,"(da Silva Xavier et al., 2009)",Idk,overstated,"Munc18-1 decreased in mouse islets, but the paper does not establish the effect in β-cell lines."
+10,Experimental silencing of *TCF7L2* in rodent islets and β-cell lines decreased ZnT8 expression.,"(da Silva Xavier et al., 2009)",Idk,overstated,"ZnT8 decreased in mouse islets, but the paper does not establish the effect in β-cell lines."
+11,Experimental silencing of *TCF7L2* in rodent islets and β-cell lines impaired insulin granule fusion.,"(da Silva Xavier et al., 2009)",Idk,overstated,"Fusion impairment was shown in islet cells, but the paper does not establish the effect in β-cell lines."

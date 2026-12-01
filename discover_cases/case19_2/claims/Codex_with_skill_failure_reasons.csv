@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,"In peripheral neuroblastoma, FOXR2 supports tumor cell fitness by stabilizing MYCN protein.",[1],Idk,overstated,The paper supports FOXR2 effects and MYCN stabilization but does not establish that stabilization mediates effects on cell fitness.
+8,FOXR2 expression was reported as an independent prognostic factor in three primary-tumor datasets of peripheral neuroblastoma.,[1],No,wrong_fact,"Independent prognostic analyses included two datasets, not three; TARGET was excluded."

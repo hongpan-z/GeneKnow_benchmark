@@ -1,0 +1,16 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,MYOD1 (MyoD) is a transcription factor.,"(Davis et al., 1987)",Is MYOD1 (MyoD) a transcription factor?,Yes,Idk,The passage does not identify MyoD as a transcription factor.
+2,The functional relationship between MYOD1 (MyoD) and skeletal muscle cells has been shown directly in cultured cells and in mice.,"(Davis et al., 1987)",Has the functional relationship between MYOD1 (MyoD) and skeletal muscle cells been shown directly in cultured cells and mice?,Yes,No,Its function in normal myogenesis in mice has not been proven.
+3,C3H10T1/2 fibroblasts do not normally express MyoD.,"(Davis et al., 1987)",Do C3H10T1/2 fibroblasts normally lack MyoD expression?,Yes,Yes,
+4,"When MyoD is expressed from a transfected cDNA in C3H10T1/2 fibroblasts, the fibroblasts become stable myoblasts.","(Davis et al., 1987)",Do C3H10T1/2 fibroblasts become stable myoblasts when MyoD is expressed from transfected cDNA?,Yes,Yes,
+5,"Forcing MyoD expression in primary fibroblasts and in melanoma, neuroblastoma, liver and adipocyte cell lines switched on muscle-specific proteins.","(Weintraub et al., 1989)","Did forced MyoD expression switch on muscle-specific proteins in primary fibroblasts and melanoma, neuroblastoma, liver, and adipocyte cell lines?",Yes,Yes,
+6,"MyoD binds DNA at specific sequences, including the muscle creatine kinase enhancer.","(Lassar et al., 1989)","Does MyoD bind specific DNA sequences, including the muscle creatine kinase enhancer?",Yes,Yes,
+7,"MyoD needs a region resembling Myc to bind DNA at specific sequences, including the muscle creatine kinase enhancer.","(Lassar et al., 1989)","Does MyoD need a region resembling Myc to bind specific DNA sequences, including the muscle creatine kinase enhancer?",Yes,Yes,
+8,Mice lacking MyoD were viable.,"(Rudnicki et al., 1992)",Were mice lacking MyoD viable?,Yes,Yes,
+9,Mice lacking MyoD had apparently normal muscle.,"(Rudnicki et al., 1992)",Did mice lacking MyoD have apparently normal muscle?,Yes,Yes,
+10,Mice lacking MyoD made more Myf-5 mRNA.,"(Rudnicki et al., 1992)",Did mice lacking MyoD produce more Myf-5 mRNA?,Yes,Yes,
+11,Mice lacking both MyoD and Myf-5 had no skeletal muscle.,"(Rudnicki et al., 1993)",Did mice lacking both MyoD and Myf-5 have no skeletal muscle?,Yes,Yes,
+12,Mice lacking both MyoD and Myf-5 had no detectable muscle-specific mRNAs.,"(Rudnicki et al., 1993)",Did mice lacking both MyoD and Myf-5 have no detectable muscle-specific mRNAs?,Yes,Yes,
+13,At least one of MyoD and Myf-5 is required for skeletal muscle.,"(Rudnicki et al., 1993)",Is at least one of MyoD and Myf-5 required for skeletal muscle?,Yes,Yes,
+14,Adult MyoD-deficient mice were severely impaired in regenerating injured muscle.,"(Megeney et al., 1996)",Were adult MyoD-deficient mice severely impaired in regenerating injured muscle?,Yes,,
+15,Myogenic cell proliferation during muscle regeneration was strikingly reduced in adult MyoD-deficient mice.,"(Megeney et al., 1996)",Was myogenic cell proliferation during muscle regeneration strikingly reduced in adult MyoD-deficient mice?,Yes,,

@@ -1,0 +1,10 @@
+## Synopsis
+
+FOXP3 is essential for establishing Treg-specific chromatin contacts but has little effect on maintaining mature Treg 3D structure [1]. Loss of FOXP3 reduces Treg-specific contacts and increases Tcon-specific contacts, whereas disrupting FOXP3 dimerization leaves Treg architecture unchanged [1]. During intrathymic Treg development, TET-mediated CNS2 demethylation permits FOXP3 binding and positive feedback, reinforcing Foxp3 expression [2]. In obese VAT, inflammatory cytokines and IL-2 deprivation may disrupt the CNS2 regulatory axis, reducing FOXP3 and accompanying Treg destabilization [2]. FOXP3 is required for Treg differentiation, but FOXP3 expression alone does not establish Treg identity [3]. In mature Tregs, continued FOXP3 expression is required for suppressive function and limits Th17 differentiation by inhibiting RORγt [3]. During thymic development, TET enzymes and HATs modify the Foxp3 locus to induce and maintain FOXP3, followed by establishment of a Treg-specific gene-expression profile [4]. Without these modifications, Treg cells can lose FOXP3 and gain IL-17 expression [4].
+
+## References
+
+- [1] Liu, Z., Lee, D. S., Liang, Y., Zheng, Y., & Dixon, J. R. (2023). Foxp3 orchestrates reorganization of chromatin architecture to establish regulatory T cell identity. <i>Nat Commun</i>, <i>14(1)</i>, 6943. https://doi.org/10.1038/s41467-023-42647-y
+- [2] Yilmazer, A., Zevla, D. M., & Kretschmer, K. (2025). Regulatory T cell transdifferentiation as a driver of obesity and diabetes. <i>Front Immunol</i>, <i>16</i>, 1698285. https://doi.org/10.3389/fimmu.2025.1698285
+- [3] Li, X., & Zheng, Y. (2015). Regulatory T cell identity: formation and maintenance. <i>Trends Immunol</i>, <i>36(6)</i>, 344-353. https://doi.org/10.1016/j.it.2015.04.006
+- [4] Joudi, A. M., Reyes, F. l. o. r. e. s. C. P., & Singer, B. D. (2022). Epigenetic Control of Regulatory T Cell Stability and Function: Implications for Translation. <i>Front Immunol</i>, <i>13</i>, 861607. https://doi.org/10.3389/fimmu.2022.861607

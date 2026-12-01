@@ -1,0 +1,39 @@
+### **Synopsis**
+
+NEUROD1 (NeuroD) is a basic helix-loop-helix transcription factor experimentally demonstrated to regulate neuronal differentiation, survival, maturation, and dendritic development in specific vertebrate models. During embryonic development, NeuroD is transiently expressed in subsets of central and peripheral nervous system neurons undergoing terminal differentiation. Ectopic NeuroD expression in *Xenopus* embryos induces premature differentiation of neuronal precursors and converts presumptive epidermal cells into neurons (Lee et al., 1995).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In mice, NeuroD deficiency disrupts the differentiation of postnatally generated cerebellar and hippocampal granule neurons, resulting in neuronal death and substantial reductions in granule cell populations (Miyata et al., 1999).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Conditional deletion of Neurod1 in adult mouse neural stem cells reduces newly generated neurons in the hippocampus and olfactory bulb, demonstrating a cell-intrinsic requirement for Neurod1 in newborn neuronal survival and maturation (Gao et al., 2009).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;Furthermore, NeuroD knockdown in primary cerebellar granule neurons impairs dendrite formation and maintenance without disrupting axonal development. Calcium/calmodulin-dependent protein kinase II (CaMKII) phosphorylates NeuroD at specific residues, including serine 336, promoting activity-dependent dendritic growth (Gaudillière et al., 2004).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;These experimental findings establish specific functions of NEUROD1 in the neuronal populations examined but do not establish equivalent requirements across all neuronal subtypes or species.
+
+
+
+### **References (APA 7th edition)**
+
+Gao, Z., Ure, K., Ables, J. L., Lagace, D. C., Nave, K.-A., Goebbels, S., Eisch, A. J., & Hsieh, J. (2009). Neurod1 is essential for the survival and maturation of adult-born neurons. *Nature Neuroscience, 12*(9), 1090–1092. [https://doi.org/10.1038/nn.2385](https://doi.org/10.1038/nn.2385?utm_source=chatgpt.com)
+
+Gaudillière, B., Konishi, Y., de la Iglesia, N., Yao, G. L., & Bonni, A. (2004). A CaMKII-NeuroD signaling pathway specifies dendritic morphogenesis. *Neuron, 41*(2), 229–241. [https://doi.org/10.1016/S0896-6273(03)00841-9](https://doi.org/10.1016/S0896-6273\(03\)00841-9?utm_source=chatgpt.com)
+
+Lee, J. E., Hollenberg, S. M., Snider, L., Turner, D. L., Lipnick, N., & Weintraub, H. (1995). Conversion of Xenopus ectoderm into neurons by NeuroD, a basic helix-loop-helix protein. *Science, 268*(5212), 836–844. [https://doi.org/10.1126/science.7754368](https://doi.org/10.1126/science.7754368?utm_source=chatgpt.com)
+
+Miyata, T., Maeda, T., & Lee, J. E. (1999). NeuroD is required for differentiation of the granule cells in the cerebellum and hippocampus. *Genes & Development, 13*(13), 1647–1652. [https://doi.org/10.1101/gad.13.13.1647](https://doi.org/10.1101/gad.13.13.1647?utm_source=chatgpt.com)

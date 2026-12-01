@@ -1,0 +1,12 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NEUROD1 is implicated in neuronal development.,[1];[2];[3],Is NEUROD1 implicated in neuronal development?,Yes,Yes,
+2,NEUROD1 is implicated in lineage progression.,[1];[2];[3],Is NEUROD1 implicated in lineage progression?,Yes,Yes,
+3,"NEUROD1 activation, alongside other neuron-specific transcription factors, is important for transforming somatic cells into neurons.",[1],"Is NEUROD1 activation, alongside other neuron-specific transcription factors, important for transforming somatic cells into neurons?",Yes,Yes,
+4,NEUROD1 expression was associated with abundant reporter-positive neurons traced to endogenous neurons.,[4],Was NEUROD1 expression associated with abundant reporter-positive neurons traced to endogenous neurons?,Yes,Yes,
+5,Mutant results argue against cell-fate conversion in the context of NEUROD1 expression.,[4],Do mutant results argue against cell-fate conversion in the context of NEUROD1 expression?,Yes,Yes,
+6,Mutant results suggest that NEUROD1 modulates hGFAP promoter specificity in cis.,[4],Do mutant results suggest that NEUROD1 modulates hGFAP promoter specificity in cis?,Yes,Idk,Co-injection and co-packaging results suggest cis-regulation; the mutant results do not establish it.
+7,NEUROD1 is a neuronal and neuroendocrine-lineage transcription factor.,[3],Is NEUROD1 a neuronal and neuroendocrine-lineage transcription factor?,Yes,Yes,
+8,The NEUROD1 motif was enriched in SMARCA4 ChIP-seq peaks.,[3],Was the NEUROD1 motif enriched in SMARCA4 ChIP-seq peaks?,Yes,Yes,
+9,NEUROD1 and ASCL1 were used to identify common downstream targets suggested to support the neuroendocrine phenotype.,[3],Were NEUROD1 and ASCL1 used to identify common downstream targets suggested to support the neuroendocrine phenotype?,Yes,Yes,
+10,NEUROD1 and ASCL1 were used to identify common downstream targets suggested to support neuronal development.,[3],Were NEUROD1 and ASCL1 used to identify common downstream targets suggested to support neuronal development?,Yes,Yes,
+11,"During adult neurogenesis, NEUROD1 and ASCL1 occur at different stages as progenitors transition to neurons.",[2],"During adult neurogenesis, do NEUROD1 and ASCL1 occur at different stages as progenitors transition to neurons?",Yes,Idk,The passage mentions a temporal relationship but does not specify different stages.

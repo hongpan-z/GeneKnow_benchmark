@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+7,NEUROD1 expression initiates the transcription of mature neuronal markers in neuroprogenitor cells.,"(Boutin et al., 2009)",Idk,overstated,The paper reports marker expression but does not establish that NEUROD1 initiates their transcription.

@@ -1,0 +1,15 @@
+Neurogenic differentiation 1 (NEUROD1) is a basic helix-loop-helix transcription factor that acts as a fundamental regulator of neuronal cell lineage commitment, differentiation, and terminal maturation. Within the developing nervous system, NEUROD1 intrinsically initiates the differentiation of pluripotent stem cells into neural progenitors (Choi et al., 2020) and is both necessary and sufficient to drive the key morphological steps of terminal neuronal differentiation (Boutin et al., 2009). Functionally, NEUROD1 operates as a pioneer factor capable of binding to regulatory sequences embedded in closed heterochromatin (Pavlinkova & Smolik, 2024). By facilitating the replacement of inactive H3K27me3 histone marks with transcriptionally active H3K27ac marks, NEUROD1 increases chromatin accessibility to robustly induce neuronal fate programs (Pavlinkova & Smolik, 2024). Beyond its developmental role, NEUROD1 exhibits significant cellular reprogramming capabilities; its ectopic expression in vivo can successfully convert reactive glial cells—such as astrocytes—directly into functional, mature neurons following central nervous system injury (Puls et al., 2020). Consequently, NEUROD1 orchestrates both the epigenetic initiation of neurogenesis and the functional maturation of newly generated neurons. For additional structural or associative data, one may reference the "Gene-context relationship" file.
+
+**References**
+
+Boutin, C., Hardt, O., de Chevigny, A., et al. (2009). NeuroD1 induces terminal neuronal differentiation in olfactory neurogenesis. *Proceedings of the National Academy of Sciences*, *107*, 1201–1206. [https://doi.org/10.1073/pnas.0909015107](https://doi.org/10.1073/pnas.0909015107)
+Cited by: 205
+
+Choi, W., Hwang, J., Cho, A., et al. (2020). NEUROD1 Intrinsically Initiates Differentiation of Induced Pluripotent Stem Cells into Neural Progenitor Cells. *Molecules and Cells*, *43*, 1011–1022. [https://doi.org/10.14348/molcells.2020.0207](https://doi.org/10.14348/molcells.2020.0207)
+Cited by: 22
+
+Pavlinkova, G., & Smolik, O. (2024). NEUROD1: transcriptional and epigenetic regulator of human and mouse neuronal and endocrine cell lineage programs. *Frontiers in Cell and Developmental Biology*, *12*. [https://doi.org/10.3389/fcell.2024.1435546](https://doi.org/10.3389/fcell.2024.1435546)
+Cited by: 29
+
+Puls, B., Ding, Y., Zhang, F., et al. (2020). Regeneration of Functional Neurons After Spinal Cord Injury via in situ NeuroD1-Mediated Astrocyte-to-Neuron Conversion. *Frontiers in Cell and Developmental Biology*, *8*. [https://doi.org/10.3389/fcell.2020.591883](https://doi.org/10.3389/fcell.2020.591883)
+Cited by: 128

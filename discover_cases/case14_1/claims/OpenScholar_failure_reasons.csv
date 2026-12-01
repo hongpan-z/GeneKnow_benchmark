@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+11,KLF4 downregulation promotes CSC properties in CRC.,[1],No,wrong_fact,"The paper reports that KLF4 targeting suppresses cancer stemness, opposite to the claim."
+12,KLF4 downregulation promotes resistance to radiotherapy in CRC.,[1],No,wrong_fact,"The paper reports that KLF4 downregulation attenuates radioresistance, opposite to the claim."
+16,KLF4 overexpression can restore oxaliplatin response in oxaliplatin-resistant CRC cells.,[3],Idk,evidence_absent,The passage does not test whether KLF4 overexpression restores oxaliplatin response.
+24,KLF4 has potential as a therapeutic target in CRC treatment.,[5];[6],Idk,evidence_absent,The passage does not discuss KLF4 as a potential therapeutic target in colorectal cancer.

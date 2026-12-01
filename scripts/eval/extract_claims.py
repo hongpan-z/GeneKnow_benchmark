@@ -2,6 +2,9 @@
 """
 Extract atomic, checkable claims from synopsis files with their supporting citations.
 
+Each claim is paired with the first citation group that appears after its source
+text, even when the citation is in a later sentence.
+
 Usage:
     python extract_claims.py --input <input_file> --output_dir <output_dir>
 """
@@ -36,7 +39,7 @@ def read_input_file(file_path: str) -> str:
         return f.read()
 
 
-def extract_claims_with_citations(text: str, client: OpenAI, model: str = "gpt-5-mini") -> list:
+def extract_claims_with_citations(text: str, client: OpenAI, model: str = "gpt-6.1-terra") -> list:
     """
     Extract atomic claims with their citations from the text using OpenAI API.
 
@@ -60,7 +63,21 @@ Instructions:
 - Split long or compound sentences into multiple claims.
 - Each claim must be self-contained and interpretable in isolation, restate necessary constraints, context, and entity names explicitly
 - Use the fewest non-overlapping claims needed to fully cover the text.
-- In the 'citation' field, output the in-text citation(s) that support each claim, or an empty string if a claim is not followed by any citation.
+
+Citation assignment:
+- Use the synopsis body for citation position; do not assign citations from the reference list.
+- For each claim, assign the in-text citation group attached to the claim's own source sentence, whether it appears before the claim (e.g. "Smith et al. (2020) found...") or after it (e.g. "... (Smith et al., 2020)").
+- If the claim's own source sentence contains no citation, first check whether the sentence is strongly connected to the immediately preceding sentence (e.g. it begins with or uses "This/These", "Such", "Therefore", "Thus", "Consequently", "Accordingly", "Moreover", "Furthermore", "These findings suggest", "Taken together", "Overall", "In conclusion", or otherwise continues the preceding sentence's idea). If so, assign the citation group attached to the immediately preceding sentence (leading or trailing), including all citations in that group. Otherwise, assign the nearest in-text citation group that appears AFTER the sentence. Do not use a citation that appears before the sentence unless it belongs to that logically connected preceding sentence.
+- If the immediately preceding sentence also has no citation, do not chain further back; apply the nearest-citation-after fallback.
+- If no citation appears after the sentence, output an empty string.
+- If the claim spans multiple sentences, use the citation from the sentence that states the claim's main proposition; if that sentence has no citation, apply the preceding-sentence check first, then the nearest-citation-after fallback.
+- Multiple claims from the same source sentence may share the same citation group.
+
+Examples:
+- "FOXA1 mutations have been linked to oncogenic features [9]. These findings suggest that targeting FOXA1 is promising."
+  -> claim "Targeting FOXA1 is promising" -> "[9]" (strong backward link via "These findings suggest"; use the preceding sentence's citation, not the next citation).
+- "Patients were enrolled across sites. Outcomes were measured at 12 weeks (Smith et al., 2020)."
+  -> claim "Patients were enrolled across sites" -> "(Smith et al., 2020)" (no strong backward link and no previous citation; use the nearest citation after the sentence).
 
 IMPORTANT - Citation Format:
 - a variety of in-text citation formats could exist: e.g. [1], [2], (1), [1,2], [1-3], (Smith et al., 2020)
@@ -174,8 +191,8 @@ def main():
     )
     parser.add_argument(
         '--model',
-        default='gpt-5-mini',
-        help='OpenAI model to use (default: gpt-5-mini)'
+        default='gpt-6.1-terra',
+        help='OpenAI model to use (default: gpt-6.1-terra)'
     )
 
     args = parser.parse_args()

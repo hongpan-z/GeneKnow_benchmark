@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+11,SOX9 expression did not decrease with aging in adult mouse and human brain.,"(Sun et al., 2017)",Idk,overstated,"The paper examined aging in mice but did not assess human aging, so it cannot support the claim’s human-brain scope."

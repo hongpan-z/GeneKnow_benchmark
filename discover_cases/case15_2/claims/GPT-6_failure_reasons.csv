@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,FOXA1 regulates cellular proliferation in experimental models of prostate cancer.,"(Sahu et al., 2011)",Idk,overstated,The paper identifies proliferation-related pathways but does not assess cellular proliferation.
+3,FOXA1 regulates metastatic behavior in experimental models of prostate cancer.,"(Sahu et al., 2011)",Idk,ambiguous_or_inconclusive,The paper suggests a possible role in metastasis but does not test metastatic behavior.
+7,Silencing FOXA1 in LNCaP cells decreases AR activity through increased expression of insulin-like growth factor-binding protein 3 (IGFBP-3).,"(Imamura et al., 2012)",Idk,overstated,The passage does not establish that IGFBP-3 mediates the decrease in AR activity.

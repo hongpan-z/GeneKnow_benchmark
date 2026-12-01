@@ -1,0 +1,18 @@
+PU.1, encoded by the *Spi1* gene, is an ETS-family transcription factor essential for the development and differentiation of myeloid cells, including macrophages. Mechanistically, PU.1 functions as a pioneer factor in macrophages, possessing the distinct ability to bind directly to closed chromatin and displace nucleosomes, thereby establishing an open cis-regulatory landscape that permits subsequent transcription factor binding. During hematopoietic differentiation, PU.1 directs tissue-specific expression of critical survival genes by directly binding and transactivating the promoter of the macrophage colony-stimulating factor (M-CSF) receptor. Beyond its role in initial lineage commitment, PU.1 remains continuously required in mature macrophages to mediate effector functions during innate immune responses. In inflammatory contexts, it positively regulates the transcription of essential innate immunity genes, including those encoding Toll-like receptor 4 (TLR4) and cyclooxygenase-2 (COX-2). Additional broader network associations are outlined in the Gene-context relationship file, but the peer-reviewed empirical evidence strictly characterizes PU.1 as a master pioneer factor and direct transcriptional activator governing both the ontogeny and the inflammatory efficacy of macrophages.
+
+**References**
+
+Joo, M., Kwon, M., Azim, A. C., Sadikot, R. T., Blackwell, T. S., & Christman, J. W. (2008). Genetic determination of the role of PU.1 in macrophage gene expression. *Biochemical and Biophysical Research Communications*, *372*, 97–102. [https://doi.org/10.1016/j.bbrc.2008.04.189](https://doi.org/10.1016/j.bbrc.2008.04.189)
+Cited by: 13
+
+Karpurapu, M., Kakarala, K. K., Chung, S., Nie, Y., Koley, A., Dougherty, P., & Christman, J. W. (2024). Epigallocatechin gallate regulates the myeloid-specific transcription factor PU.1 in macrophages. *PLOS ONE*, *19*, e0301904. [https://doi.org/10.1371/journal.pone.0301904](https://doi.org/10.1371/journal.pone.0301904)
+Cited by: 4
+
+Rothenberg, E. V., Hosokawa, H., & Ungerbäck, J. (2019). Mechanisms of Action of Hematopoietic Transcription Factor PU.1 in Initiation of T-Cell Development. *Frontiers in Immunology*, *10*. [https://doi.org/10.3389/fimmu.2019.00228](https://doi.org/10.3389/fimmu.2019.00228)
+Cited by: 139
+
+Ungerbäck, J., Hosokawa, H., Wang, X., Strid, T., Williams, B. A., Sigvardsson, M., & Rothenberg, E. V. (2018). Pioneering, chromatin remodeling, and epigenetic constraint in early T-cell gene regulation by SPI1 (PU.1). *Genome Research*, *28*, 1508–1519. [https://doi.org/10.1101/gr.231423.117](https://doi.org/10.1101/gr.231423.117)
+Cited by: 91
+
+Zhang, D. E., Hetherington, C. J., Chen, H. M., & Tenen, D. G. (1994). The macrophage transcription factor PU.1 directs tissue-specific expression of the macrophage colony-stimulating factor receptor. *Molecular and Cellular Biology*, *14*, 373–381. [https://doi.org/10.1128/mcb.14.1.373-381.1994](https://doi.org/10.1128/mcb.14.1.373-381.1994)
+Cited by: 584

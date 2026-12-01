@@ -1,0 +1,7 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,TCF7L2 is a genetic susceptibility factor associated with T2D.,[1];[2],Is TCF7L2 a genetic susceptibility factor associated with T2D?,Yes,Yes,
+2,TCF7L2 variants are consistently associated with T2D across populations.,[1],Are TCF7L2 variants consistently associated with T2D across populations?,Yes,Yes,
+3,TCF7L2 variants predicted T2D onset in a Finnish cohort.,[1],Did TCF7L2 variants predict T2D onset in a Finnish cohort?,Yes,Yes,
+4,The TCF7L2 rs7903146 T allele is associated with type 2 diabetes.,[2],Is the TCF7L2 rs7903146 T allele associated with type 2 diabetes?,Yes,Yes,
+5,"In a DN genetic-susceptibility screening cohort, the TCF7L2 risk genotype was associated with longer diabetes duration.",[3],Was the TCF7L2 risk genotype associated with longer diabetes duration in a DN genetic-susceptibility screening cohort?,Yes,Yes,
+6,"In a DN genetic-susceptibility screening cohort, the TCF7L2 risk genotype was associated with higher diastolic blood pressure.",[3],Was the TCF7L2 risk genotype associated with higher diastolic blood pressure in a DN genetic-susceptibility screening cohort?,Yes,Yes,

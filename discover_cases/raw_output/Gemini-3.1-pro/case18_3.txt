@@ -1,0 +1,15 @@
+The transcription factor 7-like 2 (*TCF7L2*) gene has a direct functional relationship with type 2 diabetes primarily through the modulation of pancreatic beta-cell function rather than peripheral insulin resistance. Common genetic risk variants in *TCF7L2* significantly increase the likelihood of progressing to type 2 diabetes and are explicitly associated with impaired insulin secretion, while showing no association with increased insulin resistance (Florez et al., 2006). Mechanistically, these risk variants lead to the overexpression of *TCF7L2* in human pancreatic islets, which directly reduces glucose-stimulated insulin secretion (Lyssenko et al., 2007). Furthermore, *TCF7L2* polymorphisms modulate fasting proinsulin levels, indicating a primary defect in beta-cell processing efficiency or stress (Loos et al., 2007). At the molecular level, *TCF7L2* mediates Wnt signaling pathways in beta cells; active *TCF7L2*-dependent Wnt signaling is required for glucagon-like peptide-1 (GLP-1) to enhance pancreatic beta-cell proliferation (Liu & Habener, 2008). There is no direct evidence reported in these foundational studies that *TCF7L2* risk alleles cause diabetes through primary hepatic glucose overproduction independent of these beta-cell secretory defects, and further genomic correlations can be explored in the file you can reference named Gene-context relationship.
+
+**References**
+
+Florez, J. C., Jablonski, K. A., Bayley, N., et al. (2006). *TCF7L2* Polymorphisms and Progression to Diabetes in the Diabetes Prevention Program. *New England Journal of Medicine*, *355*, 241-250. [https://doi.org/10.1056/nejmoa062418](https://doi.org/10.1056/nejmoa062418)
+Cited by: 1203
+
+Liu, Z., & Habener, J. F. (2008). Glucagon-like Peptide-1 Activation of TCF7L2-dependent Wnt Signaling Enhances Pancreatic Beta Cell Proliferation. *Journal of Biological Chemistry*, *283*, 8723-8735. [https://doi.org/10.1074/jbc.m706105200](https://doi.org/10.1074/jbc.m706105200)
+Cited by: 420
+
+Loos, R. J. F., Franks, P. W., Francis, R. W., et al. (2007). TCF7L2 Polymorphisms Modulate Proinsulin Levels and β-Cell Function in a British Europid Population. *Diabetes*, *56*, 1943-1947. [https://doi.org/10.2337/db07-0055](https://doi.org/10.2337/db07-0055)
+Cited by: 244
+
+Lyssenko, V., Lupi, R., Marchetti, P., et al. (2007). Mechanisms by which common variants in the TCF7L2 gene increase risk of type 2 diabetes. *Journal of Clinical Investigation*, *117*, 2155-2163. [https://doi.org/10.1172/jci30706](https://doi.org/10.1172/jci30706)
+Cited by: 1186

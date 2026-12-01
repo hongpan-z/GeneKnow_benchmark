@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,OLIG2 is necessary for the myelination of oligodendrocytes.,[0];[1];[8],Idk,overstated,"The paper supports an important role for OLIG2 in myelination, but does not establish that it is necessary."
+14,OLIG2 is required for the survival of neural progenitor cells via regulation of the p53 pathway.,[6],Idk,overstated,"The paper indicates OLIG2 contributes to neural progenitor cell survival, but does not establish that it is required."
+15,OLIG2 is required for the survival of oligodendrocyte progenitor cells via regulation of the p53 pathway.,[6],Idk,wrong_fact,The passage suggests the Ddx20-p53 axis in oligodendrocyte progenitor cells may function independently of OLIG2.
+29,Olig2 transcription factor is essential for the differentiation of oligodendrocyte progenitor cells into immature oligodendrocytes.,[5],Idk,ambiguous_or_inconclusive,The passage does not establish whether OLIG2 is essential for this differentiation step.

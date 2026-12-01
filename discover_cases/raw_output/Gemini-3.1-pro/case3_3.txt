@@ -1,0 +1,18 @@
+PAX5 is an essential transcription factor that serves as the master regulator of B-lymphoid lineage commitment by restricting hematopoietic progenitors exclusively to the B cell developmental pathway (Nutt et al., 1999). It executes this lineage restriction through a dual regulatory mechanism: PAX5 actively induces the expression of B-cell-specific genes while simultaneously repressing the transcription of genes associated with alternative hematopoietic lineages (O'Brien et al., 2011). The functional requirement for PAX5 extends beyond early commitment, as it is continuously necessary to maintain B cell cellular identity throughout all stages of differentiation (Carotta et al., 2006). Strikingly, the loss of PAX5 expression in committed pro-B cells abolishes their restricted state, causing them to revert into uncommitted progenitors capable of multilineage hematopoiesis (Mikkola et al., 2002). Furthermore, the activity of PAX5 during early B cell differentiation and commitment is physically modulated by post-translational mechanisms, such as SIRT7-dependent acetylation (Gamez-Garcia et al., 2024). Further functional mappings of these transcription factor interactions can be documented and referenced in the Gene-context relationship file.
+
+**References**
+
+Carotta, S., Holmes, M., Pridans, C., & Nutt, S. L. (2006). Pax5 Maintains Cellular Identity by Repressing Gene Expression Throughout B Cell Differentiation. *Cell Cycle*, *5*(21), 2452–2456. [https://doi.org/10.4161/cc.5.21.3396](https://doi.org/10.4161/cc.5.21.3396)
+Cited by: 34
+
+Gamez-Garcia, A., Espinosa-Alcantud, M., Bueno-Costa, A., Alari-Pahissa, E., Marazuela-Duque, A., Thackray, J. K., Ray, C., Berenguer, C., Kumari, P., Bech, J. J., Braun, T., Ianni, A., Tischfield, J. A., Serrano, L., Esteller, M., Sardina, J. L., De La Torre, C., Sigvardsson, M., Vazquez, B. N., & Vaquero, A. (2024). A SIRT7-dependent acetylation switch regulates early B cell differentiation and lineage commitment through Pax5. *Nature Immunology*, *25*(12), 2308–2319. [https://doi.org/10.1038/s41590-024-01995-7](https://doi.org/10.1038/s41590-024-01995-7)
+Cited by: 24
+
+Mikkola, I., Heavey, B., Horcher, M., & Busslinger, M. (2002). Reversion of B Cell Commitment upon Loss of *Pax5* Expression. *Science*, *297*(5578), 110–113. [https://doi.org/10.1126/science.1067518](https://doi.org/10.1126/science.1067518)
+Cited by: 409
+
+Nutt, S. L., Heavey, B., Rolink, A. G., & Busslinger, M. (1999). Commitment to the B-lymphoid lineage depends on the transcription factor Pax5. *Nature*, *402*, 14–20. [https://doi.org/10.1038/35005514](https://doi.org/10.1038/35005514)
+Cited by: 1608
+
+O'Brien, P., Morin, P., Ouellette, R. J., & Robichaud, G. A. (2011). The *Pax-5* Gene: A Pluripotent Regulator of B-cell Differentiation and Cancer Disease. *Cancer Research*, *71*(23), 7345–7350. [https://doi.org/10.1158/0008-5472.can-11-1874](https://doi.org/10.1158/0008-5472.can-11-1874)
+Cited by: 108

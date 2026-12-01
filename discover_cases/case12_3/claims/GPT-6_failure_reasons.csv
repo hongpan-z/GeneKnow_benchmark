@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,Programmed cell death protein 1 (PD-1) is encoded by PDCD1.,"(Ahmadzadeh et al., 2009)",Idk,evidence_absent,The passage does not provide evidence identifying the gene that encodes PD-1.
+11,Kleffel et al. identified PD-1-expressing melanoma cell subpopulations in human and murine tumors.,"(Kleffel et al., 2015)",Idk,ambiguous_or_inconclusive,The passage reports the finding but does not establish its attribution to Kleffel et al.

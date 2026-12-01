@@ -1,0 +1,13 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NEUROD1 is a proneural transcription factor.,[1];[2],Is NEUROD1 a proneural transcription factor?,Yes,Yes,
+2,NEUROD1 has context-specific roles in neuronal fate specification.,[1];[2],Does NEUROD1 have context-specific roles in neuronal fate specification?,Yes,Yes,
+3,NEUROD1 has context-specific roles in neuronal development.,[1];[2],Does NEUROD1 have context-specific roles in neuronal development?,Yes,Yes,
+4,"In mouse cortex, NeuroD1 cooperates with Tcf12 to activate chromatin needed by newborn neurons.",[1];[2],"In mouse cortex, does NeuroD1 cooperate with Tcf12 to activate chromatin needed by newborn neurons?",Yes,Yes,
+5,"In mouse cortex, NeuroD1 cooperates with Tcf12 to activate migration genes needed by newborn neurons.",[1];[2],"In mouse cortex, does NeuroD1 cooperate with Tcf12 to activate migration genes needed by newborn neurons?",Yes,Yes,
+6,"In auditory development, Neurod1 is downstream of Neurog1.",[1];[2],"In auditory development, is Neurod1 downstream of Neurog1?",Yes,Yes,
+7,"In the nematode C. elegans, the NEUROD1 ortholog cnd-1 contributes to motorneuron fate specification.",[3];[4],"In C. elegans, does the NEUROD1 ortholog cnd-1 contribute to motorneuron fate specification?",Yes,Yes,
+8,Forced NeuroD1 expression can drive lineage-traced microglia toward neuron-like cells in vitro.,[3];[4],Can forced NeuroD1 expression drive lineage-traced microglia toward neuron-like cells in vitro?,Yes,Yes,
+9,The in vitro conversion of lineage-traced microglia toward neuron-like cells depends on NeuroD1 activity.,[3];[4],Does the in vitro conversion of lineage-traced microglia toward neuron-like cells depend on NeuroD1 activity?,Yes,Yes,
+10,"The evidence spans mouse data, C. elegans ortholog data, and an in vitro microglia conversion assay.",,"Does the evidence span mouse data, C. elegans ortholog data, and an in vitro microglia conversion assay?",Yes,,
+11,The in vitro microglia conversion assay does not establish in vivo conversion.,,Does the in vitro microglia conversion assay fail to establish in vivo conversion?,Yes,,
+12,The in vitro microglia conversion assay does not establish mature neuronal function.,,Does the in vitro microglia conversion assay fail to establish mature neuronal function?,Yes,,

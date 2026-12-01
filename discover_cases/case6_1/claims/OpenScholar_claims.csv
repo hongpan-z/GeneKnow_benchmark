@@ -1,0 +1,20 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NEUROD1 is a transcription factor.,[1],Is NEUROD1 a transcription factor?,Yes,Yes,
+2,NEUROD1 plays a crucial role in regulating neuronal differentiation and development.,[1],Does NEUROD1 play a crucial role in regulating neuronal differentiation and development?,Yes,Yes,
+3,"NEUROD1 promotes neuronal differentiation in vitro and in vivo, particularly in the context of reprogramming glial cells into neuronal cells.",[1];[2];[3];[5];[7],"Does NEUROD1 promote neuronal differentiation in vitro and in vivo, particularly when reprogramming glial cells?",Yes,Yes,
+4,NEUROD1 overexpression contributes to NG2 glial cells differentiating into mature neurons by activating the MAPK signaling pathway.,[0],Does NEUROD1 overexpression help NG2 glial cells differentiate into mature neurons by activating the MAPK signaling pathway?,Yes,Yes,
+5,NEUROD1 overexpression in spinal neurons accelerates axonal regeneration after sciatic nerve injury.,[4],Does NEUROD1 overexpression in spinal neurons accelerate axonal regeneration after sciatic nerve injury?,Yes,Yes,
+6,NEUROD1 reprograms Müller cells in the retina into different types of retinal neurons.,[5],Can NEUROD1 reprogram Müller cells in the retina into different types of retinal neurons?,Yes,Yes,
+7,NEUROD1 converts reactive astrocytes into neurons in the dorsal horn of the spinal cord after spinal cord injury.,[7],Can NEUROD1 convert reactive astrocytes into neurons in the dorsal horn after spinal cord injury?,Yes,Yes,
+8,NEUROD1 has potential in regenerative medicine.,[6],Does NEUROD1 have potential in regenerative medicine?,Yes,Idk,The passage does not discuss NeuroD1's potential in regenerative medicine.
+9,miR-124 regulates NeuroD1 during the transition between neuronal differentiation and maturation.,[6],Does miR-124 regulate NeuroD1 during the transition between neuronal differentiation and maturation?,Yes,Yes,
+10,RFX4 is a transcription factor.,[8],Is RFX4 a transcription factor?,Yes,Yes,
+11,RFX4 directly interacts with the promoter of POU3F2.,[8],Does RFX4 directly interact with the promoter of POU3F2?,Yes,Yes,
+12,RFX4 directly interacts with the promoter of NEUROD1.,[8],Does RFX4 directly interact with the promoter of NEUROD1?,Yes,Yes,
+13,Ectopic expression of RFX4 can drive human embryonic stem cells toward a neuronal fate.,[8],Can ectopic expression of RFX4 drive human embryonic stem cells toward a neuronal fate?,Yes,Yes,
+14,miR-30a-5p and miR-153-3p regulate the LPS-induced neuroinflammatory response by targeting NeuroD1.,[9],Do miR-30a-5p and miR-153-3p regulate the LPS-induced neuroinflammatory response by targeting NeuroD1?,Yes,Yes,
+15,miR-30a-5p and miR-153-3p regulate neuronal apoptosis by targeting NeuroD1.,[9],Do miR-30a-5p and miR-153-3p regulate neuronal apoptosis by targeting NeuroD1?,Yes,Yes,
+16,Functional immaturity of NEUROD1-converted neurons has been reported.,[2],Has functional immaturity been reported in NEUROD1-converted neurons?,Yes,Yes,
+17,Further studies are needed to fully understand the mechanisms of NEUROD1-mediated neuronal differentiation.,[2],Are further studies needed to fully understand the mechanisms of NEUROD1-mediated neuronal differentiation?,Yes,Idk,The passage does not state that further mechanistic studies are needed.
+18,Further studies are needed to fully understand the potential therapeutic applications of NEUROD1-mediated neuronal differentiation.,[2],Are further studies needed to fully understand the potential therapeutic applications of NEUROD1-mediated neuronal differentiation?,Yes,Idk,The passage does not explicitly call for further studies of therapeutic applications.
+19,NEUROD1 dysregulation is implicated in various diseases and disorders.,[1],Is NEUROD1 dysregulation implicated in various diseases and disorders?,Yes,Yes,

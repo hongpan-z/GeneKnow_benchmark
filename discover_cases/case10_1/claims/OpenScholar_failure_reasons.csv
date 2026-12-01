@@ -1,0 +1,11 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+10,CEBPA is essential for granulocyte function.,[3],Idk,overstated,"The passage supports CEBPA's role in granulocyte production, not mature granulocyte function."
+12,CEBPA expression is tightly regulated during granulocytic differentiation.,[2],Idk,overstated,The passage describes stage-specific expression but does not establish how tightly it is regulated.
+15,CEBPA has been shown to play a crucial role in AML development.,[9],Idk,overstated,"CEBPA mutations contribute to AML formation, but the paper does not establish a crucial role."
+16,CEBPA has been shown to play a crucial role in AML progression.,[9],Idk,overstated,The passage does not establish a crucial role for CEBPA in AML progression.
+26,CEBPA dysregulation is a common feature in acute myeloid leukemia (AML) and acute lymphoblastic leukemia (ALL).,[9],Idk,overstated,The passage does not establish that CEBPA dysregulation is common in ALL.
+40,Repression of CEBPA by EVI1 is necessary for leukemia development.,[7],Idk,overstated,The passage does not establish that CEBPA repression is necessary for leukemia development.
+41,AT2 cells undergo transcriptional maturation postnatally.,[0],Idk,evidence_absent,The cited passage does not discuss AT2 cells.
+42,AT2 cells undergo epigenetic maturation postnatally.,[0],Idk,evidence_absent,The cited passage does not discuss AT2 cells.
+43,CEBPA promotes the AT2 program by recruiting the lung lineage TF NKX2-1.,[0],Idk,evidence_absent,The cited passage does not discuss AT2 cells or NKX2-1.
+44,The temporal change in CEBPA-dependent plasticity reflects AT2 cell developmental history.,[0],Idk,evidence_absent,The cited passage does not discuss AT2 cells or their developmental history.

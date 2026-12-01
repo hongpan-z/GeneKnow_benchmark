@@ -1,0 +1,7 @@
+id,claim,question,claim_answer,category
+1,CNS NB-FOXR2 was identified as a distinct molecular tumor entity associated with FOXR2 activation.,Is CNS NB-FOXR2 a distinct molecular entity associated with FOXR2 activation?,Yes,role
+2,Recurrent complex rearrangements converging on FOXR2 were found in sequenced CNS NB-FOXR2 tumors.,Are recurrent FOXR2 rearrangements found in CNS NB-FOXR2?,Yes,mechanism
+3,CNS NB-FOXR2 tumors showed increased FOXR2 expression compared with other CNS tumor entities.,Is FOXR2 expression elevated in CNS NB-FOXR2 compared with other CNS tumor entities?,Yes,role
+4,The FOXR2-associated entity was enriched for histological CNS neuroblastoma and ganglioneuroblastoma variants.,Is CNS NB-FOXR2 enriched for neuroblastoma or ganglioneuroblastoma histology?,Yes,role
+5,The authors suggest that FOXR2 activation in CNS NB-FOXR2 is facilitated by promoters of active genes.,Could active promoters contribute to FOXR2 activation in CNS NB-FOXR2?,Yes,mechanism
+6,CNS NB-FOXR2 tumors nearly uniformly express OLIG2 and the neuronal antigen synaptophysin.,Do CNS NB-FOXR2 tumors uniformly express OLIG2 and synaptophysin?,Yes,role

@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+5,Tregs are important for maintaining immune homeostasis.,[2];[7],Idk,evidence_absent,The passage does not discuss Tregs or their role in immune homeostasis.
+9,The highly-activated Tregs that coexpress PD-1 and Helios are localized with CD8+ T cells in immunogenic regions of the tumor.,[0],Idk,overstated,"The paper supports Treg and CD8+ cell co-localization, but does not establish localization of this specific Treg subset."
+12,The acquisition of a Th1-like phenotype in Tregs following PD-1 blockade is associated with an elevated CD8:Treg cell ratio in regions of the tumor.,[0],Idk,overstated,The paper does not directly link Th1-like Tregs to elevated regional CD8:Treg ratios.

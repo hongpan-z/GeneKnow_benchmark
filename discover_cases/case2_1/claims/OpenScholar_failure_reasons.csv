@@ -1,0 +1,17 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,The role of PU.1 in macrophages has been extensively studied in intracerebral hemorrhage.,[1],No,wrong_fact,"The passage says PU.1’s role in intracerebral hemorrhage remains uncharacterized, contradicting the claim that it has been extensively studied."
+3,The role of PU.1 in macrophages has been extensively studied in age-related macular degeneration.,[6],Idk,overstated,The paper concerns PU.1 in AMD but does not establish how extensively its role has been studied.
+4,The role of PU.1 in macrophages has been extensively studied in cancer.,[8],Idk,evidence_absent,"The passage does not mention PU.1, so it provides no relevant evidence for the claim."
+8,PU.1 regulates macrophage differentiation and function in experimental autoimmune encephalomyelitis.,[6],Idk,evidence_absent,The cited AMD paper does not discuss experimental autoimmune encephalomyelitis.
+12,"PU.1 regulates the expression of genes involved in phagocytosis, glycolysis, and autophagy.",[1],Idk,overstated,The passage associates PU.1 with these pathways but does not establish regulation of genes in all three.
+14,PU.1 may be a critical factor for innate defense against A. fumigatus.,[7],Idk,evidence_absent,The cited passage does not discuss defense against A. fumigatus.
+15,PU.1 may be a potential target for the prophylaxis and treatment of IPA.,[7],Idk,evidence_absent,The cited passage does not discuss IPA prophylaxis or treatment.
+17,PU.1 may play a role in regulating macrophage polarization in age-related macular degeneration.,[7],Idk,evidence_absent,The cited passage does not discuss macrophage polarization in age-related macular degeneration.
+18,PU.1 may play a role in regulating the innate immune response in age-related macular degeneration.,[7],Idk,evidence_absent,The cited passage does not discuss innate immune responses in age-related macular degeneration.
+19,PU.1 regulates CCL7 expression in lung adenocarcinoma.,[8],Idk,evidence_absent,"The passage does not mention PU.1, leaving the claimed regulation of CCL7 unsupported."
+20,PU.1 promotes macrophage accumulation in lung adenocarcinoma.,[8],Idk,evidence_absent,"The passage does not mention PU.1, leaving its claimed role in macrophage accumulation unsupported."
+21,PU.1 promotes tumor cell dissemination.,[8],Idk,evidence_absent,"The passage does not mention PU.1, leaving its claimed role in tumor cell dissemination unsupported."
+24,M1 polarization is characterized by pro-inflammatory cytokine production and tissue damage.,[6],Idk,overstated,The paper links M1 polarization to inflammation but does not identify tissue damage as a characteristic.
+25,"PU.1 regulates the expression of genes involved in the innate immune response, including genes involved in immune cell activation.",[6],Idk,overstated,The paper does not identify immune cell activation genes as PU.1 targets.
+37,PU.1 dysregulation has been implicated in various diseases.,[3],Idk,overstated,The cited study does not establish that PU.1 dysregulation is implicated across various diseases.
+40,PU.1 regulates the expression of pro-inflammatory cytokines.,[5],Idk,overstated,The paper indicates PU.1 influences inflammatory genes but does not establish regulation of cytokine expression.

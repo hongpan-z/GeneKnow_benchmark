@@ -1,0 +1,18 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,PAX5 is an essential B cell transcription factor.,Is PAX5 an essential B cell transcription factor?,Yes,Yes,
+2,An acetylation switch regulates PAX5 function during early B lymphopoiesis.,Does an acetylation switch regulate PAX5 function during early B lymphopoiesis?,Yes,Yes,
+3,"In pro- and pre-B cells, SIRT7 deacetylates PAX5 at K198.",Does SIRT7 deacetylate PAX5 at K198 in pro- and pre-B cells?,Yes,Yes,
+4,"In pro- and pre-B cells, SIRT7 deacetylation of PAX5 at K198 prevents proteasomal degradation.",Does SIRT7 deacetylation of PAX5 at K198 prevent proteasomal degradation in pro- and pre-B cells?,Yes,Yes,
+5,"In pro- and pre-B cells, SIRT7 deacetylation of PAX5 at K198 increases PAX5 protein stability.",Does SIRT7 deacetylation of PAX5 at K198 increase PAX5 protein stability in pro- and pre-B cells?,Yes,Yes,
+6,"In pro- and pre-B cells, SIRT7 deacetylation of PAX5 at K198 increases PAX5 chromatin occupancy.",Does SIRT7 deacetylation of PAX5 at K198 increase PAX5 chromatin occupancy in pro- and pre-B cells?,Yes,Yes,
+7,"In pro- and pre-B cells, SIRT7 deacetylation of PAX5 at K198 increases PAX5 repressive activity.",Does SIRT7 deacetylation of PAX5 at K198 increase PAX5 repressive activity in pro- and pre-B cells?,Yes,Yes,
+8,"In pro- and pre-B cells, PCAF acetylates PAX5 at K198.",Does PCAF acetylate PAX5 at K198 in pro- and pre-B cells?,Yes,Yes,
+9,"In pro- and pre-B cells, PCAF acetylation of PAX5 at K198 promotes ubiquitination.",Does PCAF acetylation of PAX5 at K198 promote ubiquitination in pro- and pre-B cells?,Yes,Idk,Preferential ubiquitination was observed for an acetylation mimic in HEK293F cells.
+10,"In pro- and pre-B cells, PCAF acetylation of PAX5 at K198 promotes reduced PAX5 levels.",Does PCAF acetylation of PAX5 at K198 reduce PAX5 levels in pro- and pre-B cells?,Yes,Yes,
+11,Deacetylated PAX5 more effectively represses lineage-inappropriate genes.,Does deacetylated PAX5 more effectively repress lineage-inappropriate genes?,Yes,Yes,
+12,Deacetylated PAX5 more effectively represses cytokine-signaling genes.,Does deacetylated PAX5 more effectively repress cytokine-signaling genes?,Yes,Yes,
+13,Deacetylated PAX5 supports pro-B-to-pre-B transition.,Does deacetylated PAX5 support the pro-B-to-pre-B transition?,Yes,Yes,
+14,Deacetylated PAX5 supports lineage commitment.,Does deacetylated PAX5 support lineage commitment?,Yes,Yes,
+15,Deacetylated PAX5 supports B cell differentiation.,Does deacetylated PAX5 support B cell differentiation?,Yes,Yes,
+16,Dynamic PAX5 K198 acetylation/deacetylation is required for full B lymphopoiesis.,Is dynamic PAX5 K198 acetylation/deacetylation required for full B lymphopoiesis?,Yes,Yes,
+17,SIRT7-dependent stabilization of PAX5 is associated with tumor-suppressive correlations in B-ALL.,Is SIRT7-dependent stabilization of PAX5 associated with tumor-suppressive correlations in B-ALL?,Yes,Yes,

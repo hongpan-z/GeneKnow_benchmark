@@ -1,0 +1,49 @@
+### **Synopsis**
+
+SOX9 (SRY-box transcription factor 9) regulates astrocyte specification during development, as demonstrated by the persistent reduction in astrocyte numbers following Sox9 deletion in neural stem cells of the developing mouse spinal cord (Stolt et al., 2003). Mechanistically, SOX9 induces nuclear factor I A (NFIA) expression and subsequently forms a transcriptional complex with NFIA that regulates genes involved in astroglial precursor migration and metabolism (Kang et al., 2012).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed+1
+
+&#x20;In adult mice, astrocyte-specific Sox9 deletion in the olfactory bulb reduces morphological complexity, calcium signaling frequency, glutamate transporter GLT-1 expression, and glutamate transporter currents, while impairing odor discrimination (Ung et al., 2021).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed+1
+
+&#x20;In the adult mouse cerebral cortex, astrocytic Sox9 deletion alters immune-related gene expression and produces non-cell-autonomous transcriptional changes predominantly affecting microglia (Natarajan et al., 2025).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;SOX9 expression increases in reactive astrocytes in experimental mouse models of amyotrophic lateral sclerosis and ischemic stroke (Sun et al., 2017).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Furthermore, astrocytic Sox9 overexpression in mouse models of Alzheimer’s disease promotes amyloid-beta plaque phagocytosis through regulation of the phagocytic receptor MEGF10 and preserves cognitive function (Choi et al., 2026).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;Although SOX9 expression has been documented in human astrocytes (Sun et al., 2017), direct evidence establishing equivalent functional effects in human patients was not identified in the studies examined.
+
+
+
+### **References (APA 7th edition)**
+
+Choi, D. J., Murali, S., Kwon, W., Woo, J., Song, E. C., Ko, Y., Sardar, D., Lozzi, B., Cheng, Y. T., Williamson, M. R., Huang, T. W., Sanchez, K., Jankowsky, J., & Deneen, B. (2026). Astrocytic Sox9 overexpression in Alzheimer’s disease mouse models promotes Aβ plaque phagocytosis and preserves cognitive function. *Nature Neuroscience, 29*, 88–99. [https://doi.org/10.1038/s41593-025-02115-w](https://doi.org/10.1038/s41593-025-02115-w?utm_source=chatgpt.com)
+
+Kang, P., Lee, H. K., Glasgow, S. M., Finley, M., Donti, T., Gaber, Z. B., Graham, B. H., Foster, A. E., Novitch, B. G., Gronostajski, R. M., & Deneen, B. (2012). Sox9 and NFIA coordinate a transcriptional regulatory cascade during the initiation of gliogenesis. *Neuron, 74*(1), 79–94. [https://doi.org/10.1016/j.neuron.2012.01.024](https://doi.org/10.1016/j.neuron.2012.01.024?utm_source=chatgpt.com)
+
+Natarajan, P., Koupourtidou, C., de Resseguier, T., Thorwirth, M., Bocchi, R., Fischer-Sternjak, J., Gleiss, S., Rodrigues, D., Myoga, M. H., Ninkovic, J., Masserdotti, G., & Götz, M. (2025). Single cell deletion of the transcription factors Trps1 and Sox9 in astrocytes reveals novel functions in the adult cerebral cortex. *Glia, 73*(4), 737–758. [https://doi.org/10.1002/glia.24645](https://doi.org/10.1002/glia.24645?utm_source=chatgpt.com)
+
+Stolt, C. C., Lommes, P., Sock, E., Chaboissier, M.-C., Schedl, A., & Wegner, M. (2003). The Sox9 transcription factor determines glial fate choice in the developing spinal cord. *Genes & Development, 17*(13), 1677–1689. [https://doi.org/10.1101/gad.259003](https://doi.org/10.1101/gad.259003?utm_source=chatgpt.com)
+
+Sun, W., Cornwell, A., Li, J., Peng, S., Osorio, M. J., Aalling, N., Wang, S., Benraiss, A., Lou, N., Goldman, S. A., & Nedergaard, M. (2017). SOX9 is an astrocyte-specific nuclear marker in the adult brain outside the neurogenic regions. *The Journal of Neuroscience, 37*(17), 4493–4507. [https://doi.org/10.1523/JNEUROSCI.3199-16.2017](https://doi.org/10.1523/JNEUROSCI.3199-16.2017?utm_source=chatgpt.com)
+
+Ung, K., Huang, T.-W., Lozzi, B., Woo, J., Hanson, E., Pekarek, B., Tepe, B., Sardar, D., Cheng, Y.-T., Liu, G., Deneen, B., & Arenkiel, B. R. (2021). Olfactory bulb astrocytes mediate sensory circuit processing through Sox9 in the mouse brain. *Nature Communications, 12*, Article 5230. [https://doi.org/10.1038/s41467-021-25444-3](https://doi.org/10.1038/s41467-021-25444-3?utm_source=chatgpt.com)

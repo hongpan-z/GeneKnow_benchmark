@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,"In HCT116 CRC cells, KLF4 binds the COL12A1 promoter.",[1],Idk,overstated,The paper discusses binding but does not specify that the binding assay used HCT116 cells.
+4,"In HCT116 CRC cells, KLF4 overexpression reduces COL12A1 promoter activity.",[1],Idk,overstated,The paper discusses reporter activity but does not specify that the assay used HCT116 cells.

@@ -1,0 +1,12 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PD-1 is an inhibitory receptor.,[1],Is PD-1 an inhibitory receptor?,Yes,Yes,
+2,Melanoma-associated PD-L1 engages PD-1.,[1],Does melanoma-associated PD-L1 engage PD-1?,Yes,Yes,
+3,Melanoma-derived exosomes carry PD-L1.,[1],Do melanoma-derived exosomes carry PD-L1?,Yes,Yes,
+4,PD-L1 carried by melanoma-derived exosomes binds PD-1.,[1],Does exosomal PD-L1 from melanoma bind PD-1?,Yes,Yes,
+5,PD-L1 carried by melanoma-derived exosomes dampens CD8 T-cell function.,[1],Can exosomal PD-L1 from melanoma dampen CD8 T-cell function?,Yes,Yes,
+6,PD-L1 carried by melanoma-derived exosomes can promote tumor growth in experimental models.,[1],Can exosomal PD-L1 from melanoma promote tumor growth in experimental models?,Yes,Yes,
+7,Blocking PD-1 can reinvigorate antitumor T-cell responses in melanoma.,[2],Can PD-1 blockade reinvigorate antitumor T-cell responses in melanoma?,Yes,Yes,
+8,The response to PD-1 blockade in melanoma depends on the functional and epigenetic state of tumor-infiltrating CD8 T cells.,[2],Does the response to PD-1 blockade in melanoma depend on the functional and epigenetic state of tumor-infiltrating CD8 T cells?,Yes,Yes,
+9,Suv39h1 inhibition enhanced anti-PD-1 activity in preclinical melanoma models.,[2],Did Suv39h1 inhibition enhance anti-PD-1 activity in preclinical melanoma models?,Yes,Yes,
+10,"In one metastatic melanoma cohort, changes in circulating exosomal PD-L1 during early anti-PD-1 treatment stratified responders from non-responders.",[1],Did early-treatment changes in circulating exosomal PD-L1 stratify responders from non-responders in one metastatic melanoma cohort?,Yes,Yes,
+11,Changes in circulating exosomal PD-L1 during early anti-PD-1 treatment are a candidate biomarker that requires further clinical validation.,[1],Are changes in circulating exosomal PD-L1 during early anti-PD-1 treatment a candidate biomarker requiring further clinical validation?,Yes,Yes,

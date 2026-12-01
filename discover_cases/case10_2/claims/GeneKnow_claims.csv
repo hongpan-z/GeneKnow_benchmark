@@ -1,0 +1,16 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,CEBPA has a core role in neutrophil differentiation.,[1];[2];[3],Does CEBPA have a core role in neutrophil differentiation?,Yes,Yes,
+2,CEBPA has a core role in granulocytic differentiation.,[1];[2];[3],Does CEBPA have a core role in granulocytic differentiation?,Yes,Yes,
+3,"In FLT3-ITD AML cells, TKI restores CEBPA protein.",[2],Does TKI restore CEBPA protein in FLT3-ITD AML cells?,Yes,Yes,
+4,"In FLT3-ITD AML cells, CEBPA is required for TKI-induced granulocytic differentiation.",[2],Is CEBPA required for TKI-induced granulocytic differentiation in FLT3-ITD AML cells?,Yes,Yes,
+5,CEBPA is required for TKI-plus-HMA-induced neutrophil differentiation.,[2],Is CEBPA required for TKI-plus-HMA-induced neutrophil differentiation?,Yes,Yes,
+6,"In murine precursors, FLT3-ITD blocks G-CSF-induced differentiation.",[2],Does FLT3-ITD block G-CSF-induced differentiation in murine precursors?,Yes,Yes,
+7,"In murine precursors, the FLT3-ITD block of G-CSF-induced differentiation is proposed to involve reduced Cebpa transcription.",[2],Is the FLT3-ITD block of G-CSF-induced differentiation in murine precursors proposed to involve reduced Cebpa transcription?,Yes,Yes,
+8,"During myeloid maturation, reduced HoxA9 is a prerequisite for CEBPA to reach levels required for granulocytic differentiation.",[3],Is reduced HoxA9 a prerequisite for CEBPA to reach granulocytic-differentiation levels during myeloid maturation?,Yes,Idk,The passage suggests this prerequisite but does not establish it.
+9,"During myeloid maturation, reduced HoxA9 is a prerequisite for CEBPA to reach levels required for monocytic differentiation.",[3],Is reduced HoxA9 a prerequisite for CEBPA to reach monocytic-differentiation levels during myeloid maturation?,Yes,Idk,The passage suggests this prerequisite but does not establish it.
+10,CEBPA is required for granulocyte-monocyte progenitor formation from common myeloid progenitors.,[3],Is CEBPA required for granulocyte-monocyte progenitor formation from common myeloid progenitors?,Yes,Yes,
+11,The role of CEBPA in mature neutrophils is unspecified.,[3],Is the role of CEBPA in mature neutrophils unspecified?,Yes,Yes,
+12,"In mice, Cebpa loss reduces peripheral neutrophils.",[4],Does Cebpa loss reduce peripheral neutrophils in mice?,Yes,Yes,
+13,"In mice, Cebpa loss impairs myelopoiesis.",[4],Does Cebpa loss impair myelopoiesis in mice?,Yes,Yes,
+14,"Higher C/EBPα levels favor granulocyte specification, potentially through variable PU.1 induction.",[4],Can higher C/EBPα levels favor granulocyte specification through variable PU.1 induction?,Yes,Yes,
+15,"Higher C/EBPα levels favor granulocyte specification, potentially through increased C/EBPα homodimer formation.",[4],Can higher C/EBPα levels favor granulocyte specification through increased C/EBPα homodimer formation?,Yes,Yes,

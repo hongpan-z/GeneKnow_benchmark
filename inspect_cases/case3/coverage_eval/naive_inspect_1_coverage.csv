@@ -1,4 +1,7 @@
 id,claim,question,claim_answer,summary_answer,answer_note
-1,"In B cell progenitors, Pax5 specifies B cell identity and mediates lineage commitment.",Does Pax5 specify B cell identity and mediate lineage commitment in B cell progenitors?,Yes,Yes,
-2,Pax5 represses lineage-inappropriate genes in pro-B cells.,Does Pax5 repress lineage-inappropriate genes in pro-B cells?,Yes,Yes,
-3,"In Pax5−/− pro-B cells, expression of a constitutively deacetylated Pax5 K198R mutant abrogated T cell potential.",Does expression of the constitutively deacetylated Pax5 K198R mutant in Pax5-deficient pro-B cells abrogate T cell potential?,Yes,Idk,Passage doesn't state effect on T cell potential in Pax5−/− pro-B cells
+1,PAX5 acetylation and deacetylation are both implicated in B cell development; neither corresponding constitutive mimic restored development.,Does B cell development depend on dynamic PAX5 acetylation?,Yes,Yes,
+2,SIRT7-mediated deacetylation increases PAX5 stability by preventing its proteasomal degradation.,Does SIRT7-mediated deacetylation stabilize PAX5 during B cell development?,Yes,Yes,
+3,"Deacetylated PAX5 strongly represses lineage-inappropriate genes in pro-B cells, unlike the acetylation mimic.",Does PAX5 deacetylation enhance repression of lineage-inappropriate genes in B cell progenitors?,Yes,Yes,
+4,The deacetylated PAX5 mimic suppresses the T cell potential of PAX5-deficient pro-B cells.,Does deacetylation-mimicking PAX5 restrict T cell potential in B cell progenitors?,Yes,Idk,The passage does not discuss T cell potential or deacetylation-mimicking PAX5.
+5,Expression of wild-type PAX5 or its deacetylation mimic rescued the B cell developmental defect of SIRT7-deficient pro-B cells.,Can PAX5 expression rescue B cell development in SIRT7-deficient progenitors?,Yes,Idk,The passage does not describe rescue experiments in SIRT7-deficient progenitors.
+6,SIRT7 is required for the establishment but not the maintenance of B cell commitment.,Is SIRT7 required for establishment but not maintenance of B cell commitment?,Yes,Idk,The passage does not distinguish establishment from maintenance of B cell commitment.

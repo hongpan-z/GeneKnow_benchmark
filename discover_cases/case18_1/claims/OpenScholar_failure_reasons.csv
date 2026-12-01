@@ -1,0 +1,9 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,The Wnt signaling pathway affects insulin secretion.,[0],Idk,overstated,The paper links TCF7L2 to insulin secretion but does not establish a direct effect of the Wnt pathway.
+4,The Wnt signaling pathway affects pancreatic islet development.,[0],Idk,evidence_absent,The passage provides no relevant evidence about Wnt signaling and pancreatic islet development.
+11,The rs7903146 variant is associated with an increased risk of T2D in Lebanese populations.,[3],Idk,evidence_absent,The passage does not mention rs7903146.
+15,The evidence suggests that the TCF7L2 gene is a significant risk factor for T2D complications.,[9],Idk,overstated,"The paper links TCF7L2 to T2D risk, not specifically to T2D complications."
+33,"TCF7L2 variants are associated with an increased risk of T2D, particularly in individuals with a family history of T2D.",[0],Idk,overstated,The passage mentions family history but does not establish a stronger association in those individuals.
+34,TCF7L2 gene variants affect the Wnt/β-catenin signaling pathway.,[0],Idk,overstated,The passage does not establish that TCF7L2 variants alter Wnt signaling.
+35,The Wnt/β-catenin signaling pathway plays a crucial role in pancreatic islet development.,[0],Idk,evidence_absent,The passage provides no relevant evidence about Wnt signaling's role in pancreatic islet development.
+36,The Wnt/β-catenin signaling pathway plays a crucial role in insulin secretion.,[0],Idk,overstated,The paper links TCF7L2 to insulin secretion but does not establish a direct role for the pathway.

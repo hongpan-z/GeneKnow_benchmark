@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,Neurogenic differentiation 1 (NEUROD1) is a basic helix-loop-helix transcription factor.,"(Choi et al., 2020)",Idk,ambiguous_or_inconclusive,The paper gives only indirect context about proneural factors; it does not specify NEUROD1’s structure.
+4,NEUROD1 acts as a fundamental regulator of neuronal cell terminal maturation.,"(Choi et al., 2020)",Idk,evidence_absent,The passage does not address NEUROD1’s role in terminal maturation.
+5,"Within the developing nervous system, NEUROD1 intrinsically initiates the differentiation of pluripotent stem cells into neural progenitors.","(Choi et al., 2020)",Idk,overstated,"The paper describes iPSC differentiation in culture, not differentiation within a developing nervous system."

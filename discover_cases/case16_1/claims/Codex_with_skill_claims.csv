@@ -1,0 +1,17 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,ESR1 encodes estrogen receptor alpha (ERα).,[1],Does ESR1 encode estrogen receptor alpha (ERα)?,Yes,Yes,
+2,Estrogen receptor alpha (ERα) is a ligand-activated transcription factor.,[1],Is estrogen receptor alpha (ERα) a ligand-activated transcription factor?,Yes,Yes,
+3,Estrogen receptor alpha (ERα) mediates estrogen-driven programs in many breast cancers.,[1],Does ERα mediate estrogen-driven programs in many breast cancers?,Yes,Yes,
+4,"The strongest established oncogenic role of estrogen receptor alpha (ERα) is in ER-driven, hormone receptor positive disease.",[1],"Is ER-driven, hormone receptor positive disease ERα’s strongest established oncogenic setting?",Yes,Idk,The passage does not compare ERα’s established oncogenic settings.
+5,"In metastatic hormone receptor positive disease, activating ESR1 ligand-binding-domain mutations are enriched after aromatase inhibitor exposure.",[2];[3],Are activating ESR1 ligand-binding-domain mutations enriched after aromatase inhibitor exposure in metastatic hormone receptor positive disease?,Yes,Yes,
+6,"In metastatic hormone receptor positive disease, activating ESR1 ligand-binding-domain mutations can stabilize ER activity without estrogen.",[2];[3],Can activating ESR1 ligand-binding-domain mutations stabilize ER activity without estrogen in metastatic hormone receptor positive disease?,Yes,Yes,
+7,"In metastatic hormone receptor positive disease, stabilization of ER activity without estrogen by activating ESR1 ligand-binding-domain mutations provides a mechanism of acquired resistance to estrogen deprivation.",[2];[3],Can estrogen-independent ER activity from activating ESR1 mutations provide a mechanism of acquired resistance to estrogen deprivation?,Yes,Yes,
+8,Preclinical cell and xenograft studies show that mutant ER remains targetable with newer degraders.,[1];[4];[5],Do preclinical cell and xenograft studies show that newer degraders can target mutant ER?,Yes,Yes,
+9,Preclinical studies show suppression of Y537S-mutant cell growth with newer degraders.,[1];[4];[5],Do preclinical studies show that newer degraders suppress Y537S-mutant cell growth?,Yes,Yes,
+10,Preclinical studies show regression of a fulvestrant-resistant Y537S patient-derived xenograft with newer degraders.,[1];[4];[5],Do preclinical studies show regression of a fulvestrant-resistant Y537S patient-derived xenograft with newer degraders?,Yes,Yes,
+11,A separate preclinical PROTAC study reports degradation of wild-type ER.,[1];[4];[5],Does a separate preclinical PROTAC study report degradation of wild-type ER?,Yes,Yes,
+12,A separate preclinical PROTAC study reports degradation of resistant mutant ER.,[1];[4];[5],Does a separate preclinical PROTAC study report degradation of resistant mutant ER?,Yes,Yes,
+13,The five reviewed full-text papers include two reviews.,[1];[4];[5],Do the five reviewed full-text papers include two reviews?,Yes,Idk,The passage does not describe five reviewed papers.
+14,The five reviewed full-text papers include three preclinical reports.,[1];[4];[5],Do the five reviewed full-text papers include three preclinical reports?,Yes,Idk,The passage does not describe five reviewed papers.
+15,The drug-response findings in the synopsis are preclinical.,[1];[4];[5],Are the drug-response findings in the synopsis preclinical?,Yes,Yes,
+16,The drug-response findings in the synopsis do not establish patient benefit.,[1];[4];[5],Do the drug-response findings in the synopsis fail to establish patient benefit?,Yes,Yes,

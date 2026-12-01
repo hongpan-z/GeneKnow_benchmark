@@ -1,0 +1,8 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,Mouse genetic evidence places Foxp3 at the center of regulatory T cell biology.,[1],Does mouse genetic evidence place Foxp3 at the center of regulatory T cell biology?,Yes,Yes,
+2,"In mice, Foxp3 mutations or deficiency are associated with Treg paucity.",[1],Are Foxp3 mutations or deficiency associated with Treg paucity in mice?,Yes,Yes,
+3,"In mice, Foxp3 mutations or deficiency are associated with severe autoimmunity.",[1],Are Foxp3 mutations or deficiency associated with severe autoimmunity in mice?,Yes,Yes,
+4,Mouse genetic evidence supports a role for Foxp3-expressing Tregs in dominant immune tolerance.,[1],Does mouse genetic evidence support Foxp3-expressing Tregs in dominant immune tolerance?,Yes,Yes,
+5,Mouse genetic evidence supports a role for Foxp3-expressing Tregs in restraining organ-specific autoimmune responses.,[1],Does mouse genetic evidence support Foxp3-expressing Tregs in restraining organ-specific autoimmune responses?,Yes,Yes,
+6,"In one mouse study, peripheral Tregs adapted and partly compensated for loss of thymic Treg development on a C57BL/6 background.",[1],Did peripheral Tregs partly compensate for loss of thymic Treg development on a C57BL/6 background in one mouse study?,Yes,Yes,
+7,"In one mouse study, an autoimmune-prone NOD background exposed limits to peripheral Treg compensation for loss of thymic Treg development.",[1],Did an autoimmune-prone NOD background expose limits to peripheral Treg compensation in one mouse study?,Yes,Yes,

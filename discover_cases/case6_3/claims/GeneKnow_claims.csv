@@ -1,0 +1,10 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"NEUROD1 functions as a neuronal-lineage, neuron-specific transcription factor.",[1];[2],"Does NEUROD1 function as a neuronal-lineage, neuron-specific transcription factor?",Yes,Yes,
+2,"During compound-mediated transformation of somatic cells into neurons, activation of NEUROD1 and other neuron-specific transcription factors is followed by downstream gene transcription.",[1],"During compound-mediated somatic cell-to-neuron transformation, is activation of NEUROD1 and other neuron-specific transcription factors followed by downstream gene transcription?",Yes,Yes,
+3,"During compound-mediated transformation of somatic cells into neurons, downstream gene transcription culminates in transformation.",[1],"During compound-mediated somatic cell-to-neuron transformation, does downstream gene transcription culminate in transformation?",Yes,Yes,
+4,"In mouse lung, neurons innervating neuroendocrine bodies derive from the Neurod1 lineage.",[3],"In mouse lung, do neurons innervating neuroendocrine bodies derive from the Neurod1 lineage?",Yes,Yes,
+5,"In mouse lung, NEUROD1 is absent from pulmonary neuroendocrine cells.",[3],Is NEUROD1 absent from pulmonary neuroendocrine cells in mouse lung?,Yes,Yes,
+6,"In SCLC, NEUROD1 regulates genes mostly distinct from ASCL1 targets.",[3],"In SCLC, does NEUROD1 regulate genes mostly distinct from ASCL1 targets?",Yes,Yes,
+7,"In SCLC, genes regulated by NEUROD1 commonly contribute to neuronal function.",[3],"In SCLC, do genes regulated by NEUROD1 commonly contribute to neuronal function?",Yes,Yes,
+8,NEUROD1-induced mCherry-positive neurons were not traced to astrocytes.,[4],Were NEUROD1-induced mCherry-positive neurons not traced to astrocytes?,Yes,Yes,
+9,"Tamoxifen treatment before or after viral injection did not block NEUROD1’s induction of mCherry-positive, NeuN-positive neurons.",[4],"Did tamoxifen treatment before or after viral injection fail to block NEUROD1’s induction of mCherry-positive, NeuN-positive neurons?",Yes,Yes,

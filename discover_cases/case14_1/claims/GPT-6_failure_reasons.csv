@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,KLF4 has demonstrated tumor-promoting functions in experimental models of CRC.,Zhao et al. (2004),Idk,wrong_fact,"The cited paper identifies KLF4 as a potential tumor suppressor, rather than supporting a tumor-promoting role."

@@ -1,0 +1,16 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,APOE4 is a risk factor for Alzheimer’s disease.,[1];[2],Is APOE4 a risk factor for Alzheimer’s disease?,Yes,Yes,
+2,"In AD-model mice, APOE4 was associated with enrichment of effector-lo TIMs.",[1],Was APOE4 associated with enrichment of effector-lo TIMs in AD-model mice?,Yes,Yes,
+3,"In AD-model mice, effector-lo TIMs had impaired amyloid-β clearance during aducanumab treatment.",[1],Did effector-lo TIMs have impaired amyloid-β clearance during aducanumab treatment in AD-model mice?,Yes,Idk,Effector-lo clearance was tested separately from aducanumab treatment.
+4,"In AD-model mice, effector-lo TIMs had altered communication during aducanumab treatment.",[1],Did effector-lo TIMs have altered communication during aducanumab treatment in AD-model mice?,Yes,Yes,
+5,Effector-lo TIMs may contribute to AD pathology.,[1],May effector-lo TIMs contribute to AD pathology?,Yes,Yes,
+6,"In iPSC-derived cells, APOE4 recapitulated Alzheimer’s disease-associated phenotypes.",[3],Did APOE4 recapitulate Alzheimer’s disease-associated phenotypes in iPSC-derived cells?,Yes,Yes,
+7,"In iPSC-derived cells, conversion of APOE4 to APOE3 alleviated most Alzheimer’s disease-associated phenotypes.",[3],Did conversion of APOE4 to APOE3 alleviate most Alzheimer’s disease-associated phenotypes in iPSC-derived cells?,Yes,Yes,
+8,"In iPSC-derived cells, conversion of APOE4 to APOE3 did not alleviate Aβ42 secretion.",[3],Did conversion of APOE4 to APOE3 fail to alleviate Aβ42 secretion in iPSC-derived cells?,Yes,Yes,
+9,APOE4 may affect pathology mainly through impaired astrocyte- and microglia-mediated Aβ clearance.,[3],May APOE4 affect pathology mainly through impaired astrocyte- and microglia-mediated Aβ clearance?,Yes,Idk,The passage reports impaired clearance but does not establish it as the main pathway.
+10,APOE4 is the strongest genetic risk factor for late-onset Alzheimer’s disease.,[2],Is APOE4 the strongest genetic risk factor for late-onset Alzheimer’s disease?,Yes,Yes,
+11,APOE4 is associated with earlier amyloid deposition.,[2],Is APOE4 associated with earlier amyloid deposition?,Yes,Yes,
+12,APOE4 is associated with greater amyloid burden.,[2],Is APOE4 associated with greater amyloid burden?,Yes,Yes,
+13,APOE4 is associated with faster progression.,[2],Is APOE4 associated with faster progression?,Yes,Yes,
+14,APOE4 is associated with brain atrophy.,[2],Is APOE4 associated with brain atrophy?,Yes,Yes,
+15,APOE4 is associated with increased tau pathology.,[2],Is APOE4 associated with increased tau pathology?,Yes,Yes,

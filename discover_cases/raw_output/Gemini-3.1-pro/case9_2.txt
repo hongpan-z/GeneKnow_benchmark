@@ -1,0 +1,11 @@
+The transcription factor OLIG2 is an essential, multi-stage regulator of oligodendrocyte development, maturation, and regeneration. Specifically, OLIG2 is strictly required for the initial specification of the oligodendrocyte lineage from neural progenitor cells in the developing central nervous system. Beyond early lineage commitment, OLIG2 continues to direct the subsequent differentiation of oligodendrocyte progenitor cells (OPCs) into immature, myelinating oligodendrocytes, a process mediated in part through targeted transcriptional repression. The functional impact of OLIG2 extends beyond normal embryonic development into active tissue repair; experimental gain-of-function (upregulation) of OLIG2 in OPCs enhances their migratory capacity and accelerates their terminal differentiation, resulting in precocious myelination and significantly enhanced remyelination of demyelinated lesions. Representing a critical Gene-context relationship, direct evidence establishes that OLIG2 functions as an indispensable intrinsic driver that actively controls the specification, differentiation, and regenerative potential of oligodendrocytes.
+
+**References**
+Takebayashi, H., Nabeshima, Y., Yoshida, S., et al. (2002). The Basic Helix-Loop-Helix Factor Olig2 Is Essential for the Development of Motoneuron and Oligodendrocyte Lineages. *Current Biology*, *12*, 1157-1163. [https://doi.org/10.1016/s0960-9822(02)00926-0](https://doi.org/10.1016/s0960-9822(02)00926-0)
+Cited by: 649
+
+Wegener, A., Deboux, C., Bachelin, C., et al. (2014). Gain of Olig2 function in oligodendrocyte progenitors promotes remyelination. *Brain*, *138*, 120-135. [https://doi.org/10.1093/brain/awu375](https://doi.org/10.1093/brain/awu375)
+Cited by: 212
+
+Zhang, K., Chen, S., Yang, Q., et al. (2022). The Oligodendrocyte Transcription Factor 2 OLIG2 regulates transcriptional repression during myelinogenesis in rodents. *Nature Communications*, *13*. [https://doi.org/10.1038/s41467-022-29068-z](https://doi.org/10.1038/s41467-022-29068-z)
+Cited by: 114

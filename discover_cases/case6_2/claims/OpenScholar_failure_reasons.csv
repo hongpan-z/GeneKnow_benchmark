@@ -1,0 +1,18 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+10,NEUROD1 has been implicated in the regulation of Notch during the transition between neuronal differentiation and maturation.,[6],Idk,wrong_fact,"The passage identifies miR-124, not NEUROD1, as regulating Notch."
+11,NEUROD1 has been implicated in the regulation of NeuroD1 during the transition between neuronal differentiation and maturation.,[6],Idk,evidence_absent,The passage does not discuss NEUROD1 regulating itself.
+15,Overexpression of NEUROD1 in NG2 glial cells led to activation of the MAPK pathway.,[5],Idk,evidence_absent,The passage does not discuss MAPK activation in NG2 glial cells.
+16,Overexpression of NEUROD1 in NG2 glial cells led to expression of neuronal markers.,[5],Idk,evidence_absent,The passage does not discuss NEUROD1 overexpression in NG2 glial cells.
+17,The activation of the MAPK pathway and expression of neuronal markers following NEUROD1 overexpression in NG2 glial cells indicate that NEUROD1 is sufficient to drive glial cells towards a neuronal fate.,[5],Idk,evidence_absent,The passage does not discuss MAPK activation after NEUROD1 overexpression.
+20,NEUROD1 conversion of Müller cells into retinal neurons has potential for regenerative medicine.,[7],Idk,evidence_absent,The passage does not discuss Müller cells or retinal neuron conversion.
+22,"After spinal cord injury, NEUROD1 converts reactive astrocytes into neurons in the dorsal horn of the spinal cord.",[6],Idk,evidence_absent,The passage does not discuss astrocyte conversion in the injured spinal cord.
+23,Neurons converted from reactive astrocytes by NEUROD1 in the dorsal horn of the spinal cord can functionally mature and integrate into local spinal cord circuitry.,[6],Idk,evidence_absent,The passage does not discuss converted neurons or their integration.
+24,The study of NEUROD1 conversion of reactive astrocytes into neurons suggests that NEUROD1-mediated neuronal conversion can occur in the contusive SCI model with a long delay after injury.,[6],Idk,evidence_absent,The passage does not discuss delayed conversion after contusive spinal cord injury.
+25,NEUROD1-mediated neuronal conversion offers a potential therapeutic strategy for SCI repair.,[6],Idk,evidence_absent,The passage does not discuss spinal cord injury repair.
+26,A study used the sea urchin embryo model to investigate the role of miR-124 in regulating various transitions of neuronal development.,[8],Idk,evidence_absent,The passage does not mention sea urchin embryos or miR-124.
+27,NEUROD1 has been identified as a direct upstream regulator of the proneural gene POU3F2.,[8],Idk,wrong_fact,"The passage identifies RFX4, not NEUROD1, as a direct regulator of POU3F2."
+28,NEUROD1 has been identified as a direct upstream regulator of the proneural gene NEUROD1.,[8],Idk,evidence_absent,The passage does not discuss NEUROD1 directly regulating itself.
+29,RFX4 is a transcription factor.,[1],Idk,evidence_absent,The passage does not mention RFX4.
+30,RFX4 interacts with the promoter of POU3F2.,[1],Idk,evidence_absent,The passage does not mention RFX4.
+31,RFX4 interacts with the promoter of NEUROD1.,[1],Idk,evidence_absent,The passage does not mention RFX4.
+32,RFX4 interaction with the promoters of POU3F2 and NEUROD1 drives human embryonic stem cells towards a neuronal fate.,[1],Idk,evidence_absent,The passage does not mention RFX4 or its promoter interactions.

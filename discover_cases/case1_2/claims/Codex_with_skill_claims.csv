@@ -1,0 +1,13 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"During astrocyte development, SOX9 helps activate lineage genes with NFIA at astrocyte regulatory elements.",[1],Does SOX9 help NFIA activate lineage genes at astrocyte regulatory elements during astrocyte development?,Yes,Yes,
+2,"During astrocyte development, SOX3 can restrain the activation of lineage genes by SOX9 and NFIA at astrocyte regulatory elements.",[1],Can SOX3 restrain SOX9- and NFIA-mediated activation of lineage genes at astrocyte regulatory elements?,Yes,Yes,
+3,"During astrocyte development, the roles of SOX9, NFIA, and SOX3 support a sequential and context-dependent glial transcription program.",[1],"Do the roles of SOX9, NFIA, and SOX3 support a sequential, context-dependent glial transcription program?",Yes,Yes,
+4,"In the developing mouse brain, astrocytic SOX9 controls Gabbr1 expression in the olfactory bulb.",[2],Does astrocytic SOX9 control Gabbr1 expression in the developing mouse olfactory bulb?,Yes,Yes,
+5,"In the developing mouse brain, astrocytic SOX9 controls morphological complexity in the olfactory bulb.",[2],Does astrocytic SOX9 control morphological complexity in the developing mouse olfactory bulb?,Yes,Yes,
+6,"In the developing mouse brain, much of the effect of astrocytic SOX9 on Gabbr1 expression and morphological complexity in the olfactory bulb is absent in the tested cortex and hippocampus.",[2],Is much of astrocytic SOX9's olfactory-bulb effect absent in the tested cortex and hippocampus?,Yes,Yes,
+7,The effects of astrocytic SOX9 in the developing mouse brain indicate region-specific function.,[2],Do astrocytic SOX9 effects in the developing mouse brain indicate region-specific function?,Yes,Yes,
+8,"In the adult brain, SOX9 marks most astrocytes outside neurogenic regions.",[3],Does SOX9 mark most adult-brain astrocytes outside neurogenic regions?,Yes,Yes,
+9,"In the adult brain, SOX9 is elevated in some reactive astrocyte settings.",[3],Is SOX9 elevated in some reactive astrocyte settings in the adult brain?,Yes,Yes,
+10,"In the adult brain, SOX9 is an astrocyte identity marker.",[3],Is SOX9 an astrocyte identity marker in the adult brain?,Yes,Yes,
+11,"In the adult brain, SOX9 is an astrocyte state-associated signal.",[3],Is SOX9 an astrocyte state-associated signal in the adult brain?,Yes,Yes,
+12,SOX9 marker expression alone does not establish functional causation.,[3],Does SOX9 marker expression alone fail to establish functional causation?,Yes,Yes,

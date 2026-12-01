@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+18,The exploratory 60-patient retrospective study's finding that tumor Akkermansia may refine outcomes within PD-L1-low disease needs independent validation.,[5];[6],Idk,overstated,The paper warrants further validation but does not specify that it must be independent.
+19,A 2026 correction to the tumor Akkermansia study added omitted acknowledgements.,[5];[6],Idk,ambiguous_or_inconclusive,The passage mentions a correction but does not say whether it added omitted acknowledgements.
+20,A 2026 correction states that the original tumor Akkermansia article was updated.,[5];[6],Idk,ambiguous_or_inconclusive,The passage notes a correction but does not quote its contents or confirm that it states the article was updated.

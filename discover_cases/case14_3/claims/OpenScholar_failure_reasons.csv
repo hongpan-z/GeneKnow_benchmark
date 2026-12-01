@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,KLF4 promotes CRC metastasis by regulating matrix metalloproteinase 2 and E-cadherin.,[4],No,wrong_fact,The paper says KLF4 inhibits metastasis; miR-29a promotes it by targeting KLF4.
+9,KLF4 overexpression attenuates the effects of miR-92a on CRC cell motility.,[3],Idk,evidence_absent,The passage does not discuss miR-92a or cell motility.

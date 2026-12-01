@@ -1,0 +1,7 @@
+id,claim,question,claim_answer,category
+1,The TCF7L2 rs7903146 T allele was associated with increased incident type 2 diabetes.,Is the TCF7L2 risk allele associated with increased type 2 diabetes incidence?,Yes,role
+2,The association between the TCF7L2 risk allele and incident diabetes increased with dietary fibre intake.,Was the TCF7L2 risk allele more strongly associated with type 2 diabetes incidence at higher fibre intake?,Yes,outcome
+3,Higher fibre intake was associated with lower diabetes incidence among non-risk CC genotype carriers; this association was not detected among T-allele carriers.,Was higher fibre intake associated with lower type 2 diabetes incidence among TCF7L2 non-risk homozygotes?,Yes,outcome
+4,The association of the TCF7L2 risk allele with elevated baseline HbA1c increased with fibre intake.,Was the TCF7L2 risk allele more strongly associated with higher HbA1c at higher fibre intake in the diabetes study?,Yes,outcome
+5,Higher fibre intake was associated with lower HbA1c among CC genotype carriers.,Was higher fibre intake associated with lower HbA1c among TCF7L2 non-risk homozygotes in the diabetes study?,Yes,outcome
+6,The TCF7L2 risk allele has a stronger association with type 2 diabetes among individuals with higher dietary glycaemic load.,Is the TCF7L2 risk allele more strongly associated with type 2 diabetes at higher glycaemic load?,Yes,outcome

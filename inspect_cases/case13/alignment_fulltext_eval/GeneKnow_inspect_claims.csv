@@ -1,0 +1,13 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,"In NSCLC, tumor-cell-intrinsic PD-L1 increases cytokine and chemokine expression through Jak2/Stat3 activation.","In NSCLC, does tumor-cell-intrinsic PD-L1 increase cytokine expression through Jak2/Stat3 activation?",Yes,Yes,
+2,PD-L1 binds to PTP1B.,Does PD-L1 bind to PTP1B?,Yes,Yes,
+3,"PD-L1 inhibits PTP1B, subsequently activating Jak2/Stat3 signaling.",Does PD-L1 activate Jak2/Stat3 signaling by inhibiting PTP1B?,Yes,Yes,
+4,"In PD-L1-high NSCLC, nuclear PD-L1 enhances the transcriptional activity of phosphorylated Stat3 for IL-6 and other cytokines and chemokines.","In PD-L1-high NSCLC, does nuclear PD-L1 enhance phosphorylated Stat3's transcriptional activity for IL-6?",Yes,Yes,
+5,Nuclear PD-L1 contributes to transcription of molecules that recruit and activate MDSCs.,Does nuclear PD-L1 contribute to transcription of molecules that recruit MDSCs?,Yes,Yes,
+6,"In primary lung cancer cell cultures, cytokine and chemokine levels were higher in PD-L1-high than PD-L1-low tumors.",Were cytokine levels higher in primary cultures from PD-L1-high than PD-L1-low lung tumors?,Yes,Yes,
+7,"PD-1/PD-L1-targeted immunotherapy can prolong survival in NSCLC, particularly in patients with PD-L1-positive tumors.",Can PD-1/PD-L1-targeted immunotherapy prolong survival in NSCLC patients with PD-L1-positive tumors?,Yes,Yes,
+8,Only about 40% of NSCLC patients with PD-L1-positive tumors benefit from immune checkpoint inhibitors.,Do only about 40% of NSCLC patients with PD-L1-positive tumors benefit from immune checkpoint inhibitors?,Yes,Yes,
+9,IL-6/Jak/Stat3 pathway enrichment was found in responders with low PD-L1.,Was IL-6/Jak/Stat3 pathway enrichment found in responders with low PD-L1?,Yes,Yes,
+10,IL-6/Jak/Stat3 pathway enrichment was found in non-responders with high PD-L1.,Was IL-6/Jak/Stat3 pathway enrichment found in non-responders with high PD-L1?,Yes,Yes,
+11,High IL-6 expression was associated with poor outcomes after immune checkpoint inhibitor therapy in PD-L1-high NSCLC.,"In PD-L1-high NSCLC, was high IL-6 expression associated with poor outcomes after immune checkpoint inhibitor therapy?",Yes,Yes,
+12,High IL-6 expression was not associated with poor outcomes after immune checkpoint inhibitor therapy in PD-L1-low NSCLC.,"In PD-L1-low NSCLC, was high IL-6 expression unassociated with poor outcomes after immune checkpoint inhibitor therapy?",Yes,Yes,

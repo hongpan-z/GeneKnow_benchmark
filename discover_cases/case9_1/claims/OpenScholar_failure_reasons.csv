@@ -1,0 +1,13 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+5,Olig2 is essential for the differentiation of oligodendrocyte precursor cells (OPCs) into mature oligodendrocytes.,[4],Idk,overstated,"The paper reports reduced differentiation after Olig2 deletion, but does not establish that Olig2 is essential."
+14,Olig2 is required for neural progenitor cell survival via proper Mdm2 splicing and p53 suppression.,[6],Idk,overstated,"The paper links Olig2 to NPC proliferation and survival, but does not show it is required for survival."
+15,Olig2 is required for oligodendrocyte progenitor cell survival via proper Mdm2 splicing and p53 suppression.,[6],Idk,wrong_fact,"The Ddx20-p53 survival pathway in OPCs may function independently of Olig2, contrary to the claimed mechanism."
+18,Olig2 dysregulation can lead to hypomyelination.,[3],Idk,evidence_absent,"The passage reports oligodendrocyte deficits, but provides no evidence that Olig2 dysregulation causes hypomyelination."
+19,Olig2 dysregulation can lead to myelin defects.,[3],Idk,evidence_absent,The passage does not report myelin defects resulting from Olig2 dysregulation.
+21,"Olig2 interacts with other transcription factors, such as Ngn2, to control oligodendrogenesis.",[4],Idk,overstated,The paper describes cooperation with other transcription factors but does not identify Ngn2.
+22,Previous studies suggested that Olig2 deletion enhances OL maturation.,[0],Idk,evidence_absent,The passage does not report previous studies suggesting Olig2 deletion enhances oligodendrocyte maturation.
+23,Previous studies suggested that Olig2 deletion enhances myelination.,[0],Idk,evidence_absent,The passage does not report previous studies suggesting Olig2 deletion enhances myelination.
+27,Findings about Olig2 deletion highlight the importance of validating genetic manipulation with cell lineage tracing in studying myelination.,[8],Idk,evidence_absent,The passage does not discuss Olig2 deletion or its implications for lineage tracing.
+29,The peroxisome proliferator-activated receptor γ (PPARγ) signaling pathway is essential for the terminal differentiation of oligodendrocytes.,[8],Idk,overstated,"PPARγ inhibition compromised differentiation, but the passage does not establish that the pathway is essential."
+31,Olig2 dysregulation has been implicated in ischemic stroke.,[1],Idk,evidence_absent,"The paper discusses Olig2 as a therapeutic target, not Olig2 dysregulation in stroke."
+32,Olig2 dysregulation has been implicated in demyelinating diseases.,[0],Idk,evidence_absent,The passage does not link Olig2 dysregulation to the development of demyelinating diseases.

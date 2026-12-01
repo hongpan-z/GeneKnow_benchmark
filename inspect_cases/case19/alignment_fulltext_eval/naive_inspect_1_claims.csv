@@ -1,0 +1,13 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,CNS neuroblastoma with FOXR2 activation (CNS NB-FOXR2) is a molecularly defined CNS tumor entity.,Is CNS neuroblastoma with FOXR2 activation a molecularly defined CNS tumor entity?,Yes,Yes,
+2,CNS NB-FOXR2 is predominantly composed of tumors with CNS-PNET histology.,Is CNS NB-FOXR2 predominantly composed of tumors with CNS-PNET histology?,Yes,Yes,
+3,CNS NB-FOXR2 is enriched for CNS neuroblastoma and ganglioneuroblastoma variants.,Is CNS NB-FOXR2 enriched for ganglioneuroblastoma variants?,Yes,Yes,
+4,Genome-wide sequencing revealed complex inter- and intrachromosomal rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors.,Did genome-wide sequencing reveal complex chromosomal rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors?,Yes,Yes,
+5,The rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors included fusion transcripts that retain the full FOXR2 coding sequence.,Did the FOXR2 rearrangements include fusion transcripts retaining the full FOXR2 coding sequence?,Yes,Yes,
+6,The rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors included tandem duplications.,Did the rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors include tandem duplications?,Yes,Yes,
+7,The rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors included deletions near FOXR2.,Did the rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors include deletions near FOXR2?,Yes,Yes,
+8,A mitochondrial DNA insertion in a CNS NB-FOXR2 tumor created a novel FOXR2 promoter.,Did a mitochondrial DNA insertion create a novel FOXR2 promoter in a CNS NB-FOXR2 tumor?,Yes,Yes,
+9,The rearrangements converging on FOXR2 resulted in increased FOXR2 expression in CNS NB-FOXR2 tumors compared with other CNS tumor types and normal brain.,Did the rearrangements increase FOXR2 expression in CNS NB-FOXR2 tumors compared with other CNS tumor types?,Yes,Yes,
+10,FOXR2 is not expressed in other CNS tumors or normal brain.,Is FOXR2 absent from other CNS tumors?,Yes,Yes,
+11,The rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors are suggestive of FOXR2 activation facilitated by promoters of active genes.,Do the FOXR2 rearrangements suggest that active gene promoters facilitate FOXR2 activation?,Yes,Yes,
+12,The rearrangements converging on FOXR2 in CNS NB-FOXR2 tumors are suggestive of FOXR2 activation instigating oncogenic activity that defines the CNS NB-FOXR2 entity.,Do the FOXR2 rearrangements suggest that FOXR2 activation drives oncogenic activity defining CNS NB-FOXR2?,Yes,Yes,

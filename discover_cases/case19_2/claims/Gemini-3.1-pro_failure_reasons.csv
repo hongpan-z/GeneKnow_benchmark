@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+12,"In central nervous system (CNS) neuroblastomas, FOXR2 drives tumor formation by specifically targeting LHX6+/DLX+ neural lineages.","(Jessa et al., 2024)",Idk,overstated,"The lineages are implicated, but the paper does not establish that FOXR2 selectively targets them."

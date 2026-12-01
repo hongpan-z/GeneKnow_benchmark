@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,MYOD1 (MyoD) is a transcription factor.,"(Davis et al., 1987)",Idk,evidence_absent,The cited passage does not identify MyoD as a transcription factor.
+2,The functional relationship between MYOD1 (MyoD) and skeletal muscle cells has been shown directly in cultured cells and in mice.,"(Davis et al., 1987)",No,overstated,The paper demonstrates effects in cultured cells but does not prove a role in normal myogenesis in mice.

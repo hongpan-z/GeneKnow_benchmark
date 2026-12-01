@@ -1,0 +1,19 @@
+### **Synopsis**
+
+ESR1 encodes estrogen receptor alpha (ERα), which regulates breast cancer cell proliferation and contributes to endocrine therapy resistance (Toy et al., 2013). In MCF-7 breast cancer cells, ERα promoted proliferation by suppressing p53 and p21 expression and increasing proliferating cell nuclear antigen (PCNA) and Ki-67 expression (Liao et al., 2014). Furthermore, ERα increased miR-17 expression, which suppressed p21, while estradiol enhanced ERα-mediated cellular proliferation (Liao et al., 2014). Genetic analysis of metastatic ER-positive breast tumors identified ESR1 ligand-binding domain mutations in 14 of 80 cases, including recurrent Y537S, Y537N, and D538G substitutions (Toy et al., 2013). Functional experiments demonstrated that mutant receptors stimulated transcription and cellular proliferation independently of estrogen and exhibited reduced sensitivity to ER antagonists (Toy et al., 2013). An independent study identified ESR1 mutations in six of 11 patients with metastatic ER-positive breast cancer previously treated with endocrine therapies and experimentally demonstrated constitutive receptor activation (Robinson et al., 2013). Subsequent functional characterization revealed mutation-specific differences in receptor activity and susceptibility to pharmacological inhibition, with Y537S exhibiting particularly strong estrogen-independent activity (Toy et al., 2017). In xenograft experiments, Y537S-driven tumors demonstrated greater sensitivity to the experimental ER antagonist AZD9496 than to fulvestrant (Toy et al., 2017). These findings directly establish functional roles for ERα in breast cancer proliferation and mutation-specific endocrine resistance within the investigated experimental models.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed+3
+
+
+
+### **References**
+
+Liao, X.-H., Lu, D.-L., Wang, N., Liu, L.-Y., Wang, Y., Li, Y.-Q., Yan, T.-B., Sun, X.-G., Hu, P., & Zhang, T.-C. (2014). Estrogen receptor α mediates proliferation of breast cancer MCF-7 cells via a p21/PCNA/E2F1-dependent pathway. *The FEBS Journal, 281*(3), 927–942. [https://doi.org/10.1111/febs.12658](https://doi.org/10.1111/febs.12658?utm_source=chatgpt.com)
+
+Robinson, D. R., Wu, Y.-M., Vats, P., Su, F., Lonigro, R. J., Cao, X., Kalyana-Sundaram, S., Wang, R., Ning, Y., Hodges, L., Gursky, A., Siddiqui, J., Tomlins, S. A., Roychowdhury, S., Pienta, K. J., Kim, S. Y., Roberts, J. S., Rae, J. M., Van Poznak, C. H., . . . Chinnaiyan, A. M. (2013). Activating ESR1 mutations in hormone-resistant metastatic breast cancer. *Nature Genetics, 45*(12), 1446–1451. [https://doi.org/10.1038/ng.2823](https://doi.org/10.1038/ng.2823?utm_source=chatgpt.com)
+
+Toy, W., Shen, Y., Won, H., Green, B., Sakr, R. A., Will, M., Li, Z., Gala, K., Fanning, S., King, T. A., Hudis, C., Chen, D., Taran, T., Hortobagyi, G., Greene, G., Berger, M., Baselga, J., & Chandarlapaty, S. (2013). ESR1 ligand-binding domain mutations in hormone-resistant breast cancer. *Nature Genetics, 45*(12), 1439–1445. [https://doi.org/10.1038/ng.2822](https://doi.org/10.1038/ng.2822?utm_source=chatgpt.com)
+
+Toy, W., Weir, H., Razavi, P., Lawson, M., Goeppert, A. U., Mazzola, A. M., Smith, A., Wilson, J., Morrow, C., Wong, W. L., De Stanchina, E., Carlson, K. E., Martin, T. S., Uddin, S., Li, Z., Fanning, S., Katzenellenbogen, J. A., Greene, G., Baselga, J., & Chandarlapaty, S. (2017). Activating ESR1 mutations differentially affect the efficacy of ER antagonists. *Cancer Discovery, 7*(3), 277–287. [https://doi.org/10.1158/2159-8290.CD-15-1523](https://doi.org/10.1158/2159-8290.CD-15-1523?utm_source=chatgpt.com)

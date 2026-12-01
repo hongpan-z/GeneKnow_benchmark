@@ -8,7 +8,8 @@ and checks if the evidence supports them (measures precision/alignment).
 Usage:
     python inspect_alignment_eval.py --input_dir <path> --output_dir <path> \
                                      --gene <gene_name> --constraints <constraint1> [<constraint2> ...] \
-                                     [--model <model>]
+                                     [--model <model>] \
+                                     [--evidence_file <fulltext_evidence.csv>]
 
 Example:
     python inspect_alignment_eval.py --input_dir ../inspect_cases/case1/naive_inspect_2 \
@@ -197,12 +198,15 @@ def calculate_alignment(claim_answers: list, evidence_answers: list) -> float:
     return true_count / valid_count
 
 
-def discover_files(input_dir: Path) -> tuple:
+def discover_files(input_dir: Path, evidence_file: str = None) -> tuple:
     """
     Discover summary and evidence files in input directory.
 
     Args:
         input_dir: Path to input directory
+        evidence_file: Optional CSV with a 'text' column. When provided, it is
+            used as the evidence source for every method instead of the
+            method-specific evidence_passages/ directory.
 
     Returns:
         Tuple of (summary_file_path, evidence_file_path)
@@ -220,6 +224,14 @@ def discover_files(input_dir: Path) -> tuple:
     if not summary_file.exists():
         print(f"Error: Summary file not found: {summary_file}")
         sys.exit(1)
+
+    # Optional override: use the same full-text evidence for all methods.
+    if evidence_file:
+        evidence_path = Path(evidence_file)
+        if not evidence_path.exists():
+            print(f"Error: Evidence file not found: {evidence_path}")
+            sys.exit(1)
+        return str(summary_file), str(evidence_path)
 
     # Find evidence directory and files
     evidence_dir = input_dir / "evidence_passages"
@@ -250,7 +262,9 @@ def discover_files(input_dir: Path) -> tuple:
 
 def run_alignment_evaluation(input_dir: Path, output_dir: Path,
                              gene: str, constraints: list,
-                             model: str = "gpt-5-mini") -> None:
+                             model: str = "gpt-5-mini",
+                             evidence_file: str = None,
+                             gene_aliases: list | None = None) -> None:
     """
     Run the alignment evaluation workflow.
 
@@ -260,9 +274,12 @@ def run_alignment_evaluation(input_dir: Path, output_dir: Path,
         gene: Gene name for prompt generation
         constraints: List of constraints/contexts for prompt generation
         model: LLM model to use
+        evidence_file: Optional CSV with a 'text' column used as the evidence
+            source for every method. When omitted, the method's own
+            evidence_passages/ file is used.
     """
     # Discover files
-    summary_file, evidence_file = discover_files(input_dir)
+    summary_file, evidence_file_path = discover_files(input_dir, evidence_file)
 
     # Initialize
     api_key = os.getenv("OPENAI_API_KEY")
@@ -281,12 +298,12 @@ def run_alignment_evaluation(input_dir: Path, output_dir: Path,
     summary = load_summary(summary_file)
     print(f"Summary length: {len(summary)} characters")
 
-    print(f"\nLoading evidence from: {evidence_file}")
-    evidence = load_evidence(evidence_file)
+    print(f"\nLoading evidence from: {evidence_file_path}")
+    evidence = load_evidence(evidence_file_path)
     print(f"Evidence length: {len(evidence)} characters")
 
     # Create prompt parameters
-    inserts = generate_prompt_insert(gene, [], constraints)
+    inserts = generate_prompt_insert(gene, gene_aliases or [], constraints)
     prompt_parameters = {
         "g_insert": inserts["g_insert"],
         "ct_insert": inserts["ct_insert"],
@@ -423,6 +440,17 @@ def main():
         default="gpt-5-mini",
         help="LLM model to use (default: gpt-5-mini)"
     )
+    parser.add_argument(
+        "--evidence_file",
+        default=None,
+        help="Optional CSV with a 'text' column to use as evidence for all methods."
+    )
+    parser.add_argument(
+        "--gene_aliases",
+        nargs='*',
+        default=[],
+        help="Optional gene aliases to include in the prompt."
+    )
 
     args = parser.parse_args()
 
@@ -434,7 +462,9 @@ def main():
         output_dir=output_dir,
         gene=args.gene,
         constraints=args.constraints,
-        model=args.model
+        model=args.model,
+        evidence_file=args.evidence_file,
+        gene_aliases=args.gene_aliases
     )
 
 

@@ -1,0 +1,47 @@
+### **Synopsis**
+
+Krüppel-like factor 4 (KLF4) exhibits both tumor-suppressive and tumor-promoting activities in experimental models of colorectal cancer (CRC). In human colon cancer tissues, KLF4 expression was significantly reduced compared with noncancerous tissues, and its loss independently predicted survival and cancer recurrence (Patel et al., 2010).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Experimental restoration of KLF4 expression in human RKO colon cancer cells reduced anchorage-independent growth, migration, invasion, and tumorigenicity in vivo without inducing apoptosis (Dang et al., 2003).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Intestinal epithelial deletion of *Klf4* increased colonic tumor formation in both *Apc* mutant and azoxymethane-treated mice. These tumors also exhibited reduced expression of DNA repair proteins Ku70 and RAD51 (Ghaleb et al., 2016).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Conversely, in LGR5⁺CD44⁺EpCAM⁺ colorectal cancer stem cells, KLF4 knockdown reduced stemness, migration, invasion, and mesenchymal characteristics, whereas KLF4 overexpression restored stemness and mesenchymal properties through TGF-β1/Smad/Snail signaling. Pharmacological inhibition of this pathway abolished these KLF4-mediated effects (Leng et al., 2020).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Additionally, Yuan et al. (2024) demonstrated that KLF4 promoted CRC cell proliferation, invasion, and epithelial–mesenchymal transition through STAT3 signaling, with tumor-promoting activity confirmed in mouse xenografts.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Thus, direct experimental evidence documents opposing functional effects of KLF4 in the specific CRC models examined; these findings do not establish a universally tumor-suppressive or oncogenic function.
+
+
+
+### **References (APA 7th edition)**
+
+Dang, D. T., Chen, X., Feng, J., Torbenson, M., Dang, L. H., & Yang, V. W. (2003). Overexpression of Krüppel-like factor 4 in the human colon cancer cell line RKO leads to reduced tumorigenecity. *Oncogene, 22*(22), 3424–3430. [https://doi.org/10.1038/sj.onc.1206413](https://doi.org/10.1038/sj.onc.1206413?utm_source=chatgpt.com)
+
+Ghaleb, A. M., Elkarim, E. A., Bialkowska, A. B., & Yang, V. W. (2016). KLF4 suppresses tumor formation in genetic and pharmacological mouse models of colonic tumorigenesis. *Molecular Cancer Research, 14*(4), 385–396. [https://doi.org/10.1158/1541-7786.MCR-15-0410](https://doi.org/10.1158/1541-7786.MCR-15-0410?utm_source=chatgpt.com)
+
+Leng, Z., Li, Y., Zhou, G., Lv, X., Ai, W., Li, J., & Hou, L. (2020). Krüppel-like factor 4 regulates stemness and mesenchymal properties of colorectal cancer stem cells through the TGF-β1/Smad/snail pathway. *Journal of Cellular and Molecular Medicine, 24*(2), 1866–1877. [https://doi.org/10.1111/jcmm.14882](https://doi.org/10.1111/jcmm.14882?utm_source=chatgpt.com)
+
+Patel, N. V., Ghaleb, A. M., Nandan, M. O., & Yang, V. W. (2010). Expression of the tumor suppressor Krüppel-like factor 4 as a prognostic predictor for colon cancer. *Cancer Epidemiology, Biomarkers & Prevention, 19*(10), 2631–2638. [https://doi.org/10.1158/1055-9965.EPI-10-0677](https://doi.org/10.1158/1055-9965.EPI-10-0677?utm_source=chatgpt.com)
+
+Yuan, L., Meng, Y., & Xiang, J. (2024). KLF4 induces colorectal cancer by promoting EMT via STAT3 activation. *Digestive Diseases and Sciences, 69*(8), 2841–2855. [https://doi.org/10.1007/s10620-024-08473-y](https://doi.org/10.1007/s10620-024-08473-y?utm_source=chatgpt.com)

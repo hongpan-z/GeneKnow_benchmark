@@ -1,0 +1,11 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NKX2-1 is involved in regulating gene expression associated with the AT2 program.,[1];[2],Is NKX2-1 involved in regulating gene expression associated with the AT2 program?,Yes,Yes,
+2,"In AT2 cells, CEBPA confers AT2-specific chromatin-binding specificity on NKX2-1.",[1],Does CEBPA confer AT2-specific chromatin-binding specificity on NKX2-1 in AT2 cells?,Yes,Yes,
+3,"In AT2 cells, CEBPA promotes the AT2 program.",[1],Does CEBPA promote the AT2 program in AT2 cells?,Yes,Yes,
+4,NKX2-1 binding decreases after Cebpa deletion.,[1],Does NKX2-1 binding decrease after Cebpa deletion?,Yes,Yes,
+5,The order of NKX2-1 and CEBPA binding is unresolved.,[1],Is the order of NKX2-1 and CEBPA binding unresolved?,Yes,Idk,The passage does not discuss the order of binding.
+6,Chromatin closure may explain the decrease in NKX2-1 binding after Cebpa deletion.,[1],Could chromatin closure explain the decrease in NKX2-1 binding after Cebpa deletion?,Yes,Idk,The passage does not establish whether chromatin closure could explain the decrease.
+7,"During early lung morphogenesis, NKX2-1 interacts with YAP/TAZ-TEAD to direct AT1 fate choices relative to AT2.",[2],Does NKX2-1 interact with YAP/TAZ-TEAD during early lung morphogenesis to direct AT1 fate choices relative to AT2?,Yes,Yes,
+8,"Before birth, NKX2-1 directly regulates AT2-cell surfactant and lipid-homeostasis genes.",[2],Does NKX2-1 directly regulate AT2-cell surfactant and lipid-homeostasis genes before birth?,Yes,Yes,
+9,"Before birth, NKX2-1 induces targets for surfactant and host-defense protein synthesis.",[2],Does NKX2-1 induce targets for surfactant and host-defense protein synthesis before birth?,Yes,Yes,
+10,NKX2-1 was upregulated under conditions used to test LinPOS organoid differentiation into AT2 cells.,[3],Was NKX2-1 upregulated under conditions used to test LinPOS organoid differentiation into AT2 cells?,Yes,Yes,

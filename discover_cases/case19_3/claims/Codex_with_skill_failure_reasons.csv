@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+14,Embryonic mouse and stem-cell models implicate MEK/ERK signaling through DIRAS3 suppression in FOXR2-activated CNS neuroblastoma.,[2];[3],Idk,overstated,"The stem-cell model supports the pathway, but the cited evidence does not describe it in the mouse model."
+17,The clinical implications of CNS NB-FOXR2 should not be conflated with those of peripheral neuroblastoma.,[4];[1],Idk,evidence_absent,The passage does not discuss peripheral neuroblastoma or compare clinical implications.

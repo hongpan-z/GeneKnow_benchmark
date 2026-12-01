@@ -1,0 +1,12 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,"In advanced hormone receptor–positive breast cancer, baseline ESR1 Y537S mutations were associated with poor outcomes.",Were baseline ESR1 Y537S mutations associated with poor outcomes in advanced hormone receptor–positive breast cancer?,Yes,Yes,
+2,"In advanced hormone receptor–positive breast cancer, baseline ESR1 Y537C mutations were associated with good outcomes.",Were baseline ESR1 Y537C mutations associated with good outcomes in advanced hormone receptor–positive breast cancer?,Yes,Yes,
+3,"In reported ESR1 double mutations, the primary mutation was acquired in response to aromatase inhibitors.","In reported ESR1 double mutations, was the primary mutation acquired in response to aromatase inhibitors?",Yes,Yes,
+4,"During fulvestrant treatment, ESR1 F404 mutations were found only alongside preexisting activating ESR1 mutations.","During fulvestrant treatment, were ESR1 F404 mutations found only alongside preexisting activating ESR1 mutations?",Yes,Yes,
+5,"During fulvestrant treatment, ESR1 F404 mutations were acquired in cis with preexisting activating ESR1 mutations.","During fulvestrant treatment, were ESR1 F404 mutations acquired in cis with preexisting activating ESR1 mutations?",Yes,Yes,
+6,Modeling suggested that F404 mutations disrupt a bond involved in fulvestrant binding.,Did modeling suggest that F404 mutations disrupt a bond involved in fulvestrant binding?,Yes,Yes,
+7,"In vitro, F404L alone reduced fulvestrant sensitivity.",Did F404L alone reduce fulvestrant sensitivity in vitro?,Yes,Yes,
+8,"In vitro, F404L combined with D538G produced resistance to fulvestrant.",Did F404L combined with D538G produce fulvestrant resistance in vitro?,Yes,Yes,
+9,"In vitro, F404L combined with E380Q produced resistance to fulvestrant.",Did F404L combined with E380Q produce fulvestrant resistance in vitro?,Yes,Yes,
+10,F404 acquisition provided a growth advantage only during fulvestrant exposure.,Did F404 acquisition provide a growth advantage only during fulvestrant exposure?,Yes,Yes,
+11,The compound ESR1 mutations retained sensitivity to several novel estrogen receptor degraders.,Did the compound ESR1 mutations retain sensitivity to several novel estrogen receptor degraders?,Yes,Yes,

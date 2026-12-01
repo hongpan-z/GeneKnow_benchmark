@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+7,PAX5 is a key regulator of the transcriptional program in B cells.,[1];[2],Idk,overstated,"The paper supports PAX5's role in B-cell lineage commitment, but does not specify its role in the transcriptional program."
+9,PAX5 is required for B cell-specific expression of the Pax5 gene.,[1],Idk,evidence_absent,The passage does not say that PAX5 regulates its own expression.
+11,PAX5 dysregulation can lead to leukemia.,[1],Idk,evidence_absent,The passage does not mention leukemia.
+21,"PAX5 interacts with other transcription factors, such as Ebf1, to regulate chromatin reorganization in B cells.",[5],Idk,evidence_absent,The passage does not establish that PAX5 and Ebf1 jointly regulate chromatin reorganization.
+23,PAX5 has been implicated in the regulation of Pax5 gene expression in chicken B cells.,[1],Idk,wrong_fact,"The paper implicates Thy28 and MYH9, not PAX5 itself, in regulating Pax5 expression."

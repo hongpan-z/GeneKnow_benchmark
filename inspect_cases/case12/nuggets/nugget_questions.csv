@@ -1,0 +1,9 @@
+id,claim,question,claim_answer,category
+1,PD-L1 on melanoma-derived exosomes binds PD-1.,Does melanoma-derived exosomal PD-L1 bind PD-1?,Yes,mechanism
+2,"Melanoma-derived exosomal PD-L1 inhibits CD8 T-cell proliferation, cytokine production and cytotoxicity.",Does exosomal PD-L1 suppress CD8 T cell function in melanoma?,Yes,role
+3,"Melanoma-derived exosomes promoted melanoma growth in mice, with an effect inhibited by PD-L1 blockade.",Does exosomal PD-L1 promote melanoma growth?,Yes,outcome
+4,Pretreatment circulating exosomal PD-L1 was higher in melanoma patients who did not respond to pembrolizumab.,Is higher pretreatment exosomal PD-L1 associated with nonresponse to anti-PD-1 therapy in melanoma?,Yes,outcome
+5,An early increase in circulating exosomal PD-L1 distinguished melanoma responders from nonresponders to pembrolizumab.,Is an early exosomal PD-L1 increase associated with response to anti-PD-1 therapy in melanoma?,Yes,outcome
+6,IFN-γ increased exosomal PD-L1 released by melanoma cells and the corresponding exosomal binding to PD-1.,Does IFN-gamma increase melanoma exosomal PD-L1 binding to PD-1?,Yes,mechanism
+7,The authors report that PD-1 antibodies can block exosomal PD-L1-mediated T-cell inhibition.,Can PD-1 antibodies block melanoma exosomal PD-L1-mediated T cell inhibition?,Yes,mechanism
+8,Melanoma-derived exosomal PD-L1 primarily targets PD-1+ CD8 T cells.,Does exosomal PD-L1 primarily target PD-1+ CD8 T cells?,Yes,mechanism

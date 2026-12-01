@@ -1,0 +1,11 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,TCF7L2 genetic variants are associated with T2D.,[1];[2],Are TCF7L2 genetic variants associated with T2D?,Yes,Yes,
+2,The rs7903146 T allele has been reported to increase insulin-secretion disorderliness.,[2],Has the rs7903146 T allele been reported to increase insulin-secretion disorderliness?,Yes,Yes,
+3,The rs7903146 T allele has been reported to impair postprandial glucagon suppression.,[2],Has the rs7903146 T allele been reported to impair postprandial glucagon suppression?,Yes,Yes,
+4,"In the reported analysis, rs7903146 genotype did not affect the insulin–glucagon relationship.",[2],Did rs7903146 genotype not affect the insulin–glucagon relationship in the reported analysis?,Yes,Yes,
+5,"In the reported analysis, no TCF7L2-specific islet-function findings were reported.",[2],Were no TCF7L2-specific islet-function findings reported in the analysis?,Yes,No,The passage reports TCF7L2-specific findings on insulin secretion and glucagon suppression.
+6,"Across populations, TCF7L2 risk variants are associated with impaired glucose regulation.",[1],Are TCF7L2 risk variants associated with impaired glucose regulation across populations?,Yes,Yes,
+7,"Across populations, TCF7L2 risk variants are associated with reduced insulin secretion.",[1],Are TCF7L2 risk variants associated with reduced insulin secretion across populations?,Yes,Yes,
+8,"Across populations, TCF7L2 risk variants are associated with faster pancreatic β-cell decline.",[1],Are TCF7L2 risk variants associated with faster pancreatic β-cell decline across populations?,Yes,Idk,"Faster β-cell decline was reported in a French cohort, not across populations."
+9,Some TCF7L2 risk variants predict T2D onset.,[1],Do some TCF7L2 risk variants predict T2D onset?,Yes,Yes,
+10,"The TCF7L2 risk genotype is associated with longer diabetes duration, including among patients with diabetic nephropathy and diabetes mellitus.",[3],"Is the TCF7L2 risk genotype associated with longer diabetes duration, including among patients with diabetic nephropathy and diabetes mellitus?",Yes,Yes,

@@ -1,0 +1,20 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+8,Understanding the mechanisms of APOE4 is essential for developing targeted therapies for AD.,[7],Idk,overstated,"The passage says understanding APOE4 can enable targeted therapies, but does not establish that it is essential."
+14,APOE4 impairs clearance of amyloid-beta plaques.,[0],Idk,evidence_absent,The passage does not discuss amyloid-beta plaque clearance.
+15,APOE4 impairs autophagy.,[0],Idk,evidence_absent,The passage does not discuss autophagy.
+18,APOE4-induced impairment of cholesterol efflux leads to lipid droplet (LD) accumulation in neurons and glial cells.,[7],Idk,overstated,The passage does not directly connect impaired cholesterol efflux to lipid droplet accumulation in both cell types.
+19,APOE4-induced impairment of cholesterol efflux leads to lysosomal dysfunction in neurons and glial cells.,[7],Idk,overstated,The passage does not establish that impaired cholesterol efflux causes lysosomal dysfunction in both cell types.
+23,"APOE4 activates the CypA-MMP9 pathway, facilitating infiltration of peripheral inflammatory cytokine.",[7],Idk,overstated,"The passage links barrier breakdown to inflammatory-factor infiltration, but does not specifically identify cytokines."
+26,APOE4 results in sphingolipid metabolism imbalance in oligodendrocytes.,[7],Idk,wrong_fact,"The passage links persistent sphingolipid imbalance to APOE4 suppression, not APOE4 itself."
+28,APOE4-induced impairment of autophagy and Aβ clearance by microglial cells leads to accumulation of amyloid-beta peptides.,[3];[4],Idk,overstated,The passage does not establish that impaired microglial autophagy and Aβ clearance cause amyloid-beta accumulation.
+29,Accumulation of amyloid-beta peptides resulting from APOE4-induced impairment of microglial autophagy and Aβ clearance exacerbates neuroinflammation.,[3];[4],Idk,overstated,The passage does not link amyloid-beta accumulation to neuroinflammation.
+30,Accumulation of amyloid-beta peptides resulting from APOE4-induced impairment of microglial autophagy and Aβ clearance leads to neuronal damage.,[3];[4],Idk,overstated,The passage does not establish this causal pathway to neuronal damage.
+31,Accumulation of amyloid-beta peptides resulting from APOE4-induced impairment of microglial autophagy and Aβ clearance leads to synaptic dysfunction.,[3];[4],Idk,overstated,The passage does not establish this causal pathway to synaptic dysfunction.
+35,APOE4 has been linked to reduced hippocampal volume.,[2],Idk,evidence_absent,The passage does not discuss hippocampal volume.
+36,APOE4 has been linked to increased amyloid-β plaque formation.,[2],Idk,overstated,"The passage links APOE4 to plaque pathology, but does not establish increased plaque formation."
+38,APOE4 has been associated with decreased expression of genes involved in lipid metabolism.,[3],Idk,overstated,"The passage describes disrupted lipid metabolism, not decreased expression of lipid-metabolism genes."
+40,Microglia are the brain's resident immune cells.,[4],Idk,evidence_absent,The passage does not identify microglia as the brain's resident immune cells.
+41,APOE4 promotes a pro-inflammatory state.,[4],Idk,evidence_absent,The passage does not discuss an APOE4-caused pro-inflammatory state.
+42,APOE4 has been linked to impaired cholesterol efflux.,[5],Idk,evidence_absent,The passage does not specifically link APOE4 to impaired cholesterol efflux.
+43,APOE4 has been linked to increased lipid droplet accumulation.,[5],Idk,evidence_absent,The passage does not discuss lipid droplet accumulation.
+44,"The presence of APOE4 is associated with a complex interplay of genetic, cognitive, and pathological changes that contribute to the development of AD.",[5],Idk,overstated,The passage does not establish that cognitive changes contribute to Alzheimer's development.

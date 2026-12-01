@@ -1,0 +1,14 @@
+# FOXP3 in regulatory T cells
+
+## Synopsis
+
+In conventional naturally arising CD4+ regulatory T cells, FOXP3 is a central transcription factor required for suppressive function and supports immune self-tolerance and homeostasis. [1] FOXP3 expression is associated with conventional Treg identity, but it is not a definitive stand-alone marker in humans: activated conventional T cells can transiently express it, while some regulatory populations can lack it. [2] Experimental mouse evidence further links Foxp3 maintenance to suppression: Treg-specific Usp22 deletion lowered Foxp3 protein and impaired suppressive function. FOXP3 alone is also insufficient for full Treg-type gene expression, which depends on epigenetic programs. [3, 1] Discovery searches used PubMed relevance ranking and reviewed three distinct accessible full-text papers; five was the target. Two other full-text candidates were identified, but one lacked a retrievable PMC full text and another fetch failed with an HTTP 500 after an S3 access error. The human-marker caveat comes from a review, while the Usp22 perturbation is a mouse study; this is a focused synthesis, not an exhaustive review.
+
+## References
+
+[1] Ohkura N, Sakaguchi S (2020). [Transcriptional and epigenetic basis of Treg cell development and function: its genetic anomalies or variations in autoimmune diseases.](https://pubmed.ncbi.nlm.nih.gov/32367041/). Cell research. https://doi.org/10.1038/s41422-020-0324-7
+
+[2] Gootjes C, Zwaginga JJ, Roep BO, Nikolic T (2024). [Defining Human Regulatory T Cells beyond FOXP3: The Need to Combine Phenotype with Function.](https://pubmed.ncbi.nlm.nih.gov/38891073/). Cells. https://doi.org/10.3390/cells13110941
+
+[3] Cortez JT, Montauti E, Shifrut E, Gatchalian J, Zhang Y, Shaked O, Xu Y, Roth TL, Simeonov DR, Zhang Y, Chen S, Li Z, Woo JM, Ho J, Vogel IA, Prator GY, Zhang B, Lee Y, Sun Z, Ifergan I, Van Gool F, Hargreaves DC, Bluestone JA, Marson A, Fang D (2020). [CRISPR screen in regulatory T cells reveals modulators of Foxp3.](https://pubmed.ncbi.nlm.nih.gov/32499641/). Nature. https://doi.org/10.1038/s41586-020-2246-4
+

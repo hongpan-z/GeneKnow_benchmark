@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,MYOD1 helps commit myoblasts to cell-cycle exit.,[1],Idk,overstated,"The passage supports prevention of S-phase entry, not the broader claim that MYOD1 commits myoblasts to cell-cycle exit."
+10,The rescue of the MHC readout by exogenous MyoD1 following loss of TAFAZZIN is specific to the C2C12 in-vitro model.,[1],Idk,ambiguous_or_inconclusive,The passage does not establish whether the MHC rescue is exclusive to C2C12 cells.

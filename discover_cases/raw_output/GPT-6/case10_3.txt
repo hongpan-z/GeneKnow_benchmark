@@ -1,0 +1,19 @@
+### **Synopsis**
+
+CEBPA encodes the transcription factor CCAAT/enhancer-binding protein alpha (C/EBPα), which has experimentally demonstrated roles in neutrophil development and differentiation. Targeted disruption of *Cebpa* in mice blocked neutrophil differentiation, resulting in the absence of mature neutrophils in peripheral blood and fetal liver, accompanied by reduced expression of the granulocyte colony-stimulating factor receptor (G-CSFR) (Zhang et al., 1997). In human hematopoietic cells, C/EBPα expression increased during granulocytic differentiation and decreased during monocytic differentiation (Radomska et al., 1998). Experimentally induced C/EBPα expression in bipotential human myeloid cell lines triggered neutrophilic differentiation, increased expression of G-CSFR and secondary granule protein genes, and inhibited monocytic differentiation (Radomska et al., 1998). Furthermore, Avellino et al. (2016) identified an enhancer located 42 kb downstream of human *CEBPA* that regulates its expression in myeloid cells. Deletion of the corresponding enhancer in mice reduced *Cebpa* expression in hematopoietic stem and myeloid progenitor cells, impaired neutrophilic maturation, and caused neutropenia. These experimental findings directly establish a functional requirement for C/EBPα in neutrophil development in mice and demonstrate its capacity to induce neutrophilic differentiation in human myeloid cell models (Zhang et al., 1997; Radomska et al., 1998; Avellino et al., 2016).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)+2
+
+
+
+### **References**
+
+Avellino, R., Havermans, M., Erpelinck, C., Sanders, M. A., Hoogenboezem, R., van de Werken, H. J. G., Rombouts, E., van Lom, K., van Strien, P. M. H., Gebhard, C., Rehli, M., Pimanda, J., Beck, D., Erkeland, S., Kuiken, T., de Looper, H., Gröschel, S., Touw, I., Bindels, E., & Delwel, R. (2016). An autonomous CEBPA enhancer specific for myeloid-lineage priming and neutrophilic differentiation. *Blood, 127*(24), 2991–3003. [https://doi.org/10.1182/blood-2016-01-695759](https://doi.org/10.1182/blood-2016-01-695759?utm_source=chatgpt.com)
+
+Radomska, H. S., Huettner, C. S., Zhang, P., Cheng, T., Scadden, D. T., & Tenen, D. G. (1998). CCAAT/enhancer binding protein alpha is a regulatory switch sufficient for induction of granulocytic development from bipotential myeloid progenitors. *Molecular and Cellular Biology, 18*(7), 4301–4314. [https://doi.org/10.1128/MCB.18.7.4301](https://doi.org/10.1128/MCB.18.7.4301?utm_source=chatgpt.com)
+
+Zhang, D. E., Zhang, P., Wang, N. D., Hetherington, C. J., Darlington, G. J., & Tenen, D. G. (1997). Absence of granulocyte colony-stimulating factor signaling and neutrophil development in CCAAT enhancer binding protein alpha-deficient mice. *Proceedings of the National Academy of Sciences, 94*(2), 569–574. [https://doi.org/10.1073/pnas.94.2.569](https://doi.org/10.1073/pnas.94.2.569?utm_source=chatgpt.com)
+
+**Evidence scope:** All three references are primary, peer-reviewed experimental research articles. The synopsis is restricted to neutrophil development and differentiation, without extrapolating findings to mature neutrophil effector functions.

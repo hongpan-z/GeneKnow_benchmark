@@ -1,8 +1,4 @@
-Gene,Summary,PMID,References,Note
-TCF7L2,"Structure: causal chain.
+QueryID,Gene,Summary,PMID,References,Note
+1,TCF7L2,"The T allele of the TCF7L2 rs7903146 variant is associated with increased risk of type 2 diabetes and has been associated with a diminished incretin effect. In this study, the association between the T allele and diabetes risk was stronger at higher dietary fibre intakes. Higher fibre intake was associated with lower diabetes incidence among CC genotype carriers, but not among CT or TT carriers.
 
-Role (context): TCF7L2 is the most potent human genetic locus for type 2 diabetes (T2D) risk and a downstream effector of canonical Wnt/β-catenin signaling; it regulates adipogenesis and acts as a central transcriptional regulator of adipocyte, hepatic, and pancreatic islet metabolic programs.
-
-Mechanism: common noncoding TCF7L2 variants (notably rs7903146 and rs12255372) exert cis-regulatory effects at open chromatin/enhancer sites and influence alternative splicing and isoform usage, modulating preproglucagon (GLP-1) expression, insulin-secretory granule exocytosis, hepatic gluconeogenic gene regulation, and adipocyte gene expression; adipocyte-specific TCF7L2 loss in mice alters triglyceride handling.
-
-Outcome: these molecular effects lead to impaired insulin secretion, insulin resistance, glucose intolerance, increased T2D risk across populations, and modestly altered responses to sulfonylurea therapy.",34016596,"Del Bosque-Plata, L., Martínez-Martínez, E., Espinoza-Camacho, M. Á., & Gragnoli, C. (2021). The Role of <i>TCF7L2</i> in Type 2 Diabetes. <i>Diabetes</i>, <i>70(6)</i>, 1220-1228. https://doi.org/10.2337/db20-0573",
+Higher fibre intake was also associated with lower HbA1c levels among CC and CT carriers, but not TT carriers. The study’s interaction findings were not robust and require replication; the mechanisms remain unclear.",22782288,"Hindy, G., Sonestedt, E., Ericson, U., Jing, X. J., Zhou, Y., Hansson, O., Renström, E., Wirfält, E., & Orho-Melander, M. (2012). Role of TCF7L2 risk variant and dietary fibre intake on incident type 2 diabetes. <i>Diabetologia</i>, <i>55(10)</i>, 2646-2654. https://doi.org/10.1007/s00125-012-2634-x",

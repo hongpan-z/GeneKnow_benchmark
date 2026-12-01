@@ -1,0 +1,12 @@
+# PAX5 in B cells
+
+## Synopsis
+
+PAX5 is a B-lineage transcription factor that helps establish and maintain B-cell identity by turning on B-cell programs and repressing genes associated with alternative lineages. [1, 2] It is required for early B-cell development: PAX5 loss blocks differentiation around the pro-B stage, and in vivo deletion experiments show that its C-terminal regulatory domains are needed for progression beyond an uncommitted pro-B state. [2, 1] In pro-B cells, PAX5 also helps organize the immunoglobulin heavy-chain locus for broad VH gene use and B-cell receptor diversity. [1] Its activity is itself regulated; mouse progenitor experiments show that SIRT7-mediated deacetylation of Pax5 at K198 supports protein stability and transcriptional activity, with perturbation of this pathway disrupting differentiation or commitment. [2] PAX5 also contributes to later B-cell function, including BCR signaling, although the evidence summarized here is less direct for mature-cell physiology than for early development. [1] This synthesis reviewed four distinct, relevant full-text papers (two primary mouse studies and two reviews). The skill's default target is five; repeated PMC/Europe PMC fetch attempts for additional candidates failed technically, so the fifth-paper target was not reached. Review-based claims summarize cited prior work; the main mechanistic evidence here is mouse-focused and does not establish every detail in human B cells.
+
+## References
+
+[1] Gruenbacher S, Jaritz M, Hill L, Schäfer M, Busslinger M (2023). [Essential role of the Pax5 C-terminal domain in controlling B cell commitment and development.](https://pubmed.ncbi.nlm.nih.gov/37725138/). The Journal of experimental medicine. https://doi.org/10.1084/jem.20230260
+
+[2] Gamez-Garcia A, Espinosa-Alcantud M, Bueno-Costa A, Alari-Pahissa E, Marazuela-Duque A, Thackray JK, Ray C, Berenguer C, Kumari P, Bech JJ, Braun T, Ianni A, Tischfield JA, Serrano L, Esteller M, Sardina JL, De La Torre C, Sigvardsson M, Vazquez BN, Vaquero A (2024). [A SIRT7-dependent acetylation switch regulates early B cell differentiation and lineage commitment through Pax5.](https://pubmed.ncbi.nlm.nih.gov/39424985/). Nature immunology. https://doi.org/10.1038/s41590-024-01995-7
+

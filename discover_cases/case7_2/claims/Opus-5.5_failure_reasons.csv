@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+9,"In the H441 lung cell line, point mutations in the TTF-1 and HNF-3 binding sites in a region of the SP-B promoter abolished binding.","(Bohinski et al., 1994)",Idk,overstated,"Binding loss is reported, but the claim extends it to H441 cells without specific testing there."
+11,"In the H441 lung cell line, co-transfected TTF-1 activated the SP-B promoter.","(Bohinski et al., 1994)",Idk,wrong_fact,"The TTF-1 cotransfection experiments were described in HeLa cells, not H441 cells."
+12,"In the H441 lung cell line, co-transfected TTF-1 activated the SP-C promoter.","(Bohinski et al., 1994)",Idk,wrong_fact,"The TTF-1 cotransfection experiments were described in HeLa cells, not H441 cells."
+13,"In the H441 lung cell line, co-transfected TTF-1 activated the SP-A promoter.","(Bohinski et al., 1994)",Idk,wrong_fact,"The TTF-1 cotransfection experiments were described in HeLa cells, not H441 cells."
+14,"In the H441 lung cell line, co-transfected TTF-1 activated the CCSP promoter.","(Bohinski et al., 1994)",Idk,wrong_fact,"The TTF-1 cotransfection experiments were described in HeLa cells, not H441 cells."

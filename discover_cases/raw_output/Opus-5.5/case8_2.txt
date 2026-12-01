@@ -1,0 +1,17 @@
+RUNX2 (originally called Osf2/Cbfa1) is a transcription factor that controls osteoblast development at several stages. When it was first cloned, it was found to bind the OSE2 element in the *Osteocalcin* promoter. Its expression starts in the mesenchymal condensations of the developing skeleton and is then confined to cells of the osteoblast lineage. It binds to and regulates multiple genes expressed in osteoblasts, and forcing its expression in non-osteoblastic cells switches on the main osteoblast-specific genes (Ducy et al., 1997). Mice lacking Cbfa1 entirely died at birth and formed no bone at all. The authors attributed this to osteoblasts that stopped maturing, which blocked both intramembranous and endochondral ossification (Komori et al., 1997). RUNX2 acts upstream of the transcription factor Osterix: Osterix-null mice still express Runx2/Cbfa1, but Runx2/Cbfa1-null mice do not express Osterix (Nakashima et al., 2002). After birth, mice expressing a dominant-negative Cbfa1 in mature osteoblasts had a sharp drop in bone formation rate even though their osteoblast numbers were normal. In these mice, genes encoding bone matrix proteins were nearly switched off (Ducy et al., 1999). Too much Cbfa1 is also harmful. When it was overexpressed in osteoblasts, fully mature osteoblasts and osteocytes were greatly reduced, while less mature osteoblasts built up. The authors concluded that Cbfa1 inhibits osteoblast differentiation at a late stage (Liu et al., 2001).
+
+**References**
+
+Ducy, P., Starbuck, M., Priemel, M., Shen, J., Pinero, G., Geoffroy, V., Amling, M., & Karsenty, G. (1999). A Cbfa1-dependent genetic pathway controls bone formation beyond embryonic development. *Genes & Development, 13*(8), 1025–1036. https://doi.org/10.1101/gad.13.8.1025
+
+Ducy, P., Zhang, R., Geoffroy, V., Ridall, A. L., & Karsenty, G. (1997). Osf2/Cbfa1: A transcriptional activator of osteoblast differentiation. *Cell, 89*(5), 747–754. https://doi.org/10.1016/S0092-8674(00)80257-3
+
+Komori, T., Yagi, H., Nomura, S., Yamaguchi, A., Sasaki, K., Deguchi, K., Shimizu, Y., Bronson, R. T., Gao, Y.-H., Inada, M., Sato, M., Okamoto, R., Kitamura, Y., Yoshiki, S., & Kishimoto, T. (1997). Targeted disruption of *Cbfa1* results in a complete lack of bone formation owing to maturational arrest of osteoblasts. *Cell, 89*(5), 755–764. https://doi.org/10.1016/S0092-8674(00)80258-5
+
+Liu, W., Toyosawa, S., Furuichi, T., Kanatani, N., Yoshida, C., Liu, Y., Himeno, M., Narai, S., Yamaguchi, A., & Komori, T. (2001). Overexpression of Cbfa1 in osteoblasts inhibits osteoblast maturation and causes osteopenia with multiple fractures. *The Journal of Cell Biology, 155*(1), 157–166. https://doi.org/10.1083/jcb.200105052
+
+Nakashima, K., Zhou, X., Kunkel, G., Zhang, Z., Deng, J. M., Behringer, R. R., & de Crombrugghe, B. (2002). The novel zinc finger-containing transcription factor Osterix is required for osteoblast differentiation and bone formation. *Cell, 108*(1), 17–29. https://doi.org/10.1016/S0092-8674(01)00622-5
+
+**Notes**
+- **Evidence:** Every claim comes from the original research article's own abstract or results; no review articles were used. Most of the evidence is from mouse studies, so the paragraph makes no claims about humans.
+- **One DOI not yet checked:** I confirmed four of the five DOIs against the publisher or PubMed records. The Nakashima (2002) DOI comes from memory, and I couldn't find a source that shows it, so please check that one before you use it.

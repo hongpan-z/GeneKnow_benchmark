@@ -1,0 +1,54 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,MYOD1 plays a crucial role in regulating muscle cell differentiation.,[0];[2];[5],Does MYOD1 play a crucial role in regulating muscle cell differentiation?,Yes,Yes,
+2,MYOD1 plays a crucial role in regulating muscle cell proliferation.,[0];[2];[5],Does MYOD1 play a crucial role in regulating muscle cell proliferation?,Yes,Yes,
+3,MYOD1 plays a crucial role in regulating muscle fiber development.,[0];[2];[5],Does MYOD1 play a crucial role in regulating muscle fiber development?,Yes,Yes,
+4,MYOD1 promotes the expression of muscle-specific genes.,[0];[2];[5],Does MYOD1 promote the expression of muscle-specific genes?,Yes,Yes,
+5,MYOD1 regulates myoblast differentiation.,[0];[2];[5],Does MYOD1 regulate myoblast differentiation?,Yes,Yes,
+6,MYOD1 is involved in muscle fiber formation.,[0];[2];[5],Is MYOD1 involved in muscle fiber formation?,Yes,Yes,
+7,MYOD1 is involved in muscle fiber differentiation.,[0];[2];[5],Is MYOD1 involved in muscle fiber differentiation?,Yes,Yes,
+8,MYOD1 expression induces myogenic differentiation in human pluripotent stem cells (hPSCs).,[0],Does MYOD1 expression induce myogenic differentiation in human pluripotent stem cells (hPSCs)?,Yes,Yes,
+9,MYOD1 expression generates functional skeletal myotubes with sarcomere-like structure.,[0],Does MYOD1 expression generate functional skeletal myotubes with sarcomere-like structure?,Yes,Yes,
+10,MYOD1 suppresses cell migration in gastric cancer cells by inhibiting the FUT4/matrix metalloproteinase signaling pathway.,[1],Does MYOD1 suppress gastric cancer cell migration by inhibiting the FUT4/matrix metalloproteinase signaling pathway?,Yes,Yes,
+11,MYOD1 suppresses cell invasion in gastric cancer cells by inhibiting the FUT4/matrix metalloproteinase signaling pathway.,[1],Does MYOD1 suppress gastric cancer cell invasion by inhibiting the FUT4/matrix metalloproteinase signaling pathway?,Yes,Yes,
+12,MYOD1 regulates the expression of CCND2 in Guanling cattle.,[5],Does MYOD1 regulate CCND2 expression in Guanling cattle?,Yes,Yes,
+13,CCND2 is involved in muscle formation in Guanling cattle.,[5],Is CCND2 involved in muscle formation in Guanling cattle?,Yes,Yes,
+14,CCND2 is involved in muscle differentiation in Guanling cattle.,[5],Is CCND2 involved in muscle differentiation in Guanling cattle?,Yes,Yes,
+15,MYOD1 repression is associated with muscle wasting in sarcopenic muscle fibers.,[6],Is MYOD1 repression associated with muscle wasting in sarcopenic muscle fibers?,Yes,Idk,The passage does not link MYOD1 repression to wasting in sarcopenic muscle fibers.
+16,MYOD1 repression is associated with weakness in sarcopenic muscle fibers.,[6],Is MYOD1 repression associated with weakness in sarcopenic muscle fibers?,Yes,Idk,The passage does not link MYOD1 repression to weakness in sarcopenic muscle fibers.
+17,MYOD1 plays a role in regulating muscle wasting.,[9],Does MYOD1 play a role in regulating muscle wasting?,Yes,Idk,The passage does not discuss muscle wasting.
+18,MYOD1 knockout enhances the production of MYOD1-mediated steak-type cultivated meat.,[9],Does MYOD1 knockout enhance the production of MYOD1-mediated steak-type cultivated meat?,Yes,Idk,"The passage discusses MSTN knockout, not MYOD1 knockout."
+19,MYOD1 is a potential target for the treatment of muscle disorders and diseases.,[9],Is MYOD1 a potential target for treating muscle disorders and diseases?,Yes,Idk,The passage does not discuss treating muscle disorders or diseases.
+20,MYOD1 is an important regulator of fibrogenesis.,[5],Is MYOD1 an important regulator of fibrogenesis?,Yes,Yes,
+21,MYOD1 regulates the proliferation of myoblasts.,[5],Does MYOD1 regulate myoblast proliferation?,Yes,Yes,
+22,MYOD1 regulates the directed development of myogenic cell lines.,[5],Does MYOD1 regulate the directed development of myogenic cell lines?,Yes,Yes,
+23,The key role of MYOD1 in muscle fibers is to promote muscle differentiation.,[4],Is MYOD1's key role in muscle fibers to promote muscle differentiation?,Yes,,
+24,MYOD1 is a transcription factor.,[4],Is MYOD1 a transcription factor?,Yes,,
+25,MYOD1 activates the expression of CCND2.,[4],Does MYOD1 activate CCND2 expression?,Yes,,
+26,MyoD1 promotes muscle differentiation by activating CCND2.,[5],Does MyoD1 promote muscle differentiation by activating CCND2?,Yes,Yes,
+27,MYOD1 binds directly to the F3 region in the FUT4 Up2k.,[1],Does MYOD1 bind directly to the F3 region in the FUT4 Up2k?,Yes,Yes,
+28,MYOD1 inhibits FUT4/type II Lewis antigen expression.,[1],Does MYOD1 inhibit FUT4/type II Lewis antigen expression?,Yes,Yes,
+29,MYOD1 inhibition of FUT4/type II Lewis antigen expression suppresses GC cell migration.,[1],Does MYOD1 inhibition of FUT4/type II Lewis antigen expression suppress GC cell migration?,Yes,Yes,
+30,MYOD1 inhibition of FUT4/type II Lewis antigen expression suppresses GC cell invasion.,[1],Does MYOD1 inhibition of FUT4/type II Lewis antigen expression suppress GC cell invasion?,Yes,Yes,
+31,MYOD1 can induce apoptosis in GC cells.,[1],Can MYOD1 induce apoptosis in GC cells?,Yes,Yes,
+32,Muscle differentiation is associated with a 10-20-fold increase in gene transcription for myogenin.,[2],Is muscle differentiation associated with a 10–20-fold increase in myogenin gene transcription?,Yes,Idk,"Transcription increased markedly, but no specific fold increase is given."
+33,Muscle differentiation is associated with a 10-20-fold increase in mRNA levels for myogenin.,[2],Is muscle differentiation associated with a 10–20-fold increase in myogenin mRNA levels?,Yes,Yes,
+34,Myogenin is a member of the myc gene family.,[2],Is myogenin a member of the myc gene family?,Yes,Idk,The passage does not identify myogenin's gene family.
+35,MyoD1 is not influenced by the expression of myogenin.,[2],Is MyoD1 unaffected by myogenin expression?,Yes,Idk,The passage does not establish whether myogenin expression affects MYOD1.
+36,MyoD1 is repressed in CL-deficient cells.,[3],Is MyoD1 repressed in CL-deficient cells?,Yes,Yes,
+37,CL metabolism regulates muscle differentiation through MyoD1.,[3],Does CL metabolism regulate muscle differentiation through MyoD1?,Yes,Yes,
+38,CL metabolism identifies the mechanism whereby MyoD1 is repressed in CL-deficient cells.,[3],Does CL metabolism identify the mechanism by which MyoD1 is repressed in CL-deficient cells?,Yes,Idk,"The passage attributes identification of the mechanism to the study's findings, not CL metabolism."
+39,MYOD1 is an important regulator of skeletal muscle cell differentiation.,[2],Is MYOD1 an important regulator of skeletal muscle cell differentiation?,Yes,Idk,The passage says MYOD1's role is unclear.
+40,MyoD1 expression is under the control of fibroblast growth factor (FGF).,[2],Is MyoD1 expression controlled by fibroblast growth factor (FGF)?,Yes,Idk,The passage does not establish that FGF controls MYOD1 expression.
+41,MYOD1 can induce myogenic differentiation in hiPSCs.,[4],Can MYOD1 induce myogenic differentiation in hiPSCs?,Yes,,
+42,MYOD1 expression is required for the development of skeletal muscle cells.,[4],Is MYOD1 expression required for skeletal muscle cell development?,Yes,,
+43,MYOD1 is involved in regulating muscle protein degradation through activation of the PI3K/AKT pathway.,[7],Is MYOD1 involved in regulating muscle protein degradation through PI3K/AKT pathway activation?,Yes,Idk,The passage does not discuss MYOD1 regulating muscle protein degradation.
+44,MYOD1 is expressed at significantly lower levels in gastric cancer tissues and cells.,[1],Is MYOD1 expressed at significantly lower levels in gastric cancer tissues and cells?,Yes,Yes,
+45,MyoD1 overexpression suppresses GC cell migration.,[1],Does MyoD1 overexpression suppress GC cell migration?,Yes,Yes,
+46,MyoD1 overexpression suppresses GC cell invasion.,[1],Does MyoD1 overexpression suppress GC cell invasion?,Yes,Yes,
+47,MyoD1 knockout reduces CCND2 expression in Guanling cattle.,[5],Does MyoD1 knockout reduce CCND2 expression in Guanling cattle?,Yes,Idk,Knockout reduced CCND2 in MDBK cells; their Guanling cattle origin is not established.
+48,Foxo3 knockdown reduces the expression of Myod1.,[6],Does Foxo3 knockdown reduce Myod1 expression?,Yes,Yes,
+49,Foxo3 knockdown reduces the expression of Myog.,[6],Does Foxo3 knockdown reduce Myog expression?,Yes,Yes,
+50,MyoD1-mutated ssRMS is almost invariably fatal.,[7],Is MyoD1-mutated ssRMS almost invariably fatal?,Yes,Yes,
+51,PIK3CA activation cooperates with MyoD1 L122R.,[7],Does PIK3CA activation cooperate with MyoD1 L122R?,Yes,Idk,"PI3K/AKT pathway cooperation is reported, but specific cooperation with PIK3CA activation is not established."
+52,TAK1 inhibition can ameliorate inflammation-induced muscle wasting by inhibiting the expression of MyoD1.,[8],Can TAK1 inhibition ameliorate inflammation-induced muscle wasting by inhibiting MyoD1 expression?,Yes,No,"TAK1 inhibition ameliorated muscle wasting while enhancing, not inhibiting, MyoD1 expression."
+53,MSTN knockout enhances the production of MYOD1-mediated steak-type cultivated meat.,[9],Does MSTN knockout enhance the production of MYOD1-mediated steak-type cultivated meat?,Yes,Yes,

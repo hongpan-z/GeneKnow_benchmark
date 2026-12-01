@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,"NKX2-1 dysfunction has been linked to lung diseases, including pulmonary fibrosis and cancer.",[0];[2];[6],Idk,overstated,The passage links NKX2-1 to cancer but does not mention pulmonary fibrosis.
+7,A key functional relationship between NKX2-1 and AT2 cells involves NKX2-1 regulation of chromatin accessibility and the epigenetic landscape.,[2];[5],Idk,wrong_fact,"The passage attributes chromatin-accessibility regulation to PRDM3/16, not NKX2-1."
+21,NKX2-1 regulates cell-cell interaction genes in lung carcinoma cells.,[6],Idk,wrong_fact,"The passage attributes regulation of cell-cell interaction genes to NKX2-1-AS1, not NKX2-1."
+22,NKX2-1 limits cell migration in lung carcinoma cells.,[6],Idk,wrong_fact,"The passage attributes reduced migration to NKX2-1-AS1, not NKX2-1."
+27,Understanding the functional relationships between NKX2-1 and AT2 cells is crucial for developing effective therapeutic strategies for lung diseases associated with NKX2-1 dysregulation.,[0],Idk,overstated,The passage discusses therapeutic strategies but does not establish this specific requirement.
+31,The functional relationships between NKX2-1 and AT2 cells involve cell-cell interaction genes.,[1];[3];[5];[6],Idk,evidence_absent,The passage does not link NKX2-1 and AT2 cells through cell-cell interaction genes.

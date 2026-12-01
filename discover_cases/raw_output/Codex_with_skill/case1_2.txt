@@ -1,0 +1,14 @@
+# SOX9 in astrocytes
+
+## Synopsis
+
+During astrocyte development, SOX9 helps activate lineage genes with NFIA at astrocyte regulatory elements, while SOX3 can restrain this activation, supporting a sequential and context-dependent glial transcription program. [1] In developing mouse brain, astrocytic SOX9 also controls Gabbr1 expression and morphological complexity in the olfactory bulb, with much of this effect absent in the tested cortex and hippocampus, indicating region-specific function. [2] In adult brain, SOX9 marks most astrocytes outside neurogenic regions and is elevated in some reactive astrocyte settings; this makes it both an identity marker and a state-associated signal, but marker expression alone does not establish functional causation. [3] Synthesis emphasizes three inspected full-text studies in developing mouse spinal cord/brain and adult mouse/human brain; disease mechanisms and broader cross-species generalization were not assessed. Literature utility full-text fetches failed due network errors, so full-text passages were inspected through PMC web pages and locally recorded; these records are hand-transcribed excerpts and were checked against the displayed source text.
+
+## References
+
+[1] Klum S, Zaouter C, Alekseenko Z, Björklund ÅK, Hagey DW, Ericson J, Muhr J, Bergsland M (2018). [Sequentially acting SOX proteins orchestrate astrocyte- and oligodendrocyte-specific gene expression.](https://pubmed.ncbi.nlm.nih.gov/30166336/). EMBO reports. https://doi.org/10.15252/embr.201846635
+
+[2] Cheng YT, Luna-Figueroa E, Woo J, Chen HC, Lee ZF, Harmanci AS, Deneen B (2023). [Inhibitory input directs astrocyte morphogenesis through glial GABA<sub>B</sub>R.](https://pubmed.ncbi.nlm.nih.gov/37100909/). Nature. https://doi.org/10.1038/s41586-023-06010-x
+
+[3] Sun W, Cornwell A, Li J, Peng S, Osorio MJ, Aalling N, Wang S, Benraiss A, Lou N, Goldman SA, Nedergaard M (2017). [SOX9 Is an Astrocyte-Specific Nuclear Marker in the Adult Brain Outside the Neurogenic Regions.](https://pubmed.ncbi.nlm.nih.gov/28336567/). The Journal of neuroscience : the official journal of the Society for Neuroscience. https://doi.org/10.1523/jneurosci.3199-16.2017
+

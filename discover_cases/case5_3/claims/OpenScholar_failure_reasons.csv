@@ -1,0 +1,19 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,MYOD1 is a transcription factor.,[2],Idk,evidence_absent,The cited passage does not identify MYOD1 as a transcription factor.
+2,"MYOD1 plays a crucial role in regulating muscle cell differentiation, development, and function.",[2],Idk,ambiguous_or_inconclusive,The passage discusses MYOD1 but describes its role as unclear.
+3,MYOD1 dysregulation is associated with muscle disorders.,[0],Idk,evidence_absent,The cited study does not link MYOD1 dysregulation to muscle disorders.
+4,MYOD1 expression is essential for the proper development of muscle fibers and myocytes.,[0],Idk,overstated,The study does not establish that MYOD1 expression is essential for normal muscle development.
+5,"Muscle cell differentiation is a complex process involving the coordinated action of various transcription factors, including MYOD1.",[2],Idk,evidence_absent,The passage does not support coordinated action of transcription factors including MYOD1.
+10,CCND2 is a cyclin D2 gene involved in regulating cell cycle progression.,[5],Idk,overstated,The passage identifies CCND2 as cyclin D2 but does not establish its role in cell-cycle progression.
+11,"MYOD1 repression has been linked to muscle wasting and sarcopenia, as observed in human skeletal muscle and older mice.",[6],Idk,wrong_fact,"The passage attributes the findings to FOXO3, not MYOD1 repression."
+14,MYOD1 is essential for muscle development.,[3],Idk,overstated,Calling MyoD1 a master regulator does not establish that it is indispensable.
+16,MYOD1 expression is reduced in patients with Miyoshi Myopathy (MM).,[4],Idk,evidence_absent,The passage does not address MYOD1 expression levels in Miyoshi Myopathy patients.
+18,MYOD1-expressing hiPSCs have been proposed as a potential therapeutic approach for MM.,[4],Idk,wrong_fact,"The study used MYOD1-expressing hiPSCs for disease modeling, not as a proposed therapy."
+22,MyoD1 is essential for the initiation of myoblast differentiation.,[4],Idk,overstated,The passage does not establish that MyoD1 is essential for initiating differentiation.
+28,MyoD1 dysregulation has been linked to various diseases.,[3];[4];[5],Idk,evidence_absent,The cited passage does not link MyoD1 dysregulation to diseases.
+34,MyoD1 is an important regulator of skeletal muscle cell differentiation.,[2],Idk,ambiguous_or_inconclusive,The passage describes MYOD1's role as unclear.
+55,MyoD1 promotes cell differentiation by activating the expression of muscle-specific genes.,[2],Idk,evidence_absent,The passage does not describe MYOD1 activating muscle-specific genes.
+57,MyoD1 is a potential target for the regulation of sarcopenia.,[6],Idk,overstated,The passage does not identify MyoD1 as a sarcopenia treatment target.
+62,MYOD1 expression can be repressed by fibroblast growth factor.,[2],Idk,evidence_absent,The passage does not establish that FGF represses MYOD1 expression.
+65,MyoD1 expression is influenced by fibroblast growth factor (FGF).,[2],Idk,evidence_absent,The passage does not establish an FGF effect on MYOD1 expression.
+66,Inhibition of MyoD1 expression can suppress myoblast differentiation.,[1],Idk,evidence_absent,The cited passage does not address how inhibiting MyoD1 affects myoblast differentiation.

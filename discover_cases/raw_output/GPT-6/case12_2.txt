@@ -1,0 +1,35 @@
+Programmed cell death protein 1 (PD-1) regulates antitumor immune responses in melanoma through inhibitory signaling in T cells, and experimental evidence also identifies tumor-cell-intrinsic functions. In patients with advanced melanoma, tumor antigen-specific CD8⁺ T cells coexpressing PD-1 and TIM-3 exhibited reduced production of interferon-γ, tumor necrosis factor, and interleukin-2; combined blockade of these receptors enhanced cytokine production and T-cell proliferation following prolonged antigen stimulation ex vivo (Fourcade et al., 2010).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Analysis of metastatic melanoma biopsies demonstrated that patients responding to pembrolizumab had higher pretreatment densities of CD8⁺ T cells, PD-1, and PD-L1 at the invasive tumor margin than nonresponders (Tumeh et al., 2014).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Additionally, PD-1 expression was detected in subsets of human and murine melanoma cells. Experimental inhibition of melanoma-cell-intrinsic PD-1 reduced tumor growth in mice, whereas PD-1 overexpression enhanced tumorigenicity. These effects involved modulation of downstream mammalian target of rapamycin (mTOR) signaling (Kleffel et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Clinically, a randomized phase III trial involving 418 previously untreated patients with BRAF mutation-negative metastatic melanoma demonstrated that nivolumab, a PD-1-blocking antibody, increased objective response rates from 13.9% to 40.0% and one-year overall survival from 42.1% to 72.9% compared with dacarbazine (Robert et al., 2015).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nejm.org\&sz=32)
+
+New England Journal of Medicine
+
+
+
+**References (APA 7th edition)**
+
+Fourcade, J., Sun, Z., Benallaoua, M., Guillaume, P., Luescher, I. F., Sander, C., Kirkwood, J. M., Kuchroo, V., & Zarour, H. M. (2010). Upregulation of Tim-3 and PD-1 expression is associated with tumor antigen-specific CD8⁺ T cell dysfunction in melanoma patients. *Journal of Experimental Medicine, 207*(10), 2175–2186. [https://doi.org/10.1084/jem.20100637](https://doi.org/10.1084/jem.20100637?utm_source=chatgpt.com)
+
+Kleffel, S., Posch, C., Barthel, S. R., Mueller, H., Schlapbach, C., Guenova, E., Elco, C. P., Lee, N., Juneja, V. R., Zhan, Q., Lian, C. G., Thomi, R., Hoetzenecker, W., Cozzio, A., Dummer, R., Mihm, M. C., Jr., Flaherty, K. T., Frank, M. H., Murphy, G. F., … Schatton, T. (2015). Melanoma cell-intrinsic PD-1 receptor functions promote tumor growth. *Cell, 162*(6), 1242–1256. [https://doi.org/10.1016/j.cell.2015.08.052](https://doi.org/10.1016/j.cell.2015.08.052?utm_source=chatgpt.com)
+
+Robert, C., Long, G. V., Brady, B., Dutriaux, C., Maio, M., Mortier, L., Hassel, J. C., Rutkowski, P., McNeil, C., Kalinka-Warzocha, E., Savage, K. J., Hernberg, M. M., Lebbé, C., Charles, J., Mihalcioiu, C., Chiarion-Sileni, V., Mauch, C., Cognetti, F., Arance, A., … Ascierto, P. A. (2015). Nivolumab in previously untreated melanoma without BRAF mutation. *The New England Journal of Medicine, 372*(4), 320–330. [https://doi.org/10.1056/NEJMoa1412082](https://doi.org/10.1056/NEJMoa1412082?utm_source=chatgpt.com)
+
+Tumeh, P. C., Harview, C. L., Yearley, J. H., Shintaku, I. P., Taylor, E. J. M., Robert, L., Chmielowski, B., Spasic, M., Henry, G., Ciobanu, V., West, A. N., Carmona, M., Kivork, C., Seja, E., Cherry, G., Gutierrez, A. J., Grogan, T. R., Mateus, C., Tomasic, G., … Ribas, A. (2014). PD-1 blockade induces responses by inhibiting adaptive immune resistance. *Nature, 515*(7528), 568–571. [https://doi.org/10.1038/nature13954](https://doi.org/10.1038/nature13954?utm_source=chatgpt.com)

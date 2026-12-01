@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+23,PAX3-FOXO1's oncogenic properties are maintained by its ability to bind to FOXO1 enhancers and induce FOXO1 gene expression.,[5],Idk,wrong_fact,"The paper identifies FOXF1, not FOXO1, as the enhancer-regulated target."
+24,The PAX3-FOXO1 fusion protein is required for the oncogenic properties of rhabdomyosarcoma.,[5],No,overstated,The claim generalizes a finding about PAX3-FOXO1-positive tumors to rhabdomyosarcoma broadly; fusion-negative cases also occur.
+25,Downregulation of PAX3-FOXO1 induces myogenic differentiation in PAX3-FOXO1-positive FP-RMS.,[5],Idk,overstated,"The cited passage reports differentiation after FOXF1 inhibition, not after PAX3-FOXO1 downregulation."
+27,PAX3-FOXO1 expression is upregulated in ARMS tumors.,[4],Idk,evidence_absent,The cited passage does not establish that PAX3-FOXO1 expression is upregulated in ARMS tumors.
+28,"PAX3-FOXO1 regulates the expression of IGF-1R, c-Met, and GSK3-β, which are involved in the pathogenesis of ARMS.",[4],Idk,overstated,"The passage describes GSK3-β pathway stimulation, not regulation of GSK3-β expression."

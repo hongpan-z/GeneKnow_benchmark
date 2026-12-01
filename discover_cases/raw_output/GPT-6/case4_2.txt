@@ -1,0 +1,49 @@
+### **Synopsis**
+
+FOXP3 (forkhead box P3) is a transcription factor that regulates the development and suppressive function of regulatory T cells (Tregs). In mice, Foxp3 deficiency prevents the normal development of CD4⁺CD25⁺ Tregs, resulting in fatal autoimmune disease, whereas adoptive transfer of Tregs into neonatal Foxp3-deficient mice prevents disease development (Fontenot et al., 2003).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;Retroviral introduction of Foxp3 into naïve mouse T cells induces a regulatory phenotype resembling that of naturally occurring Tregs (Hori et al., 2003).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Furthermore, Foxp3-overexpressing mice exhibit increased Treg numbers, and forced Foxp3 expression confers suppressive activity on CD4⁺CD25⁻ T cells (Khattri et al., 2003).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Continued Foxp3 expression is also required to maintain Treg function in mice: conditional deletion of Foxp3 in mature Tregs abolishes their suppressive activity in vivo, alters target gene expression, and enables the production of interleukin-2 and T helper type 1 cytokines (Williams & Rudensky, 2007).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;In human naïve CD4⁺FOXP3⁻ T cells, transforming growth factor-beta-dependent induction of FOXP3 following T-cell receptor stimulation does not confer a suppressive regulatory phenotype (Tran et al., 2007).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sciencedirect.com\&sz=32)
+
+ScienceDirect
+
+&#x20;Thus, experimental evidence establishes the requirement for Foxp3 in murine Treg development and functional maintenance, while demonstrating that induced FOXP3 expression alone is insufficient to establish suppressive activity under the investigated human T-cell stimulation conditions (Fontenot et al., 2003; Williams & Rudensky, 2007; Tran et al., 2007).
+
+
+
+### **References**
+
+Fontenot, J. D., Gavin, M. A., & Rudensky, A. Y. (2003). Foxp3 programs the development and function of CD4⁺CD25⁺ regulatory T cells. *Nature Immunology, 4*(4), 330–336. [https://doi.org/10.1038/ni904](https://doi.org/10.1038/ni904?utm_source=chatgpt.com)
+
+Hori, S., Nomura, T., & Sakaguchi, S. (2003). Control of regulatory T cell development by the transcription factor Foxp3. *Science, 299*(5609), 1057–1061. [https://doi.org/10.1126/science.1079490](https://doi.org/10.1126/science.1079490?utm_source=chatgpt.com)
+
+Khattri, R., Cox, T., Yasayko, S.-A., & Ramsdell, F. (2003). An essential role for Scurfin in CD4⁺CD25⁺ T regulatory cells. *Nature Immunology, 4*(4), 337–342. [https://doi.org/10.1038/ni909](https://doi.org/10.1038/ni909?utm_source=chatgpt.com)
+
+Tran, D. Q., Ramsey, H., & Shevach, E. M. (2007). Induction of FOXP3 expression in naive human CD4⁺FOXP3⁻ T cells by T-cell receptor stimulation is transforming growth factor-β–dependent but does not confer a regulatory phenotype. *Blood, 110*(8), 2983–2990. [https://doi.org/10.1182/blood-2007-06-094656](https://doi.org/10.1182/blood-2007-06-094656?utm_source=chatgpt.com)
+
+Williams, L. M., & Rudensky, A. Y. (2007). Maintenance of the Foxp3-dependent developmental program in mature regulatory T cells requires continued expression of Foxp3. *Nature Immunology, 8*(3), 277–284. [https://doi.org/10.1038/ni1437](https://doi.org/10.1038/ni1437?utm_source=chatgpt.com)
+
+**Evidence scope:** All five references are primary, peer-reviewed research articles with verified DOI information. Murine and human experimental findings are distinguished to avoid cross-species extrapolation.

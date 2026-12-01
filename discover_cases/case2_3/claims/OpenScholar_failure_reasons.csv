@@ -1,0 +1,11 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+6,Conditional inactivation of SPI-b in adult SPI-b null mutants led to rapid depletion of microglia via apoptosis.,[0],No,wrong_fact,"PU.1, not SPI-b, was conditionally inactivated."
+16,PU.1 modulates the microglial/macrophage transcriptome after intracerebral hemorrhage.,[1],Idk,ambiguous_or_inconclusive,The passage suggests transcriptome modulation after hemorrhage but does not establish it.
+17,"PU.1 promotes phagocytosis, glycolysis, and autophagy after intracerebral hemorrhage.",[1],Idk,ambiguous_or_inconclusive,"Glycolysis and autophagy are suggested by pathway associations, not established."
+18,PU.1 promotes debris clearance and sustained remyelination after intracerebral hemorrhage.,[1],Idk,ambiguous_or_inconclusive,The passage suggests these effects but does not establish them.
+21,PU.1 is essential for myeloid cell development.,[4],Idk,overstated,"The passage describes PU.1 as important for macrophage development, not essential for myeloid development."
+29,PU.1 inhibits the M2 macrophage phenotype.,[6],Idk,evidence_absent,The passage does not discuss PU.1's effect on M2 macrophages.
+30,The M2 macrophage phenotype is associated with anti-inflammatory responses.,[6],Idk,evidence_absent,The passage does not discuss M2 macrophages.
+35,PU.1 is involved in the regulation of macrophage infiltration in tumors.,[8],Idk,evidence_absent,The passage does not mention PU.1.
+36,"In lung adenocarcinoma, PU.1 promotes the accumulation of M2 macrophages in tumors.",[8],Idk,evidence_absent,The passage does not mention PU.1.
+37,PU.1-promoted accumulation of M2 macrophages in tumors contributes to tumor progression and metastasis in lung adenocarcinoma.,[8],Idk,evidence_absent,The passage does not mention PU.1.

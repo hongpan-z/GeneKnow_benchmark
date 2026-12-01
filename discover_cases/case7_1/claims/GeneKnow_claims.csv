@@ -1,0 +1,10 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,NKX2-1 regulates the AT2 gene program.,[1];[2],Does NKX2-1 regulate the AT2 gene program?,Yes,Yes,
+2,"In mature AT2 cells, CEBPA appears to recruit NKX2-1 to AT2-specific sites to promote the AT2 program.",[1],Does CEBPA appear to recruit NKX2-1 to AT2-specific sites in mature AT2 cells?,Yes,Yes,
+3,"During the progenitor-to-AT2 transition, CEBPA is required for NKX2-1 binding at shared genomic sites.",[1],Is CEBPA required for NKX2-1 binding at shared genomic sites during the progenitor-to-AT2 transition?,Yes,Idk,"Binding decreased after CEBPA deletion, but absolute requirement during the transition was not established."
+4,The binding order of CEBPA and NKX2-1 at shared genomic sites during the progenitor-to-AT2 transition remains unresolved.,[1],Does the binding order of CEBPA and NKX2-1 at shared genomic sites during the progenitor-to-AT2 transition remain unresolved?,Yes,Yes,
+5,"During early lung morphogenesis, NKX2-1 interacts with YAP/TAZ-TEAD to direct AT1 differentiation.",[2],Does NKX2-1 interact with YAP/TAZ-TEAD to direct AT1 differentiation during early lung morphogenesis?,Yes,Yes,
+6,"During early lung morphogenesis, NKX2-1 interacts with YAP/TAZ-TEAD to distinguish AT1 from AT2 fate.",[2],Does NKX2-1 interact with YAP/TAZ-TEAD to distinguish AT1 from AT2 fate during early lung morphogenesis?,Yes,Yes,
+7,"Before birth, NKX2-1 is required in AT2 cells to induce genes supporting surfactant synthesis.",[2],Is NKX2-1 required in AT2 cells before birth to induce genes supporting surfactant synthesis?,Yes,Yes,
+8,"Before birth, NKX2-1 is required in AT2 cells to induce genes supporting host defense.",[2],Is NKX2-1 required in AT2 cells before birth to induce genes supporting host defense?,Yes,Yes,
+9,NKX2-1 was upregulated in Lin POS organoids cultured under AT2 differentiation conditions while the organoids' differentiation into AT2 cells was assessed.,[3],Was NKX2-1 upregulated in Lin POS organoids cultured under AT2 differentiation conditions while their AT2 differentiation was assessed?,Yes,Yes,

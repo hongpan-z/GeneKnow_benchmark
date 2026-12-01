@@ -1,0 +1,16 @@
+Krüppel-like factor 4 (KLF4) exhibits a complex Gene-context relationship in colorectal cancer (CRC), characterized by both tumor-suppressive and pro-carcinogenic reports. Multiple studies identify KLF4 as a tumor suppressor whose expression progressively decreases throughout the colorectal normal-adenoma-carcinoma sequence. In human CRC tissues, this downregulation is explicitly associated with increased tumor cell growth, lymph node metastasis, reduced cell differentiation, and poor overall prognosis. Mechanistically, research demonstrates that KLF4 inhibits CRC cell proliferation in a manner dependent on the upregulation of N-Myc downstream regulated gene 2 (NDRG2) signaling. In vivo models indicate that KLF4 suppresses colonic tumor formation by inhibiting the mTOR pathway and reducing the rates of precancerous epigenetic alterations. Additionally, the loss of KLF4 expression in CRC is correlated with the epithelial-mesenchymal transition (EMT), as KLF4 negatively correlates with mesenchymal markers like vimentin, SNAI2, and β-catenin. Conversely, contrasting findings report that KLF4 can exert a pro-carcinogenic effect in CRC; specifically, KLF4 has been shown to bind to the signal transducer and activator of transcription 3 (STAT3) promoter, inducing STAT3 activation to promote cellular proliferation, invasion, and the EMT process.
+
+**References**
+
+1. Xu, J., Lü, B., Xu, F., et al. (2008). Dynamic down-regulation of Krüppel-like factor 4 in colorectal adenoma-carcinoma sequence. *Journal of Cancer Research and Clinical Oncology*, *134*, 891–898. [https://doi.org/10.1007/s00432-008-0353-y](https://doi.org/10.1007/s00432-008-0353-y)
+Cited by: 72
+2. Taracha-Wisniewska, A., Kotarba, G., Dworkin, S., & Wilanowski, T. (2020). Recent Discoveries on the Involvement of Krüppel-Like Factor 4 in the Most Common Cancer Types. *International Journal of Molecular Sciences*, *21*, 8843. [https://doi.org/10.3390/ijms21228843](https://doi.org/10.3390/ijms21228843)
+Cited by: 49
+3. Ma, Y., Wu, L., Liu, X., et al. (2017). KLF4 inhibits colorectal cancer cell proliferation dependent on NDRG2 signaling. *Oncology Reports*, *38*, 975–984. [https://doi.org/10.3892/or.2017.5736](https://doi.org/10.3892/or.2017.5736)
+Cited by: 69
+4. Ghaleb, A. M., Elkarim, E. A., Bialkowska, A. B., & Yang, V. W. (2016). KLF4 Suppresses Tumor Formation in Genetic and Pharmacological Mouse Models of Colonic Tumorigenesis. *Molecular Cancer Research*, *14*, 385–396. [https://doi.org/10.1158/1541-7786.mcr-15-0410](https://doi.org/10.1158/1541-7786.mcr-15-0410)
+Cited by: 34
+5. Agbo, K. C., Huang, J. Z., Ghaleb, A. M., et al. (2019). Loss of the Krüppel-like factor 4 tumor suppressor is associated with epithelial-mesenchymal transition in colorectal cancer. *Journal of Cancer Metastasis and Treatment*, *2019*. [https://doi.org/10.20517/2394-4722.2019.35](https://doi.org/10.20517/2394-4722.2019.35)
+Cited by: 18
+6. Yuan, L., Meng, Y., & Xiang, J. (2024). KLF4 Induces Colorectal Cancer by Promoting EMT via STAT3 Activation. *Digestive Diseases and Sciences*, *69*, 2841–2855. [https://doi.org/10.1007/s10620-024-08473-y](https://doi.org/10.1007/s10620-024-08473-y)
+Cited by: 14

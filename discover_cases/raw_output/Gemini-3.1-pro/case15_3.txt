@@ -1,0 +1,17 @@
+FOXA1 operates as a critical pioneer transcription factor in prostate cancer by opening closed chromatin and recruiting the androgen receptor (AR) to DNA binding sites, which facilitates tumor cell proliferation (Teng et al., 2020; Zhao et al., 2014). Concurrently, wild-type FOXA1 possesses an AR-independent regulatory role where it inhibits cell motility and epithelial-to-mesenchymal transition (EMT), functioning as a metastasis suppressor (Zhao et al., 2014). However, genomic sequencing reveals that FOXA1 is recurrently mutated in both primary and metastatic prostate cancer, and these alterations fundamentally perturb its pioneering activity and normal luminal epithelial differentiation (Adams et al., 2019). Specifically, coding mutations in FOXA1 can enhance AR binding strength, reprogram androgen signaling landscapes, and reverse its inhibitory effect on EMT to actively drive cancer metastasis (Teng et al., 2020). Additionally, the profound suppression or complete loss of FOXA1 expression directly promotes the transition of prostatic adenocarcinoma into aggressive neuroendocrine prostate cancer (NEPC) (Kim et al., 2017). Due to its capacity to sensitize the AR to low androgen levels, high expression of FOXA1 in tumors correlates with a poorer patient prognosis, highlighting its complex dual role in mediating both androgen-dependent tumor growth and lineage plasticity during disease progression (Dong et al., 2022; Zhao et al., 2014).
+
+**References**
+Adams, E. J., Karthaus, W. R., Hoover, E., et al. (2019). FOXA1 mutations alter pioneering activity, differentiation and prostate cancer phenotypes. *Nature*, *571*, 408–412. [https://doi.org/10.1038/s41586-019-1318-9](https://doi.org/10.1038/s41586-019-1318-9)
+Cited by: 353
+
+Dong, H., Ding, L., Zhou, T., et al. (2022). FOXA1 in prostate cancer. *Asian Journal of Andrology*, *25*, 287–295. [https://doi.org/10.4103/aja202259](https://doi.org/10.4103/aja202259)
+Cited by: 52
+
+Kim, J., Jin, H., Zhao, J. C., et al. (2017). FOXA1 inhibits prostate cancer neuroendocrine differentiation. *Oncogene*, *36*, 4072–4080. [https://doi.org/10.1038/onc.2017.50](https://doi.org/10.1038/onc.2017.50)
+Cited by: 186
+
+Teng, M., Zhou, S., Cai, C., et al. (2020). Pioneer of prostate cancer: past, present and the future of FOXA1. *Protein & Cell*, *12*, 29–38. [https://doi.org/10.1007/s13238-020-00786-8](https://doi.org/10.1007/s13238-020-00786-8)
+Cited by: 204
+
+Zhao, Y., Tindall, D. J., & Huang, H. (2014). Modulation of Androgen Receptor by FOXA1 and FOXO1 Factors in Prostate Cancer. *International Journal of Biological Sciences*, *10*, 614–619. [https://doi.org/10.7150/ijbs.8389](https://doi.org/10.7150/ijbs.8389)
+Cited by: 101

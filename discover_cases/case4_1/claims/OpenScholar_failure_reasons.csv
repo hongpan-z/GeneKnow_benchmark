@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+20,Direct targeting of FOXP3 with AZD8701 can relieve immunosuppression in cancer.,[9],Idk,overstated,"The paper shows reduced Treg suppression in vitro, but does not establish that AZD8701 relieves immunosuppression in cancer."

@@ -1,0 +1,19 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,MYOD1 (MyoD) is a transcription factor.,"(Davis et al., 1987)",Is MYOD1 (MyoD) a transcription factor?,Yes,Idk,The passage does not identify MyoD as a transcription factor.
+2,The link between MYOD1 (MyoD) and muscle cells comes mainly from gain- and loss-of-function studies in mouse models and cell lines.,"(Davis et al., 1987)",Does the link between MYOD1 (MyoD) and muscle cells come mainly from gain- and loss-of-function studies in mouse models and cell lines?,Yes,Idk,The passage does not establish this as the main source of evidence.
+3,Expressing MyoD alone was enough to convert fibroblasts into muscle cells.,"(Davis et al., 1987)",Was expressing MyoD alone enough to convert fibroblasts into muscle cells?,Yes,Yes,
+4,"Forcing MyoD expression led to muscle-specific proteins in chicken, human, and rat primary fibroblasts and in differentiated melanoma, neuroblastoma, liver, and adipocyte lines.","(Weintraub et al., 1989)",Did forced MyoD expression lead to muscle-specific proteins in the listed fibroblasts and differentiated cell lines?,Yes,Yes,
+5,MyoD binds DNA at specific sequences.,"(Lassar et al., 1989)",Does MyoD bind DNA at specific sequences?,Yes,Yes,
+6,MyoD needs its myc-homology region to bind the muscle creatine kinase enhancer.,"(Lassar et al., 1989)",Does MyoD need its myc-homology region to bind the muscle creatine kinase enhancer?,Yes,Yes,
+7,MyoD positively regulates its own gene.,"(Thayer et al., 1989)",Does MyoD positively regulate its own gene?,Yes,Yes,
+8,Mice lacking MyoD are viable.,"(Rudnicki et al., 1992)",Are mice lacking MyoD viable?,Yes,Yes,
+9,Mice lacking MyoD are fertile.,"(Rudnicki et al., 1992)",Are mice lacking MyoD fertile?,Yes,Yes,
+10,The skeletal muscle of mice lacking MyoD shows no morphological abnormalities.,"(Rudnicki et al., 1992)",Does the skeletal muscle of mice lacking MyoD show no morphological abnormalities?,Yes,Yes,
+11,Mice lacking MyoD have raised Myf-5 mRNA levels.,"(Rudnicki et al., 1992)",Do mice lacking MyoD have raised Myf-5 mRNA levels?,Yes,Yes,
+12,Mice lacking both MyoD and Myf-5 had no skeletal muscle.,"(Rudnicki et al., 1993)",Did mice lacking both MyoD and Myf-5 have no skeletal muscle?,Yes,Yes,
+13,Mice lacking both MyoD and Myf-5 had no desmin-expressing myoblast-like cells.,"(Rudnicki et al., 1993)",Did mice lacking both MyoD and Myf-5 have no desmin-expressing myoblast-like cells?,Yes,Yes,
+14,"In adult mice, muscle without MyoD regenerated very poorly after injury.","(Megeney et al., 1996)",Did muscle without MyoD regenerate very poorly after injury in adult mice?,Yes,,
+15,"In adult mice, myogenic cells in muscle without MyoD proliferated much less in vivo.","(Megeney et al., 1996)",Did myogenic cells in muscle without MyoD proliferate much less in vivo in adult mice?,Yes,,
+16,Mice lacking both MyoD and dystrophin developed much more severe myopathy.,"(Megeney et al., 1996)",Did mice lacking both MyoD and dystrophin develop much more severe myopathy?,Yes,,
+17,Mice lacking both MyoD and dystrophin died early.,"(Megeney et al., 1996)",Did mice lacking both MyoD and dystrophin die early?,Yes,,
+18,"The authors proposed, but did not demonstrate, a self-renewal mechanism for the defect associated with MyoD loss.",,Did the authors propose a self-renewal mechanism for the defect associated with MyoD loss without demonstrating it?,Yes,,

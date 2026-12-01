@@ -1,0 +1,15 @@
+While additional genomic associations may be explored in the Gene-context relationship, experimental evidence demonstrates that MYOD1 (myogenic differentiation 1) functions as a master transcriptional regulator that is expressed during myogenesis and is sufficient to activate the skeletal muscle differentiation program. As a basic helix-loop-helix (bHLH) transcription factor, MYOD1 regulates myoblast proliferation and drives myocyte differentiation into mature muscle fibers. To activate transcription, the MYOD1 protein forms active heterodimers with E-protein family members; these complexes then bind to conserved E-box sequences within the promoters or enhancers of target genes to induce muscle-specific expression. At the chromatin level, MYOD1 orchestrates myofiber-specific transcriptional enhancers and coordinates with other regulatory transcription factors, such as the glucocorticoid receptor, to control enhancer-promoter communication and regulate myofiber size. Beyond normal physiological development, MYOD1 acts as a powerful reprogramming factor; its forced expression can induce myogenic trans-differentiation in non-muscle cells, demonstrating its fundamental role in determining cell commitment and reprogramming cell fate.
+
+**References**
+
+[1] Edmondson, D. G., & Olson, E. N. (1989). A gene with homology to the myc similarity region of MyoD1 is expressed during myogenesis and is sufficient to activate the muscle differentiation program. *Genes & Development*, *3*, 628-640. [https://doi.org/10.1101/gad.3.5.628](https://doi.org/10.1101/gad.3.5.628)
+Cited by: 1114
+
+[2] Zhou, D., Wang, Y., Yang, R., et al. (2022). The MyoD1 Promoted Muscle Differentiation and Generation by Activating CCND2 in Guanling Cattle. *Animals*, *12*, 2571. [https://doi.org/10.3390/ani12192571](https://doi.org/10.3390/ani12192571)
+Cited by: 29
+
+[3] Rovito, D., Rerra, A. I., Ueberschlag-Pitiot, V., et al. (2021). Myod1 and GR coordinate myofiber-specific transcriptional enhancers. *Nucleic Acids Research*, *49*, 4472-4492. [https://doi.org/10.1093/nar/gkab226](https://doi.org/10.1093/nar/gkab226)
+Cited by: 40
+
+[4] Battistelli, C., Garbo, S., & Maione, R. (2022). MyoD-Induced Trans-Differentiation: A Paradigm for Dissecting the Molecular Mechanisms of Cell Commitment, Differentiation and Reprogramming. *Cells*, *11*, 3435. [https://doi.org/10.3390/cells11213435](https://doi.org/10.3390/cells11213435)
+Cited by: 42

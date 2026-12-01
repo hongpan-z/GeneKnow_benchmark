@@ -1,0 +1,16 @@
+# NEUROD1 in neuron development
+
+## Synopsis
+
+NEUROD1 is a proneural basic helix-loop-helix transcription factor that participates in neuronal lineage progression and differentiation. In mouse inner-ear development, early Neurod1 loss reduces differentiating neurons and ganglion size partly through increased apoptosis, yet some mutant neurons persist and form processes and connections, indicating a strong but not absolute requirement in that system. [1] In developing cortex, NEUROD1 partners with TCF12 at selected regulatory sites, including neuronal migration genes; this cooperative program provides a context-specific route by which NEUROD1 contributes to migration rather than evidence that NEUROD1 acts alone. [2] Auditory-system literature further places Neurod1 downstream of Neurog1 and links its loss to abnormal inner-ear neuron projections and auditory circuit organization, alongside effects on other inner-ear cell types. [3, 1] In mouse auditory sensory neurons, NEUROD1 also has a subtype-specific association with spiral ganglion neuron diversification, with Neurod1-associated activity reported during early specification and along the Ic subtype trajectory. [4] Four relevant full texts were reviewed (three primary mouse studies and one review); several other relevant PMC candidates could not be fetched because endpoints returned HTTP 500 or network errors. Evidence is strongest for developing mouse cortex and inner ear, so roles should not be generalized to all neuron types or adult conditions. The auditory-system review is secondary evidence, and the spiral ganglion regulatory-network component includes inference from single-cell data.
+
+## References
+
+[1] Filova I, Bohuslavova R, Tavakoli M, Tavakoli M, Yamoah EN, Fritzsch B, Pavlinkova G (2022). [Early Deletion of <i>Neurod1</i> Alters Neuronal Lineage Potential and Diminishes Neurogenesis in the Inner Ear.](https://pubmed.ncbi.nlm.nih.gov/35252209/). Frontiers in cell and developmental biology. https://doi.org/10.3389/fcell.2022.845461
+
+[2] Singh A, Mahesh A, Noack F, Cardoso de Toledo B, Calegari F, Tiwari VK (2022). [Tcf12 and NeuroD1 cooperatively drive neuronal migration during cortical development.](https://pubmed.ncbi.nlm.nih.gov/35147187/). Development (Cambridge, England). https://doi.org/10.1242/dev.200250
+
+[3] Elliott KL, Pavlinkova G, Chizhikov VV, Yamoah EN, Fritzsch B (2021). [Neurog1, Neurod1, and Atoh1 are essential for spiral ganglia, cochlear nuclei, and cochlear hair cell development.](https://pubmed.ncbi.nlm.nih.gov/34131657/). Faculty reviews. https://doi.org/10.12703/r/10-47
+
+[4] Petitpré C, Faure L, Uhl P, Fontanet P, Filova I, Pavlinkova G, Adameyko I, Hadjab S, Lallemend F (2022). [Single-cell RNA-sequencing analysis of the developing mouse inner ear identifies molecular logic of auditory neuron diversification.](https://pubmed.ncbi.nlm.nih.gov/35790771/). Nature communications. https://doi.org/10.1038/s41467-022-31580-1
+

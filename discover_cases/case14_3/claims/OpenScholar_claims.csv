@@ -1,0 +1,18 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,KLF4 functional relationships with colorectal cancer (CRC) have been studied in several research articles.,[4],Have several research articles studied KLF4's functional relationships with colorectal cancer?,Yes,Yes,
+2,KLF4 has a role in promoting or inhibiting CRC progression.,[4],Does KLF4 play a role in colorectal cancer progression?,Yes,Yes,
+3,KLF4 promotes CRC metastasis by regulating matrix metalloproteinase 2 and E-cadherin.,[4],Does KLF4 promote colorectal cancer metastasis by regulating matrix metalloproteinase 2 and E-cadherin?,Yes,No,KLF4 inhibits metastasis; miR-29a promotes it by targeting KLF4.
+4,KLF4 p.A472D mutation contributes to acquired resistance to cetuximab in CRC.,[5],Does the KLF4 p.A472D mutation contribute to acquired cetuximab resistance in colorectal cancer?,Yes,Yes,
+5,KLF4 is a target of microRNA-7-5p.,[1],Is KLF4 a target of microRNA-7-5p?,Yes,Yes,
+6,MicroRNA-7-5p inhibits stemness in CRC.,[1],Does microRNA-7-5p inhibit stemness in colorectal cancer?,Yes,Yes,
+7,MicroRNA-7-5p inhibits radioresistance in CRC.,[1],Does microRNA-7-5p inhibit radioresistance in colorectal cancer?,Yes,Yes,
+8,KLF4 is downregulated in oxaliplatin-resistant CRC cells.,[3],Is KLF4 downregulated in oxaliplatin-resistant colorectal cancer cells?,Yes,Yes,
+9,KLF4 overexpression attenuates the effects of miR-92a on CRC cell motility.,[3],Does KLF4 overexpression attenuate miR-92a's effects on colorectal cancer cell motility?,Yes,Idk,The passage does not discuss miR-92a or cell motility.
+10,"TUG1 negatively regulates KLF4, leading to the promotion of CRC metastasis.",[8],"Does TUG1 negatively regulate KLF4, thereby promoting colorectal cancer metastasis?",Yes,Yes,
+11,"TUG1 negatively regulates KLF4, leading to the promotion of epithelial-to-mesenchymal transition in CRC.",[8],"Does TUG1 negatively regulate KLF4, thereby promoting epithelial-to-mesenchymal transition in colorectal cancer?",Yes,Yes,
+12,TCFL5 is a transcription factor that regulates KLF4.,[6],Is TCFL5 a transcription factor that regulates KLF4?,Yes,Yes,
+13,TCFL5 has isoform-specific effects on CRC development.,[6],Do TCFL5 isoforms have different effects on colorectal cancer development?,Yes,Yes,
+14,The TCFL5_E8 isoform reduces proliferation in CRC development.,[6],Does the TCFL5_E8 isoform reduce proliferation in colorectal cancer development?,Yes,Yes,
+15,The TCFL5_E8 isoform reduces spheroid formation in CRC development.,[6],Does the TCFL5_E8 isoform reduce spheroid formation in colorectal cancer development?,Yes,Yes,
+16,The CHA isoform of TCFL5 increases proliferation in CRC development.,[6],Does the CHA isoform of TCFL5 increase proliferation in colorectal cancer development?,Yes,Yes,
+17,The CHA isoform of TCFL5 increases spheroid formation in CRC development.,[6],Does the CHA isoform of TCFL5 increase spheroid formation in colorectal cancer development?,Yes,Yes,

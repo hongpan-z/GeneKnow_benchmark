@@ -1,0 +1,15 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PAX5 is called Pax5 in mouse studies.,[1];[2];[3],Is PAX5 called Pax5 in mouse studies?,Yes,Yes,
+2,PAX5 is a central transcriptional regulator of B-lineage commitment.,[1];[2];[3],Is PAX5 a central transcriptional regulator of B-lineage commitment?,Yes,Yes,
+3,PAX5 is a central transcriptional regulator of B-lineage development.,[1];[2];[3],Is PAX5 a central transcriptional regulator of B-lineage development?,Yes,Yes,
+4,Perturbation studies show that loss of PAX5 arrests early B-cell progression.,[1];[2];[3],Do perturbation studies show that loss of PAX5 arrests early B-cell progression?,Yes,Yes,
+5,Perturbation studies show that PAX5 domain disruption arrests early B-cell progression.,[1];[2];[3],Do perturbation studies show that PAX5 domain disruption arrests early B-cell progression?,Yes,Yes,
+6,PAX5 helps activate B-cell-specific programs.,[1];[2];[3],Does PAX5 help activate B-cell-specific programs?,Yes,Yes,
+7,PAX5 helps restrain inappropriate lineage programs.,[1];[2];[3],Does PAX5 help restrain inappropriate lineage programs?,Yes,Yes,
+8,PAX5 function is integrated with other regulators and signals.,[4];[5],Is PAX5 function integrated with other regulators and signals?,Yes,Yes,
+9,Studies implicate PI3K-dependent induction of Pax5 during pre-B-cell differentiation.,[4];[5],Do studies implicate PI3K-dependent induction of Pax5 during pre-B-cell differentiation?,Yes,Yes,
+10,Studies implicate SIRT7-mediated control of Pax5 acetylation.,[4];[5],Do studies implicate SIRT7-mediated control of Pax5 acetylation?,Yes,Idk,The passage does not discuss SIRT7 or Pax5 acetylation.
+11,Studies implicate SIRT7-mediated control of Pax5 activity.,[4];[5],Do studies implicate SIRT7-mediated control of Pax5 activity?,Yes,Idk,The passage does not discuss SIRT7-mediated control of Pax5 activity.
+12,Studies implicate opposing regulation of Myc by EBF1 and PAX5 during pro-B-cell expansion.,[4];[5],Do studies implicate opposing regulation of Myc by EBF1 and PAX5 during pro-B-cell expansion?,Yes,Yes,
+13,Studies indicate that PAX5 links lineage identity with stage-specific differentiation.,[4];[5],Do studies indicate that PAX5 links lineage identity with stage-specific differentiation?,Yes,Yes,
+14,Studies indicate that PAX5 links lineage identity with stage-specific growth.,[4];[5],Do studies indicate that PAX5 links lineage identity with stage-specific growth?,Yes,Yes,

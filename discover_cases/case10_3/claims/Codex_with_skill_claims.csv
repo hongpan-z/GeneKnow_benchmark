@@ -1,0 +1,18 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,CEBPA is a key myeloid transcription factor.,[1];[2],Is CEBPA a key myeloid transcription factor?,Yes,Yes,
+2,CEBPA drives granulocytic commitment.,[1];[2],Does CEBPA drive granulocytic commitment?,Yes,Yes,
+3,Cebpa-null mice fail to produce neutrophils.,[1];[2],Do Cebpa-null mice fail to produce neutrophils?,Yes,Yes,
+4,Loss of Cebpa enhancer activity produces a cell-autonomous neutrophil differentiation defect in mouse marrow.,[1];[2],Does loss of Cebpa enhancer activity cause a cell-autonomous neutrophil differentiation defect in mouse marrow?,Yes,Yes,
+5,"In human acute promyelocytic leukemia cell models undergoing ATRA-induced neutrophil differentiation, CEBPA supports induction of HK3.",[1],Does CEBPA support HK3 induction during ATRA-induced neutrophil differentiation in human acute promyelocytic leukemia cell models?,Yes,Yes,
+6,"In human acute promyelocytic leukemia cell models undergoing ATRA-induced neutrophil differentiation, CEBPA supports induction of KLF5.",[1],Does CEBPA support KLF5 induction during ATRA-induced neutrophil differentiation in human acute promyelocytic leukemia cell models?,Yes,Yes,
+7,The study found direct regulation of HK3 by CEBPA in human acute promyelocytic leukemia cell models undergoing ATRA-induced neutrophil differentiation.,[1],Did the study find direct regulation of HK3 by CEBPA in these cell models?,Yes,Yes,
+8,The study found evidence consistent with indirect regulation of KLF5 by CEBPA in human acute promyelocytic leukemia cell models undergoing ATRA-induced neutrophil differentiation.,[1],Did the study find evidence consistent with indirect regulation of KLF5 by CEBPA in these cell models?,Yes,Yes,
+9,"In the enhancer-deletion mouse model, sustained neutropenia coincided with broader marrow disruption.",[2],Did sustained neutropenia coincide with broader marrow disruption in the enhancer-deletion mouse model?,Yes,Yes,
+10,"In the enhancer-deletion mouse model, sustained neutropenia coincided with LT-HSC loss.",[2],Did sustained neutropenia coincide with LT-HSC loss in the enhancer-deletion mouse model?,Yes,Yes,
+11,"In the enhancer-deletion mouse model, the downstream mechanism remained unresolved.",[2],Did the downstream mechanism remain unresolved in the enhancer-deletion mouse model?,Yes,Yes,
+12,The inspected evidence spans mouse genetics and human leukemia cell lines.,[2],Does the inspected evidence span mouse genetics and human leukemia cell lines?,Yes,No,"The passage describes mouse studies and human leukemia specimens, not human leukemia cell-line experiments."
+13,The inspected evidence does not include direct tests of mature-neutrophil effector functions.,[2],Does the inspected evidence lack direct tests of mature-neutrophil effector functions?,Yes,Yes,
+14,Two distinct relevant full-text papers were inspected.,,Were two distinct relevant full-text papers inspected?,Yes,,
+15,The default target of five full-text papers was not met because other eligible PMC downloads failed with network/HTTP errors and some relevant records lacked full-text access.,,Was the target of five full-text papers unmet because of download errors and limited full-text access?,Yes,,
+16,The conclusions emphasize developmental and differentiation evidence.,,Do the conclusions emphasize developmental and differentiation evidence?,Yes,,
+17,No inference is made that CEBPA has no role in mature-neutrophil activity.,,Does the conclusion avoid inferring that CEBPA has no role in mature-neutrophil activity?,Yes,,

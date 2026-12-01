@@ -1,0 +1,18 @@
+# RUNX2 in osteoblast biology
+
+## Synopsis
+
+RUNX2 is a central transcriptional regulator of osteoblast lineage commitment and differentiation, and it also supports functions of mature osteoblasts, including expression of bone matrix genes. [1, 2] Loss of RUNX2 function is associated with impaired skeletal development, while experimental systems connect RUNX2-linked transcriptional mechanisms to osteoblast differentiation; these effects depend on the cellular and physiological context. [3, 4] That context matters: RUNX2 produced by multiple myeloma cells can indirectly suppress osteoblast activity and increase osteoclast activity, contributing to bone loss. [5] Discovery used two PubMed relevance searches and review of five accessible full-text papers (four experimental studies and one review). The search was not exhaustive; several fetch attempts failed technically, and the findings span human cell models, mouse systems, review evidence, and disease contexts.
+
+## References
+
+[1] Komori T (2024). [Regulation of Skeletal Development and Maintenance by Runx2 and Sp7.](https://pubmed.ncbi.nlm.nih.gov/39337587/). International journal of molecular sciences. https://doi.org/10.3390/ijms251810102
+
+[2] Thomas DM, Johnson SA, Sims NA, Trivett MK, Slavin JL, Rubin BP, Waring P, McArthur GA, Walkley CR, Holloway AJ, Diyagama D, Grim JE, Clurman BE, Bowtell DD, Lee JS, Gutierrez GM, Piscopo DM, Carty SA, Hinds PW (2004). [Terminal osteoblast differentiation, mediated by runx2 and p27KIP1, is disrupted in osteosarcoma.](https://pubmed.ncbi.nlm.nih.gov/15583032/). The Journal of cell biology. https://doi.org/10.1083/jcb.200409187
+
+[3] Schröder A, Örs T, Byeon YO, Cieplik F, Proff P, Kirschneck C, Paddenberg E (2023). [Impact of Mechanical Strain and Nicotinamide on RUNX2-Deficient Osteoblast Mimicking Cleidocranial Dysplasia.](https://pubmed.ncbi.nlm.nih.gov/38068903/). International journal of molecular sciences. https://doi.org/10.3390/ijms242316581
+
+[4] Zhang Y, Li XH, Peng P, Qiu ZH, Di CX, Chen XF, Wang NN, Chen F, He YW, Liu ZB, Zhao F, Zhu DL, Dong SS, Hu SY, Yang Z, Li YP, Guo Y, Yang TL (2025). [RUNX2 Phase Separation Mediates Long-Range Regulation Between Osteoporosis-Susceptibility Variant and XCR1 to Promote Osteoblast Differentiation.](https://pubmed.ncbi.nlm.nih.gov/39704037/). Advanced science (Weinheim, Baden-Wurttemberg, Germany). https://doi.org/10.1002/advs.202413561
+
+[5] Huang B, Liu H, Chan S, Liu J, Gu J, Chen M, Kuang L, Li X, Zhang X, Li J (2023). [RUNX2 promotes the suppression of osteoblast function and enhancement of osteoclast activity by multiple myeloma cells.](https://pubmed.ncbi.nlm.nih.gov/36897488/). Medical oncology (Northwood, London, England). https://doi.org/10.1007/s12032-023-01960-8
+

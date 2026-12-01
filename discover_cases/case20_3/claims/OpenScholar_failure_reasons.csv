@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,PAX3-FOXO1 plays a critical role in the progression of rhabdomyosarcoma (RMS).,[0],Idk,overstated,"The paper addresses PAX3-FOXO1’s role in RMS identity, but does not establish a critical role in disease progression."
+24,Inhibition of KDM3B has been shown to induce cell death in fusion-positive rhabdomyosarcoma (FP-RMS) cells.,[7],Idk,overstated,The paper does not specifically attribute cell death to KDM3B inhibition alone.
+25,"PAX3-FOXO1 has been shown to interfere with Aurora kinase A, leading to the destabilization of PAX3-FOXO1.",[8],Idk,wrong_fact,"The paper reports that Aurora kinase A inhibition destabilizes PAX3-FOXO1, not that PAX3-FOXO1 interferes with Aurora kinase A."
+26,"PAX3-FOXO1 has been shown to interfere with Aurora kinase A, leading to the destabilization of MYCN.",[8],Idk,wrong_fact,"The paper reports that Aurora kinase A inhibition destabilizes MYCN, not that PAX3-FOXO1 interferes with Aurora kinase A."

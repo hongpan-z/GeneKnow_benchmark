@@ -1,0 +1,14 @@
+While the "Gene-context relationship" file contained no direct evidence to extract, external peer-reviewed research demonstrates that FOXA1 functions as a critical pioneer transcription factor regulating prostate cancer progression. Elevated levels of FOXA1 facilitate androgen receptor (AR) binding to atypical genomic regions, which enhances prostate cancer cell growth in androgen-depleted states and drives a castration-resistant prostate cancer (CRPC) phenotype. Beyond AR, FOXA1 also specifies unique glucocorticoid receptor binding events within prostate cancer cells. Notably, FOXA1 acts as a powerful oncogene, with specific recurrent mutations heavily influencing the disease trajectory. These mutations fundamentally alter FOXA1's pioneering activity and disrupt normal luminal epithelial differentiation, ultimately driving lineage plasticity and promoting aggressive cancer phenotypes. Conversely, wild-type FOXA1 exerts an AR-independent protective function by acting as a metastasis inhibitor, but clinically identified FOXA1 mutations drastically attenuate this suppressive ability, thereby contributing to tumor progression and cell motility.
+
+**References**
+
+1. Adams, E. J., Karthaus, W. R., Hoover, E., et al. (2019). FOXA1 mutations alter pioneering activity, differentiation and prostate cancer phenotypes. *Nature*, *571*, 408–412. [https://doi.org/10.1038/s41586-019-1318-9](https://doi.org/10.1038/s41586-019-1318-9)
+Cited by: 353
+2. Jin, H.-J., Zhao, J. C., Ogden, I., Bergan, R. C., & Yu, J. (2013). Androgen Receptor-Independent Function of FoxA1 in Prostate Cancer Metastasis. *Cancer Research*, *73*, 3725–3736. [https://doi.org/10.1158/0008-5472.can-12-3468](https://doi.org/10.1158/0008-5472.can-12-3468)
+Cited by: 180
+3. Robinson, J. L. L., Hickey, T. E., Warren, A. Y., et al. (2013). Elevated levels of FOXA1 facilitate androgen receptor chromatin binding resulting in a CRPC-like phenotype. *Oncogene*, *33*, 5666–5674. [https://doi.org/10.1038/onc.2013.508](https://doi.org/10.1038/onc.2013.508)
+Cited by: 114
+4. Sahu, B., Laakso, M., Pihlajamaa, P., et al. (2013). FoxA1 Specifies Unique Androgen and Glucocorticoid Receptor Binding Events in Prostate Cancer Cells. *Cancer Research*, *73*, 1570–1580. [https://doi.org/10.1158/0008-5472.can-12-2350](https://doi.org/10.1158/0008-5472.can-12-2350)
+Cited by: 310
+5. Shah, N., & Brown, M. (2019). The Sly Oncogene: FOXA1 Mutations in Prostate Cancer. *Cancer Cell*, *36*, 119–121. [https://doi.org/10.1016/j.ccell.2019.07.005](https://doi.org/10.1016/j.ccell.2019.07.005)
+Cited by: 30

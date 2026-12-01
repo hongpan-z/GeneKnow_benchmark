@@ -1,0 +1,18 @@
+# FOXP3 and regulatory T cells
+
+## Synopsis
+
+FOXP3 is a defining transcription factor for regulatory T cells (Tregs): loss-of-function disrupts Treg development and suppressive activity, while experimental FOXP3 restoration can rescue function in a tested deficient mouse Treg system. [1, 2] In mature Tregs, FOXP3 dependence is context-sensitive: short-term depletion in steady-state adult mice left substantial suppression, but inflammatory Tregs were acutely dependent on FOXP3 for maintenance; FOXP3 also shapes gene expression as an activation-dependent regulator. [1] FOXP3-positive induced Tregs can arise through context-specific signaling that increases FOXP3 transcription, and in tumor-associated and human Treg systems FOXP3-associated transcription supports suppressive programs, including through reported interaction with Ku70. [3, 4] A corrigendum to the Ku70 study corrected transfected-cell labels in Figure 6E and added a missing label to Figure 6H; the updated figures were supplied. [5] Evidence reviewed comprised six relevant full-text studies, mostly mouse experiments with selected human ex vivo or observational data; effects vary by developmental stage, tissue, inflammatory setting, and induced versus naturally occurring Treg model. Acute depletion findings do not negate severe phenotypes from developmental or constitutive FOXP3 deficiency. Several other eligible candidate full texts could not be retrieved because Europe PMC returned HTTP 500 or the PMC object store was blocked, so the search was not treated as exhaustive.
+
+## References
+
+[1] Jäger C, Dimitrova P, Sun Q, Tennebroek J, Marchiori E, Jaritz M, Rauschmeier R, Estivill G, Obenauf A, Busslinger M, van der Veeken J (2025). [Inducible protein degradation reveals inflammation-dependent function of the T<sub>reg</sub> cell lineage-defining transcription factor Foxp3.](https://pubmed.ncbi.nlm.nih.gov/40478934/). Science immunology. https://doi.org/10.1126/sciimmunol.adr7057
+
+[2] Cortez JT, Montauti E, Shifrut E, Gatchalian J, Zhang Y, Shaked O, Xu Y, Roth TL, Simeonov DR, Zhang Y, Chen S, Li Z, Woo JM, Ho J, Vogel IA, Prator GY, Zhang B, Lee Y, Sun Z, Ifergan I, Van Gool F, Hargreaves DC, Bluestone JA, Marson A, Fang D (2020). [CRISPR screen in regulatory T cells reveals modulators of Foxp3.](https://pubmed.ncbi.nlm.nih.gov/32499641/). Nature. https://doi.org/10.1038/s41586-020-2246-4
+
+[3] Ni H, Zhang H, Li L, Huang H, Guo H, Zhang L, Li C, Xu JX, Nie CP, Li K, Zhang X, Xia X, Li J (2022). [T cell-intrinsic STING signaling promotes regulatory T cell induction and immunosuppression by upregulating FOXP3 transcription in cervical cancer.](https://pubmed.ncbi.nlm.nih.gov/36126994/). Journal for immunotherapy of cancer. https://doi.org/10.1136/jitc-2022-005151
+
+[4] Huang Q, Tian N, Zhang J, Song S, Cheng H, Liu X, Zhang W, Ye Y, Du Y, Dai X, Liang R, Li D, Dai SM, Wang C, Chen Z, Zhou Q, Li B (2024). [Nonclassical action of Ku70 promotes Treg-suppressive function through a FOXP3-dependent mechanism in lung adenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/39446493/). The Journal of clinical investigation. https://doi.org/10.1172/jci178079
+
+[5] Huang Q, Tian N, Zhang J, Song S, Cheng H, Liu X, Zhang W, Ye Y, Du Y, Dai X, Liang R, Li D, Dai SM, Wang C, Chen Z, Zhou Q, Li B (2025). [Nonclassical action of Ku70 promotes Treg-suppressive function through a FOXP3-dependent mechanism in lung adenocarcinoma.](https://pubmed.ncbi.nlm.nih.gov/39959978/). The Journal of clinical investigation. https://doi.org/10.1172/jci191305
+

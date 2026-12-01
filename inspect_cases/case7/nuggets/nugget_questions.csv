@@ -1,0 +1,10 @@
+id,claim,question,claim_answer,category
+1,The analyses predict that PRDM3/16 functions with NKX2-1 in a regulatory network supporting prenatal AT2 differentiation.,Do NKX2-1 and PRDM3/16 cooperate in prenatal AT2 cell differentiation?,Yes,role
+2,"NKX2-1, PRDM3 and PRDM16 share chromatin binding sites in active regions near AT2 signature genes.",Do NKX2-1 and PRDM3/16 regulate shared AT2 gene programs?,Yes,mechanism
+3,"In developing mouse pulmonary epithelium, PRDM3/16 loss alters accessibility at NKX2-1-bound promoter and enhancer sites associated with AT2 genes.",Does PRDM3/16 loss alter chromatin accessibility at NKX2-1 target genes?,Yes,mechanism
+4,The inferred PRDM3/16–NKX2-1 regulatory network is implicated in surfactant homeostasis before birth.,Is an NKX2-1–PRDM3/16 network implicated in surfactant homeostasis in prenatal AT2 cells?,Yes,outcome
+5,The authors suggest that PRDM3/16-dependent H3K4me3 changes contribute to regulation of alveolar gene regions associated with NKX2-1 binding; reduced H3K4me3 was observed at promoters of AT2-associated genes.,Does PRDM3/16 loss alter chromatin accessibility at AT2 genes?,Yes,mechanism
+6,"NKX2-1 directly regulates genes controlling AT2 cell lipid homeostasis including Abca3, Scd1, and Srebf.",Does NKX2-1 directly regulate AT2 lipid-homeostasis genes such as Abca3?,Yes,mechanism
+7,NKX2-1 directly regulates surfactant protein genes including Sftpb.,Does NKX2-1 directly regulate surfactant protein genes such as Sftpb?,Yes,mechanism
+8,Before birth NKX2-1 targets induce innate host defense protein synthesis as well as surfactant lipid and protein synthesis.,Do NKX2-1 targets induce innate host-defense protein synthesis before birth?,Yes,outcome
+9,Combined deletion of PRDM3/16 in early lung endoderm decreases the proportion of AT2 cells and increases the proportion of AT1 cells.,Does combined PRDM3/16 deletion in lung endoderm shift alveolar fate from AT2 toward AT1?,Yes,outcome

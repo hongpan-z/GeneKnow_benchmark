@@ -1,0 +1,18 @@
+# FOXA1 in prostate cancer
+
+## Synopsis
+
+FOXA1 is a prostate lineage pioneer factor that reshapes chromatin and cooperates with androgen-receptor programs, while cancer-associated mutation classes alter its binding and transcriptional activity. [1] Its effects are not uniform: experimental models show that Class 1 alterations can support androgen-dependent adenocarcinoma in a p53-deficient setting, while Class 2 alterations can reprogram luminal cells toward a progenitor-like state and support growth under castrate conditions; R219 mutants can instead disrupt luminal differentiation and activate mesenchymal or neuroendocrine programs. [2, 3] Beyond lineage and androgen signaling, FOXA1 regulates splicing-factor expression and alternative splicing, including an SRSF1-linked FLNA exon event associated with in-vitro growth and clinical recurrence. [4] During enzalutamide exposure, FOXA1-occupied accessible chromatin can support glucocorticoid-receptor binding, while FOXA1-mediated NR3C1 repression can limit GR abundance, making FOXA1's contribution to resistance context-dependent. [5] Discovery used one PubMed relevance query (25 candidates); five distinct full-text studies were reviewed. Evidence spans human tumor cohorts, mouse organoids and genetically engineered mice, and prostate cancer cell models; model-specific causation should not be generalized to every patient. Metadata lists a 2020 author correction for the 2019 Nature paper on FOXA1 mutations, but the correction full text was unavailable in the retrieved source set, so the affected details could not be assessed here.
+
+## References
+
+[1] Parolia A, Cieslik M, Chu SC, Xiao L, Ouchi T, Zhang Y, Wang X, Vats P, Cao X, Pitchiaya S, Su F, Wang R, Feng FY, Wu YM, Lonigro RJ, Robinson DR, Chinnaiyan AM (2019). [Distinct structural classes of activating FOXA1 alterations in advanced prostate cancer.](https://pubmed.ncbi.nlm.nih.gov/31243372/). Nature. https://doi.org/10.1038/s41586-019-1347-4
+
+[2] Eyunni S, Mannan R, Zhang Y, Young E, Zhang Q, Luo J, Pang M, Mahapatra S, Tien JC, George JM, Jaber M, Hakkani H, Carson SE, Todd AJ, Hosseini N, Gondal M, Rebernick RJ, Cao X, Su F, Wang R, Mehra R, Li J, Cieslik M, Chinnaiyan AM, Parolia A (2025). [Divergent FOXA1 mutations drive prostate tumorigenesis and therapy-resistant cellular plasticity.](https://pubmed.ncbi.nlm.nih.gov/40570057/). Science (New York, N.Y.). https://doi.org/10.1126/science.adv2367
+
+[3] Adams EJ, Karthaus WR, Hoover E, Liu D, Gruet A, Zhang Z, Cho H, DiLoreto R, Chhangawala S, Liu Y, Watson PA, Davicioni E, Sboner A, Barbieri CE, Bose R, Leslie CS, Sawyers CL (2019). [FOXA1 mutations alter pioneering activity, differentiation and prostate cancer phenotypes.](https://pubmed.ncbi.nlm.nih.gov/31243370/). Nature. https://doi.org/10.1038/s41586-019-1318-9
+
+[4] Del Giudice M, Foster JG, Peirone S, Rissone A, Caizzi L, Gaudino F, Parlato C, Anselmi F, Arkell R, Guarrera S, Oliviero S, Basso G, Rajan P, Cereda M (2022). [FOXA1 regulates alternative splicing in prostate cancer.](https://pubmed.ncbi.nlm.nih.gov/36170835/). Cell reports. https://doi.org/10.1016/j.celrep.2022.111404
+
+[5] Helminen L, Huttunen J, Tulonen M, Aaltonen N, Niskanen EA, Palvimo JJ, Paakinaho V (2024). [Chromatin accessibility and pioneer factor FOXA1 restrict glucocorticoid receptor action in prostate cancer.](https://pubmed.ncbi.nlm.nih.gov/38015476/). Nucleic acids research. https://doi.org/10.1093/nar/gkad1126
+

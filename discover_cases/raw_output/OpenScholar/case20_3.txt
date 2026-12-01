@@ -1,0 +1,31 @@
+## PAX3-FOXO1 — rhabdomyosarcoma
+
+**Query:** What functional relationships between PAX3-FOXO1 (also known as PAX3-FKHR) and rhabdomyosarcoma have been directly reported in peer-reviewed research articles?
+
+PAX3-FOXO1 is a fusion protein that plays a critical role in the development and progression of rhabdomyosarcoma (RMS) [0]. This fusion protein has been identified as the primary oncogenic driver in fusion-positive rhabdomyosarcoma (FP-RMS), an aggressive subtype of RMS [0][4][5]. 
+
+PAX3-FOXO1 has been shown to interfere with normal FOXO function and the TGF-β pathway, contributing to tumor formation [1]. In addition, PAX3-FOXO1 has been found to regulate B7-H3 expression, which is associated with aggressive characteristics in various cancers, including ARMS [2]. Moreover, PAX3-FOXO1 has been shown to reprogram endothelial progenitors to FP-RMS [0].
+
+The PAX3-FOXO1 fusion protein has also been reported to recruit CBP/p300 to chromatin, facilitating RNA-Polymerase 2 (Pol2) binding and the formation of long-range enhancer loops [3]. This recruitment is essential for the transcriptional activity of PAX3-FOXO1 and its ability to promote oncogenic transcription.
+
+Furthermore, PAX3-FOXO1 has been found to bind to FOXF1 enhancers, inducing FOXF1 gene expression, which is required for FP-RMS tumorigenesis [5]. Knockdown or genetic knockout of FOXF1 has been shown to suppress FP-RMS tumorigenesis and induce myogenic differentiation in PAX3-FOXO1-positive FP-RMS cells [5].
+
+ In addition, PAX3-FOXO1 has been reported to be regulated by histone lysine demethylases (KDMs), with KDM3B being a specific target of the PAX3-FOXO1 inhibitor P3FI-90 [7]. Inhibition of KDM3B has been shown to suppress PAX3-FOXO1 activity and induce cell death in FP-RMS cells. 
+
+Moreover, PAX3-FOXO1 has been shown to interfere with Aurora kinase A, leading to the destabilization of PAX3-FOXO1 and MYCN, a transcriptional target of PAX3-FOXO1 [8]. Combined treatment with an Aurora kinase A inhibitor and navitoclax, a BH3 mimetic, has been found to synergistically induce cell death and slow down tumor growth in FP-RMS cells and patient-derived xenografts [8].
+
+PAX3-FOXO1 plays a central role in the development and progression of rhabdomyosarcoma [0][1][2][3][4][5][6][7][8]. Its functional relationships with other proteins and pathways have been extensively explored in recent research articles [0][1][2][3][4][5][6][7][8].
+
+**References**
+
+- [0] Madeline B. Searcy, R. K. Larsen, Bradley T. Stevens, Yang E. Zhang, Hong-Jian Jin, C. Drummond et al.. PAX3-FOXO1 dictates myogenic reprogramming and rhabdomyosarcoma identity in endothelial progenitors. n.d.. Citations: 36. https://www.semanticscholar.org/paper/39f8f26e99547b88ff7a5ec660ee489292d2ae57
+- [1] M. Schmitt-Ney, G. Camussi. The PAX3-FOXO1 Fusion Protein Present in Rhabdomyosarcoma Interferes with Normal FOXO Activity and the TGF-β Pathway. n.d.. Citations: 31. https://www.semanticscholar.org/paper/326b041556f33b4fb8e38a891f96b97b6faf53b2
+- [2] Takuyo Kanayama, M. Miyachi, Yohei Sugimoto, S. Yagyu, K. Kikuchi, K. Tsuchiya et al.. Reduced B7-H3 expression by PAX3-FOXO1 knockdown inhibits cellular motility and promotes myogenic differentiation in alveolar rhabdomyosarcoma. n.d.. Citations: 15. https://www.semanticscholar.org/paper/7ef97e6bb27dc342cac032741ac931f2a1586e37
+- [3] Yaw Asante, Katharina Benischke, Issra Osman, Q. Ngo, J. Wurth, Dominik Laubscher et al.. PAX3-FOXO1 uses its activation domain to recruit CBP/P300 and shape RNA Pol2 cluster distribution. n.d.. Citations: 31. https://www.semanticscholar.org/paper/97f1627aa48a6d9ae9b994888af06f3fbb04c4da
+- [4] Robert E. Brown, J. Buryanek, A. Katz, K. Paz, J. Wolff. Alveolar rhabdomyosarcoma: morphoproteomics and personalized tumor graft testing further define the biology of PAX3-FKHR(FOXO1) subtype and provide targeted therapeutic options. n.d.. Citations: 11. https://www.semanticscholar.org/paper/7db9ff051930e2156a0de64709e38db23bcbf9ef
+- [5] D. Milewski, Samriddhi Shukla, B. Gryder, A. Pradhan, Johnny Donovan, Parvathi Sudha et al.. FOXF1 is required for the oncogenic properties of PAX3-FOXO1 in rhabdomyosarcoma.. n.d.. Citations: 24. https://www.semanticscholar.org/paper/4c17fcc5bcef5dd12dd6fbf1ace1a4f119d07f34
+- [6] I. Lagutina, Virginia A. Valentine, Fabrizio Picchione, F. Harwood, M. Valentine, Barbara Villarejo-Balcells et al.. Modeling of the Human Alveolar Rhabdomyosarcoma Pax3-Foxo1 Chromosome Translocation in Mouse Myoblasts Using CRISPR-Cas9 Nuclease. n.d.. Citations: 61. https://www.semanticscholar.org/paper/2a854e8415b299a0f70515d6ea5e98758a7bc399
+- [7] Y. Kim, B. Gryder, Ranu Sinniah, Megan L. Peach, J. Shern, Abdalla Abdelmaksoud et al.. KDM3B inhibitors disrupt the oncogenic activity of PAX3-FOXO1 in fusion-positive rhabdomyosarcoma. n.d.. Citations: 25. https://www.semanticscholar.org/paper/b34449476c9fa609a4a9a7995b18fe71bf06f22c
+- [8] Johannes Ommer, Joanna L. Selfe, Marco Wachtel, Eleanor M. O'Brien, Dominik Laubscher, Michaela Roemmele et al.. Aurora A kinase inhibition destabilizes PAX3-FOXO1 and MYCN and synergizes with Navitoclax to induce Rhabdomyosarcoma cell death.. n.d.. Citations: 47. https://www.semanticscholar.org/paper/eb65b39e4352432ebcbf9175fcc896ce11741511
+
+---

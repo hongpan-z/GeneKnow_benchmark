@@ -1,0 +1,13 @@
+# PAX5 in B-cell biology
+
+## Synopsis
+
+PAX5 (Pax5 in mouse studies) is a central transcriptional regulator of B-lineage commitment and development: perturbation studies show that loss or domain disruption arrests early B-cell progression, while PAX5 helps activate B-cell-specific programs and restrain inappropriate lineage programs. [1, 2, 3]. Its function is integrated with other regulators and signals: studies implicate PI3K-dependent induction of Pax5 during pre-B-cell differentiation, SIRT7-mediated control of Pax5 acetylation and activity, and opposing EBF1/PAX5 regulation of Myc during pro-B-cell expansion, indicating that PAX5 links lineage identity with stage-specific differentiation and growth. [4, 5]. This discovery search reviewed abstracts and indexed full-text excerpts for human and mouse studies; the literature utility could not retrieve article XML because PMC S3 access was blocked in the sandbox, so zero papers met the skill’s five-paper full-text review target. Claims are therefore qualified at abstract/excerpt level, exact passage-level claim validation and tool-based bibliography validation were unavailable, and the findings should not be read as a complete systematic review.
+
+## References
+
+1. Gamez-Garcia A, Espinosa-Alcantud M, Bueno-Costa A et al.. A SIRT7-dependent acetylation switch regulates early B cell differentiation and lineage commitment through Pax5. *Nature immunology*. 2024. PMID: 39424985; PMCID: PMC11588656. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39424985/)
+2. Zhang X, Ma C, Lu Y et al.. Rack1 regulates B-cell development and function by binding to and stabilizing the transcription factor Pax5. *Cellular & molecular immunology*. 2024. PMID: 39256480; PMCID: PMC11528059. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39256480/)
+3. Gruenbacher S, Jaritz M, Hill L et al.. Essential role of the Pax5 C-terminal domain in controlling B cell commitment and development. *The Journal of experimental medicine*. 2023. PMID: 37725138; PMCID: PMC10509461. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37725138/)
+4. Somasundaram R, Jensen CT, Tingvall-Gustafsson J et al.. EBF1 and PAX5 control pro-B cell expansion via opposing regulation of the Myc gene. *Blood*. 2021. PMID: 33619557; PMCID: PMC8176764. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33619557/)
+5. Abdelrasoul H, Werner M, Setz CS et al.. PI3K induces B-cell development and regulates B cell identity. *Scientific reports*. 2018. PMID: 29358580; PMCID: PMC5778048. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29358580/)

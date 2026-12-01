@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+15,Experimental silencing of TCF7L2 in rodent pancreatic islets and β-cell lines decreased Munc18-1 transcript abundance.,"(da Silva Xavier et al., 2009)",Idk,overstated,"The paper reports decreased Munc18-1 transcript abundance in mouse islets, not β-cell lines."
+16,Experimental silencing of TCF7L2 in rodent pancreatic islets and β-cell lines decreased ZnT8 transcript abundance.,"(da Silva Xavier et al., 2009)",Idk,overstated,"The paper reports decreased ZnT8 transcript abundance in mouse islets, not β-cell lines."
+17,Experimental silencing of TCF7L2 in rodent pancreatic islets and β-cell lines impaired insulin granule fusion.,"(da Silva Xavier et al., 2009)",Idk,overstated,"The paper measured impaired fusion in mouse islet cells, not β-cell lines."

@@ -1,0 +1,13 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,FOXA1 expression correlates with higher clinical grade in prostate cancer.,[1],Idk,evidence_absent,The passage discusses cancer stages but provides no evidence of a correlation between FOXA1 expression and clinical grade.
+5,FOXA1 expression correlates with worse prognosis in prostate cancer.,[1],Idk,overstated,The passage does not establish that FOXA1 expression alone correlates with worse prognosis.
+8,Lysosome-dependent ubiquitination of FOXA1 contributes to the luminal lineage of advanced prostate cancer.,[2],Idk,evidence_absent,The cited passage does not discuss lysosome-dependent ubiquitination or luminal lineage.
+14,"FOXA1 expression is regulated by various factors, including the transcription factor CREB1.",[2],Idk,overstated,"CREB1 influences FOXA1 binding, but the passage does not establish regulation of FOXA1 expression."
+20,FOXA1 enhances AR transcriptional activity by opening up chromatin and facilitating AR-driven transcriptional programs.,[3],Idk,overstated,The passage does not establish this specific mechanism involving AR transcription.
+23,The glucocorticoid receptor (GR) signaling pathway is a critical therapeutic target in prostate cancer.,[3],Idk,overstated,The passage discusses targeting GR signaling but does not characterize it as a critical therapeutic target.
+29,Class 1B FOXA1 alterations are associated with worse survival.,[4],No,wrong_fact,"Class 1B showed a trend toward improved survival in metastatic biopsies, contrary to the claim."
+35,FOXA1 interacts with NSUN2 to promote TRIM28 expression.,[5],Idk,overstated,The passage describes FOXA1 regulation of TRIM28 through NSUN2 but does not state that FOXA1 directly interacts with NSUN2.
+36,The interaction between FOXA1 and NSUN2 is mediated by the methyltransferase activity of NSUN2.,[5],Idk,overstated,The passage does not describe a FOXA1–NSUN2 interaction or its mediation by NSUN2 methyltransferase activity.
+39,FOXA1 has been implicated in the regulation of the LSD1-FOXA1 axis.,[6],Idk,overstated,"FOXA1 is part of the LSD1–FOXA1 axis, but the passage does not describe FOXA1 regulating that axis."
+40,The methyltransferase that methylates FOXA1 and negatively regulates the LSD1-FOXA1 axis remains unknown.,[6],No,wrong_fact,The study identifies SETD7 as the primary methyltransferase that methylates FOXA1.
+44,FOXA1 interacts with proteins such as NSUN2 and SETD7 to promote or repress FOXA1 transcriptional activity.,[5];[6],Idk,wrong_fact,The cited evidence does not mention NSUN2 and reports no stable SETD7–FOXA1 interaction.

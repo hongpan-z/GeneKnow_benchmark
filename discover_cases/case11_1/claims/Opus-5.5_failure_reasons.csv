@@ -1,0 +1,8 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,NOTCH1 encodes a transmembrane receptor.,"(Ellisen et al., 1991)",Idk,evidence_absent,The passage does not identify NOTCH1 or establish that its product is a receptor.
+2,The intracellular domain of the NOTCH1 receptor is released by γ-secretase cleavage.,"(Ellisen et al., 1991)",Idk,evidence_absent,The passage does not mention γ-secretase cleavage.
+3,The intracellular domain of the NOTCH1 receptor acts as a transcriptional activator.,"(Ellisen et al., 1991)",Idk,evidence_absent,The passage does not establish transcriptional activator activity for the intracellular domain.
+4,"The link between NOTCH1 and leukemia was first established when NOTCH1, then called TAN-1, was found interrupted by a recurrent t(7;9)(q34;q34.3) translocation in T-cell lymphoblastic neoplasms.","(Ellisen et al., 1991)",Idk,overstated,The passage discusses TAN-1 translocations but does not establish its identity as NOTCH1 or that this was when the link was first made.
+5,The recurrent t(7;9)(q34;q34.3) translocation interrupting NOTCH1 produced truncated transcripts in T-cell lymphoblastic neoplasms.,"(Ellisen et al., 1991)",Idk,overstated,"The paper describes truncated TAN-1 transcripts, but does not identify TAN-1 as NOTCH1."
+10,NOTCH1 heterodimerization-domain lesions increase ligand-independent activation.,"(Weng et al., 2004)",Idk,overstated,The passage does not establish that activation from these lesions is ligand-independent.
+14,MYC is required for proliferation of Notch-dependent T-ALL lines.,"(Weng et al., 2006);(Palomero et al., 2006)",Idk,overstated,The passage does not establish that MYC is required for proliferation.

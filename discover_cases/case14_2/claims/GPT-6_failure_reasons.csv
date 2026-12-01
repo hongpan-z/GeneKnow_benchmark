@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,Krüppel-like factor 4 (KLF4) has demonstrated tumor-promoting activity in experimental models of colorectal cancer (CRC).,"(Zhao et al., 2004)",Idk,wrong_fact,"The paper identifies KLF4 as a potential tumor suppressor, not as having tumor-promoting activity."
+4,Loss of heterozygosity was detected in a subset of the 30 analyzed human CRC specimens.,"(Zhao et al., 2004)",Idk,ambiguous_or_inconclusive,The passage does not establish whether the eight tested specimens were among the 30 analyzed.
+5,KLF4 hypermethylation was detected in a subset of the 30 analyzed human CRC specimens.,"(Zhao et al., 2004)",Idk,ambiguous_or_inconclusive,The passage does not establish whether the specimens tested for hypermethylation were among the 30 analyzed.

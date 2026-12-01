@@ -1,0 +1,15 @@
+The transcription factor SOX9 is fundamentally linked to the development, identity, and functional maturation of astrocytes. During central nervous system development, SOX9 determines glial cell fate, actively driving the generation of astrocytes while simultaneously repressing neuronal differentiation traits (Stolt et al., 2003). In the adult brain, SOX9 functions as a highly enriched, astrocyte-specific nuclear marker that maintains astrocytic identity outside of neurogenic regions (Sun et al., 2017). Beyond defining cell lineage, SOX9 expression is functionally sufficient to drive the generation of mature human astrocytes that can actively support neuronal maturation (Neyrinck et al., 2021). Furthermore, SOX9 acts as a critical regulator of sensory information processing; targeted deletion of SOX9 specifically within astrocytes impairs neuronal sensory processing in the adult olfactory bulb, demonstrating its direct requirement in astrocyte-mediated neural circuit regulation (Ung et al., 2021). However, no direct evidence exists to explicitly extrapolate these localized sensory processing mechanisms to all generalized regions of the human brain. For further foundational data on these interactions, you can reference the file named "Gene-context relationship".
+
+**References**
+
+Neyrinck, K., Van Den Daele, J., Vervliet, T., et al. (2021). SOX9-induced Generation of Functional Astrocytes Supporting Neuronal Maturation in an All-human System. *Stem Cell Reviews and Reports*, *17*, 1855–1873. [https://doi.org/10.1007/s12015-021-10179-x](https://doi.org/10.1007/s12015-021-10179-x)
+Cited by: 64
+
+Stolt, C. C., Lommes, P., Sock, E., et al. (2003). The Sox9 transcription factor determines glial fate choice in the developing spinal cord. *Genes & Development*, *17*, 1677–1689. [https://doi.org/10.1101/gad.259003](https://doi.org/10.1101/gad.259003)
+Cited by: 827
+
+Sun, W., Cornwell, A., Li, J., et al. (2017). SOX9 Is an Astrocyte-Specific Nuclear Marker in the Adult Brain Outside the Neurogenic Regions. *The Journal of Neuroscience*, *37*, 4493–4507. [https://doi.org/10.1523/jneurosci.3199-16.2017](https://doi.org/10.1523/jneurosci.3199-16.2017)
+Cited by: 459
+
+Ung, K., Huang, T.-W., Lozzi, B., et al. (2021). Olfactory bulb astrocytes mediate sensory circuit processing through Sox9 in the mouse brain. *Nature Communications*, *12*. [https://doi.org/10.1038/s41467-021-25444-3](https://doi.org/10.1038/s41467-021-25444-3)
+Cited by: 55

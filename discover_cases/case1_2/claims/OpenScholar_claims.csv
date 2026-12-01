@@ -1,0 +1,25 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,SOX9 has been found to play a crucial role in astrocyte development.,[3],Does SOX9 play a crucial role in astrocyte development?,Yes,Yes,
+2,SOX9 has been found to play a crucial role in astrocyte function.,[3],Does SOX9 play a crucial role in astrocyte function?,Yes,Idk,SOX9's role in adult astrocyte function is poorly understood.
+3,SOX9 is an essential transcriptional regulator of mature astrocyte function.,[3],Is SOX9 an essential transcriptional regulator of mature astrocyte function?,Yes,Idk,The passage does not establish an essential regulatory role in mature astrocytes.
+4,"SOX9 is almost exclusively expressed by astrocytes in the adult brain, except for ependymal cells and neurogenic regions.",[3],"Is SOX9 almost exclusively expressed by astrocytes in the adult brain, apart from ependymal cells and neurogenic regions?",Yes,Yes,
+5,SOX9 plays a crucial role in maintaining astrocyte function.,[3],Does SOX9 play a crucial role in maintaining astrocyte function?,Yes,Idk,The passage does not establish that SOX9 maintains astrocyte function.
+6,SOX9 plays a crucial role in maintaining circuit activity.,[3],Does SOX9 play a crucial role in maintaining circuit activity?,Yes,Idk,The passage does not establish a role for SOX9 in maintaining circuit activity.
+7,"SOX9 is upregulated in reactive astrocytes in various settings, including a murine model of amyotrophic lateral sclerosis (ALS), middle cerebral artery occlusion, and multiple mini-strokes.",[3],"Is SOX9 upregulated in reactive astrocytes in ALS models, middle cerebral artery occlusion, and multiple mini-strokes?",Yes,Yes,
+8,SOX9 promotes the phagocytosis of amyloid beta (Aβ) plaques by astrocytes.,[2],Does SOX9 promote astrocytic phagocytosis of amyloid beta plaques?,Yes,Yes,
+9,SOX9 overexpression in astrocytes in Alzheimer's disease models clears existing Aβ plaques.,[2],Does SOX9 overexpression in astrocytes clear existing amyloid beta plaques in Alzheimer's disease models?,Yes,Yes,
+10,SOX9 overexpression in astrocytes in Alzheimer's disease models preserves cognitive function.,[2],Does SOX9 overexpression in astrocytes preserve cognitive function in Alzheimer's disease models?,Yes,Yes,
+11,SOX9 promotes the phagocytosis of Aβ plaques by astrocytes through the regulation of the phagocytic receptor MEGF10.,[7],Does SOX9 promote astrocytic phagocytosis of amyloid beta plaques by regulating MEGF10?,Yes,Idk,The passage does not discuss MEGF10 or amyloid beta plaque phagocytosis.
+12,SOX9 regulates hexokinase 1 (Hk1).,[7],Does SOX9 regulate hexokinase 1 (Hk1)?,Yes,Yes,
+13,SOX9 controls neuroinflammatory astrocyte subtypes.,[7],Does SOX9 control neuroinflammatory astrocyte subtypes?,Yes,Yes,
+14,SOX9 transcriptionally regulates Hk1.,[7],Does SOX9 transcriptionally regulate Hk1?,Yes,Yes,
+15,Hk1 catalyzes the rate-limiting first step of glycolysis.,[7],Does Hk1 catalyze the rate-limiting first step of glycolysis?,Yes,Yes,
+16,Nerve damage induces abnormal SOX9 phosphorylation.,[5],Does nerve damage induce abnormal SOX9 phosphorylation?,Yes,Idk,The passage does not discuss nerve damage or SOX9 phosphorylation.
+17,Abnormal SOX9 phosphorylation triggered by nerve damage triggers aberrant Hk1 activation for high-rate astrocytic glycolysis.,[5],Does nerve damage-triggered abnormal SOX9 phosphorylation cause aberrant Hk1 activation and high-rate astrocytic glycolysis?,Yes,Idk,"The passage does not discuss this mechanism, Hk1, or astrocytic glycolysis."
+18,Targeted modulation of the SOX9-Hk1 axis specifically dampens neuroinflammatory astrocyte subsets.,[5],Does targeted modulation of the SOX9-Hk1 axis specifically dampen neuroinflammatory astrocyte subsets?,Yes,Idk,The passage does not discuss the SOX9-Hk1 axis or neuroinflammatory astrocyte subsets.
+19,Targeted modulation of the SOX9-Hk1 axis promotes long-lasting pain relief.,[5],Does targeted modulation of the SOX9-Hk1 axis promote long-lasting pain relief?,Yes,Idk,The passage does not discuss the SOX9-Hk1 axis or pain relief.
+20,SOX9 is involved in the differentiation of embryonic neural stem cells to astrocytes.,[5],Is SOX9 involved in the differentiation of embryonic neural stem cells into astrocytes?,Yes,Yes,
+21,SOX9 is involved in the differentiation of embryonic neural stem cells to astrocytes through the activation of the ERK1/2-SOX9 signaling pathway.,[5],Does SOX9 contribute to embryonic neural stem cell differentiation into astrocytes through activation of the ERK1/2-SOX9 pathway?,Yes,Yes,
+22,NF-α1 is a new neurotrophic factor.,,Is NF-α1 a new neurotrophic factor?,Yes,,
+23,NF-α1 promotes the differentiation of embryonic stem cells to GFAP-positive astrocytes through the regulation of SOX9.,,Does NF-α1 promote embryonic stem cell differentiation into GFAP-positive astrocytes by regulating SOX9?,Yes,,
+24,SOX9 is a nuclear marker for astrocytes.,,Is SOX9 a nuclear marker for astrocytes?,Yes,,

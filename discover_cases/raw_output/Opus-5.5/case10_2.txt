@@ -1,0 +1,17 @@
+I'll check each citation against the published record before writing the synopsis.
+
+**Synopsis**
+
+Most of the direct evidence on CEBPA (C/EBPα) and neutrophils comes from mouse genetics and human myeloid cell-line studies. In mice lacking C/EBPα, neutrophil differentiation is selectively blocked, and expression of a key C/EBPα target, the granulocyte colony-stimulating factor (G-CSF) receptor, is selectively lost. These mice lack mature granulocytes but not monocytes or macrophages, both in blood and in blood-forming organs. The defect lies within the blood system itself, because fetal liver transplanted from mutant mice rebuilt lymphoid cells but not neutrophils in irradiated recipients. Turning C/EBPα on is also enough to push cells toward neutrophils: in human bipotential myeloid cells, conditional C/EBPα expression triggered neutrophil differentiation, raised G-CSF receptor and secondary granule protein genes, and blocked the monocyte program. Deleting it conditionally in adult mice showed that C/EBPα is needed for progenitors to move from the common myeloid to the granulocyte/monocyte stage, but not afterward for final granulocyte maturation. This requirement depends on context. Steady-state granulopoiesis absolutely depends on C/EBPα, yet C/EBPα-deficient progenitors still produced large numbers of granulocytes after cytokine stimulation in vivo. I found no direct evidence in these sources for a role of C/EBPα in the function of mature neutrophils (killing microbes, for example). They also don't show that the mouse findings apply to human neutrophil production in the body.
+
+**References**
+
+Hirai, H., Zhang, P., Dayaram, T., Hetherington, C. J., Mizuno, S., Imanishi, J., Akashi, K., & Tenen, D. G. (2006). C/EBPβ is required for "emergency" granulopoiesis. *Nature Immunology, 7*(7), 732–739. https://doi.org/10.1038/ni1354
+
+Radomska, H. S., Huettner, C. S., Zhang, P., Cheng, T., Scadden, D. T., & Tenen, D. G. (1998). CCAAT/enhancer binding protein α is a regulatory switch sufficient for induction of granulocytic development from bipotential myeloid progenitors. *Molecular and Cellular Biology, 18*(7), 4301–4314. https://doi.org/10.1128/MCB.18.7.4301
+
+Zhang, D.-E., Zhang, P., Wang, N.-D., Hetherington, C. J., Darlington, G. J., & Tenen, D. G. (1997). Absence of granulocyte colony-stimulating factor signaling and neutrophil development in CCAAT enhancer binding protein α–deficient mice. *Proceedings of the National Academy of Sciences of the United States of America, 94*(2), 569–574. https://doi.org/10.1073/pnas.94.2.569
+
+Zhang, P., Iwasaki-Arai, J., Iwasaki, H., Fenyus, M. L., Dayaram, T., Owens, B. M., Shigematsu, H., Levantini, E., Huettner, C. S., Lekstrom-Himes, J. A., Akashi, K., & Tenen, D. G. (2004). Enhancement of hematopoietic stem cell repopulating capacity and self-renewal in the absence of the transcription factor C/EBPα. *Immunity, 21*(6), 853–863. https://doi.org/10.1016/j.immuni.2004.11.006
+
+I checked the titles, journals, volumes, pages and DOIs against indexed records. I did not check the full author list of Zhang et al. (2004) against the paper itself, so confirm it before you submit.

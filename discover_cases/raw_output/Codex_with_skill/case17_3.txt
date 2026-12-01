@@ -1,0 +1,12 @@
+# APOE4 in Alzheimer’s disease
+
+## Synopsis
+
+The APOE ε4 allele (APOE4) is a major inherited risk factor for late-onset Alzheimer’s disease; its gene product normally helps transport cholesterol and other lipids in the brain, supporting membrane homeostasis and synaptic integrity. [1] Evidence supports a functional contribution to disease pathology through altered amyloid handling and enhanced tau pathology, although the molecular mechanisms remain incompletely resolved. [2, 1] In human induced pluripotent stem cell-derived cerebral organoids, APOE4 increased phosphorylated tau and interacted with Alzheimer disease status to worsen apoptosis and stress granule formation; converting APOE4 to APOE3 reversed much of the phenotype, providing model-based evidence that APOE4 contributes to pathology rather than merely marking risk. [1] These findings do not establish the entire mechanism in living people: the organoid study did not detect insoluble amyloid or plaques at 12 weeks, and human translation remains a key limitation. [1] The search located relevant candidates but the full-text fetcher repeatedly failed with PMC 403 and Europe PMC 500 errors; only three distinct full-text papers were successfully inspected, below the five-paper target. Two reviewed papers were narrative reviews and one was a human iPSC-derived organoid study; organoid results are not equivalent to clinical causal proof. Search was limited to one PubMed query and 25 ranked results.
+
+## References
+
+[1] Zhao J, Fu Y, Yamazaki Y, Ren Y, Davis MD, Liu CC, Lu W, Wang X, Chen K, Cherukuri Y, Jia L, Martens YA, Job L, Shue F, Nguyen TT, Younkin SG, Graff-Radford NR, Wszolek ZK, Brafman DA, Asmann YW, Ertekin-Taner N, Kanekiyo T, Bu G (2020). [APOE4 exacerbates synapse loss and neurodegeneration in Alzheimer's disease patient iPSC-derived cerebral organoids.](https://pubmed.ncbi.nlm.nih.gov/33139712/). Nature communications. https://doi.org/10.1038/s41467-020-19264-0
+
+[2] Sun YY, Wang Z, Huang HC (2023). [Roles of ApoE4 on the Pathogenesis in Alzheimer's Disease and the Potential Therapeutic Approaches.](https://pubmed.ncbi.nlm.nih.gov/37227619/). Cellular and molecular neurobiology. https://doi.org/10.1007/s10571-023-01365-1
+

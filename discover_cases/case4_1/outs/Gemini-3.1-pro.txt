@@ -1,0 +1,10 @@
+## Synopsis
+
+The transcription factor FOXP3 serves as the critical master regulatory gene that specifies the lineage and programs the development of CD4+CD25+ regulatory T (Treg) cells (Hori et al., 2003). Experimental evidence demonstrates that the ectopic expression of FOXP3 is sufficient to convert naïve peripheral CD4+CD25− T cells into a regulatory phenotype, directly equipping them with the capacity to suppress the proliferation of other T cells (Fontenot et al., 2003). Beyond initial lineage commitment, continuous FOXP3 expression is strictly required in mature Treg cells to maintain their suppressive functionality and distinct transcriptional identity (Li & Zheng, 2015). If FOXP3 expression is lost, these cells forfeit their suppressive capacity, underscoring that FOXP3-dependent Treg function is vital for preserving overall immune homeostasis and preventing severe autoimmunity (Rudensky, 2011). While broader molecular interaction networks can be explored in resources like the Gene-context relationship file, these foundational peer-reviewed studies explicitly establish FOXP3 as both the developmental initiator and the indispensable functional safeguard of the Treg cell lineage.
+
+## References
+
+- Fontenot, J. D., Gavin, M. A., & Rudensky, A. Y. (2003). Foxp3 programs the development and function of CD4+CD25+ regulatory T cells. *Nature Immunology*, *4*, 330–336. [https://doi.org/10.1038/ni904](https://doi.org/10.1038/ni904)
+- Hori, S., Nomura, T., & Sakaguchi, S. (2003). Control of Regulatory T Cell Development by the Transcription Factor Foxp3. *Science*, *299*, 1057–1061. [https://doi.org/10.1126/science.1079490](https://doi.org/10.1126/science.1079490)
+- Li, X., & Zheng, Y. (2015). Regulatory T cell identity: formation and maintenance. *Trends in Immunology*, *36*, 344–353. [https://doi.org/10.1016/j.it.2015.04.006](https://doi.org/10.1016/j.it.2015.04.006)
+- Rudensky, A. Y. (2011). Regulatory T cells and Foxp3. *Immunological Reviews*, *241*, 260–268. [https://doi.org/10.1111/j.1600-065x.2011.01018.x](https://doi.org/10.1111/j.1600-065x.2011.01018.x)

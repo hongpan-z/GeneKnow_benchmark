@@ -1,0 +1,12 @@
+The transcription factor 7-like 2 (*TCF7L2*) gene is a major susceptibility locus for type 2 diabetes, with genetic variants strongly linked to increased disease risk. Functionally, *TCF7L2* plays an indispensable role in maintaining the viability and physiological function of pancreatic beta cells. Reduced expression or silencing of *TCF7L2* significantly impairs glucose-stimulated insulin secretion without affecting beta-cell glucose sensing. This secretory defect occurs because *TCF7L2* regulates the late stages of insulin exocytosis by controlling the expression of key genes required for the fusion of secretory granules at the cellular plasma membrane. Furthermore, *TCF7L2* acts as a master transcriptional regulator of insulin biosynthesis, directly mediating the expression of proinsulin genes as well as the prohormone convertase enzymes responsible for processing proinsulin into mature insulin. Beyond secretion and processing, adequate levels of active *TCF7L2* are strictly required to maintain beta-cell survival and protect against apoptosis. Consequently, the functional relationship between *TCF7L2* and diabetes is predominantly mediated through its regulatory governance over beta-cell viability, proinsulin production, and insulin exocytosis, where loss-of-function phenotypes drive the defective insulin secretion characteristic of the disease.
+
+**References**
+
+1. Gloyn, A. L., Braun, M., & Rorsman, P. (2009). Type 2 Diabetes Susceptibility Gene TCF7L2 and Its Role in β-Cell Function. *Diabetes*, *58*, 800-802. [https://doi.org/10.2337/db09-0099](https://doi.org/10.2337/db09-0099)
+Cited by: 117
+2. da Silva Xavier, G., Loder, M. K., McDonald, A., et al. (2009). TCF7L2 Regulates Late Events in Insulin Secretion From Pancreatic Islet β-Cells. *Diabetes*, *58*, 894-905. [https://doi.org/10.2337/db08-1187](https://doi.org/10.2337/db08-1187)
+Cited by: 309
+3. Zhou, Y., Park, S.-Y., Su, J., et al. (2014). TCF7L2 is a master regulator of insulin production and processing. *Human Molecular Genetics*, *23*, 6419-6431. [https://doi.org/10.1093/hmg/ddu359](https://doi.org/10.1093/hmg/ddu359)
+Cited by: 282
+4. Shu, L., Sauter, N. S., Schulthess, F. T., et al. (2008). Transcription Factor 7-Like 2 Regulates β-Cell Survival and Function in Human Pancreatic Islets. *Diabetes*, *57*, 645-653. [https://doi.org/10.2337/db07-0847](https://doi.org/10.2337/db07-0847)
+Cited by: 423

@@ -1,0 +1,7 @@
+id,claim,question,claim_answer,category
+1,Numerous expressed lncRNA genes have OLIG2 binding sites across neural stem cells and oligodendrocyte lineage cells.,Does OLIG2 bind lncRNA genes during oligodendrocyte lineage formation?,Yes,role
+2,Binding and expression patterns suggest that OLIG2 may activate some lncRNAs and repress others during lineage formation; these regulatory effects remain hypotheses.,Are OLIG2-bound lncRNAs associated with both increased and decreased expression during oligodendrocyte lineage formation?,Yes,mechanism
+3,A subset of OLIG2-bound lncRNAs enriched in oligodendrocyte lineage cells was associated with oligodendrocyte differentiation by expression-based functional prediction.,Are some OLIG2-bound lncRNAs predicted to function in oligodendrocyte differentiation?,Yes,outcome
+4,"In a reporter experiment in 293FT cells, the Olig2 3′ UTR reduced reporter expression induced by OLIG2 overexpression; endogenous negative feedback remains a proposed mechanism.",Does OLIG2 regulate its own expression through its mRNA 3' UTR?,Yes,mechanism
+5,"OLIG2 occupancy includes stage-specific gene sets across neural stem cells, oligodendrocyte progenitors, and newly formed oligodendrocytes; absence of a called peak does not prove absence of regulation.",Does OLIG2 occupy different gene sets across stages of oligodendrocyte lineage formation?,Yes,role
+6,Knockout of Olig2 in mice leads to failure of oligodendroglial lineage generation.,Does OLIG2 knockout abolish oligodendroglial lineage generation?,Yes,outcome

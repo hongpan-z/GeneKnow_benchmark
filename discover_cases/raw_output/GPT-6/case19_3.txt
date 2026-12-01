@@ -1,0 +1,13 @@
+FOXR2 (forkhead box R2) contributes to neuroblastoma cell growth and survival through stabilization of the MYCN oncoprotein. Analysis of 1,030 primary neuroblastomas across three independent datasets revealed that approximately 9% of tumors expressed FOXR2 despite low MYCN mRNA levels (Schmitt-Hoffner et al., 2021). FOXR2-expressing tumors exhibited transcriptional profiles and MYCN target-gene activity resembling those of MYCN-amplified neuroblastomas (Schmitt-Hoffner et al., 2021). Experimental depletion of FOXR2 in the neuroblastoma cell lines SK-N-AS and SK-N-FI induced cell-cycle arrest, inhibited proliferation, increased cell death, and decreased MYCN protein abundance (Schmitt-Hoffner et al., 2021). Immunoprecipitation and protein degradation experiments demonstrated that FOXR2 interacts with MYCN and increases its protein stability (Schmitt-Hoffner et al., 2021). Furthermore, five of seven examined FOXR2-expressing primary tumors exhibited elevated MYCN protein levels despite minimal MYCN mRNA expression (Schmitt-Hoffner et al., 2021). Clinically, FOXR2 expression was identified as an independent adverse prognostic factor, with 10-year overall survival rates ranging from 53% to 59% across the investigated cohorts (Schmitt-Hoffner et al., 2021). These findings establish FOXR2-mediated MYCN protein stabilization as an alternative mechanism to MYCN gene amplification in sympathetic nervous system neuroblastoma (Schmitt-Hoffner et al., 2021).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)+1
+
+
+
+### **Reference**
+
+Schmitt-Hoffner, F., van Rijn, S., Toprak, U. H., Mauermann, M., Rosemann, F., Heit-Mondrzyk, A., Hübner, J.-M., Camgöz, A., Hartlieb, S., Pfister, S. M., Henrich, K.-O., Westermann, F., & Kool, M. (2021). FOXR2 stabilizes MYCN protein and identifies non–MYCN-amplified neuroblastoma patients with unfavorable outcome. *Journal of Clinical Oncology, 39*(29), 3217–3228. [https://doi.org/10.1200/JCO.20.02540](https://doi.org/10.1200/JCO.20.02540?utm_source=chatgpt.com)
+
+**Scope:** This synopsis concerns peripheral neuroblastoma of the sympathetic nervous system, rather than the distinct FOXR2-activated central nervous system neuroblastoma entity.

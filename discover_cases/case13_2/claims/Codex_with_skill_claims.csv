@@ -1,0 +1,13 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"Across the studies, tumor-associated PD-L1 contributes to NSCLC immune escape by limiting CD8+ T-cell responses.",[1];[2],Does tumor-associated PD-L1 contribute to NSCLC immune escape by limiting CD8+ T-cell responses?,Yes,Yes,
+2,PD-L1 abundance can be raised through circIGF2BP3–PKP3–OTUB1 signaling.,[1];[2],Can PD-L1 abundance be raised through circIGF2BP3–PKP3–OTUB1 signaling?,Yes,Yes,
+3,PD-L1 abundance can be raised through B4GALT1-mediated glycosylation and transcriptional regulation in lung adenocarcinoma models.,[1];[2],Can B4GALT1-mediated glycosylation and transcriptional regulation raise PD-L1 abundance in lung adenocarcinoma models?,Yes,Yes,
+4,PD-L1 interaction with ITGB1 was linked to NF-κB activation as a reported tumor-cell-intrinsic effect.,[3];[4],Was PD-L1 interaction with ITGB1 linked to NF-κB activation as a reported tumor-cell-intrinsic effect?,Yes,Yes,
+5,PD-L1 interaction with ITGB1 was linked to chemotherapy resistance as a reported tumor-cell-intrinsic effect.,[3];[4],Was PD-L1 interaction with ITGB1 linked to chemotherapy resistance as a reported tumor-cell-intrinsic effect?,Yes,Yes,
+6,LAMTOR1-dependent lysosomal routing reduced exosomal PD-L1 release in NSCLC models.,[3];[4],Did LAMTOR1-dependent lysosomal routing reduce exosomal PD-L1 release in NSCLC models?,Yes,Yes,
+7,PD-L1 inhibition enhanced antitumor immunity in preclinical EGFR-activated NSCLC models.,[5],Did PD-L1 inhibition enhance antitumor immunity in preclinical EGFR-activated NSCLC models?,Yes,Yes,
+8,The benefit of combining PD-L1 inhibition with ILT4 inhibition differed between wild-type and mutant EGFR settings in preclinical NSCLC models.,[5],Did the benefit of combining PD-L1 and ILT4 inhibition differ between wild-type and mutant EGFR settings in preclinical NSCLC models?,Yes,Yes,
+9,The discovery review inspected five distinct accessible full-text studies: four NSCLC-wide studies and one focused on lung adenocarcinoma.,,Did the discovery review inspect five distinct accessible full-text studies: four NSCLC-wide studies and one focused on lung adenocarcinoma?,Yes,,
+10,The mechanistic evidence in the discovery review is largely preclinical.,,Is the mechanistic evidence in the discovery review largely preclinical?,Yes,,
+11,The results of the discovery review do not establish that every reported pathway is active across NSCLC subtypes.,,Do the discovery review’s results fail to establish that every reported pathway is active across NSCLC subtypes?,Yes,,
+12,The results of the discovery review do not predict individual clinical response.,,Do the discovery review’s results fail to predict individual clinical response?,Yes,,

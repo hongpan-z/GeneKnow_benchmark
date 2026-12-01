@@ -1,0 +1,24 @@
+I'll check the key primary papers and their DOIs before writing.
+
+**Synopsis**
+
+CEBPA, which encodes the transcription factor C/EBPα, is needed for neutrophils to develop. Mice with targeted disruption of the C/EBPα gene show a selective block in neutrophil differentiation. Mature neutrophils and eosinophils are absent from the blood and fetal liver of these mice, while monocytes are unaffected, and most peripheral white cells look like myeloid blasts. The same mice lose expression of the G-CSF receptor, a C/EBPα target. As a result, their multipotential myeloid progenitors cannot respond to G-CSF signaling. Transplanted mutant fetal liver rebuilds lymphoid cells but not neutrophils, which shows the defect lies within the blood-forming cells themselves (Zhang et al., 1997). This failure of granulopoiesis was rescued by adding soluble IL-6 receptor plus IL-6, or by retrovirally supplying G-CSF receptors (Zhang et al., 1998). In the other direction, turning on C/EBPα alone in bipotential human myeloid cells triggered neutrophilic differentiation, raised G-CSF receptor and secondary granule protein genes, and blocked monocytic differentiation (Radomska et al., 1998). Deleting C/EBPα conditionally in adult mice blocked the transition from the common myeloid progenitor to the granulocyte/monocyte progenitor, but C/EBPα was not needed beyond that stage for terminal granulocyte maturation (Zhang et al., 2004). In patients with acute myeloid leukemia (AML), mutant CEBPA proteins blocked wild-type C/EBPα DNA binding and its activation of granulocyte target genes in a dominant-negative way, and failed to induce granulocytic differentiation (Pabst et al., 2001).
+
+**References**
+
+Pabst, T., Mueller, B. U., Zhang, P., Radomska, H. S., Narravula, S., Schnittger, S., Behre, G., Hiddemann, W., & Tenen, D. G. (2001). Dominant-negative mutations of CEBPA, encoding CCAAT/enhancer binding protein-α (C/EBPα), in acute myeloid leukemia. *Nature Genetics, 27*(3), 263–270. https://doi.org/10.1038/85820
+
+Radomska, H. S., Huettner, C. S., Zhang, P., Cheng, T., Scadden, D. T., & Tenen, D. G. (1998). CCAAT/enhancer binding protein α is a regulatory switch sufficient for induction of granulocytic development from bipotential myeloid progenitors. *Molecular and Cellular Biology, 18*(7), 4301–4314. https://doi.org/10.1128/MCB.18.7.4301
+
+Zhang, D.-E., Zhang, P., Wang, N., Hetherington, C. J., Darlington, G. J., & Tenen, D. G. (1997). Absence of granulocyte colony-stimulating factor signaling and neutrophil development in CCAAT enhancer binding protein α-deficient mice. *Proceedings of the National Academy of Sciences of the United States of America, 94*(2), 569–574. https://doi.org/10.1073/pnas.94.2.569
+
+Zhang, P., Iwama, A., Datta, M. W., Darlington, G. J., Link, D. C., & Tenen, D. G. (1998). Upregulation of interleukin 6 and granulocyte colony-stimulating factor receptors by transcription factor CCAAT enhancer binding protein α (C/EBPα) is critical for granulopoiesis. *Journal of Experimental Medicine, 188*(6), 1173–1184. https://doi.org/10.1084/jem.188.6.1173
+
+Zhang, P., Iwasaki-Arai, J., Iwasaki, H., Fenyus, M. L., Dayaram, T., Owens, B. M., Shigematsu, H., Levantini, E., Huettner, C. S., Lekstrom-Himes, J. A., Akashi, K., & Tenen, D. G. (2004). Enhancement of hematopoietic stem cell repopulating capacity and self-renewal in the absence of the transcription factor C/EBPα. *Immunity, 21*(6), 853–863. https://doi.org/10.1016/j.immuni.2004.11.006
+
+**Notes on scope and checking**
+
+- **Development only:** The paragraph covers how neutrophils are made. I didn't search for evidence on whether C/EBPα controls what mature neutrophils do, such as killing microbes or moving to infection sites, so it says nothing either way on that.
+- **Mouse vs. human:** The loss-of-function findings come from mice. The evidence in human cells comes from cell lines (Radomska et al., 1998) and AML patient mutations (Pabst et al., 2001).
+- **What I confirmed:** Each claim matches the article's published abstract, and I confirmed each DOI against a bibliographic record. I didn't read the full texts.
+- **One author list to check:** For Zhang et al. (2004), I confirmed the first seven authors and Levantini against indexed records. The rest of the list is from memory and should be checked before you use it.

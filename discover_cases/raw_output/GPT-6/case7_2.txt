@@ -1,0 +1,47 @@
+### **Synopsis**
+
+NKX2-1 (NK2 homeobox 1), also known as thyroid transcription factor 1 (TTF-1), regulates alveolar type II (AT2) cell differentiation, identity, and gene expression in the mouse lung. Conditional deletion of *Nkx2-1* in developing AT2 cells reduced the expression of 23 of 24 examined AT2-associated genes, including *Sftpc*, *Lamp3*, *Slc34a2*, and *Abca3*, while inducing gastrointestinal-associated genes and increased cellular proliferation (Little et al., 2019).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed Central (PMC)
+
+&#x20;Chromatin immunoprecipitation sequencing demonstrated that NKX2-1 occupies AT2-specific regulatory regions, and its deletion in mature AT2 cells reduced chromatin accessibility at these regions, including the *Sftpb* promoter (Little et al., 2021).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PMC
+
+&#x20;During AT2 differentiation, NKX2-1 establishes cell-specific chromatin binding through both acquisition of new binding sites and retention of previously occupied sites (Little et al., 2021).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pmc.ncbi.nlm.nih.gov\&sz=32)
+
+PMC
+
+&#x20;Furthermore, CEBPA recruits NKX2-1 to AT2-specific regulatory regions, promoting and maintaining AT2-associated transcriptional programs in neonatal and adult mice (Hassan & Chen, 2024).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;In Wnt-responsive alveolar epithelial progenitors, a subset of AT2 cells, *Nkx2-1* deletion induced a proliferative, stressed KRT8-positive transitional state in organoid cultures, while progenitor-specific deletion in adult mice caused loss of progenitor identity and uncontrolled cellular proliferation (Toth et al., 2023).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nature.com\&sz=32)
+
+Nature
+
+&#x20;These experiments establish functional requirements for NKX2-1 in AT2 differentiation, cell-specific chromatin accessibility, and maintenance of alveolar epithelial progenitor identity in murine experimental models.
+
+
+
+### **References (APA 7th edition)**
+
+Hassan, D., & Chen, J. (2024). CEBPA restricts alveolar type 2 cell plasticity during development and injury-repair. *Nature Communications, 15*, Article 4148. [https://doi.org/10.1038/s41467-024-48632-3](https://doi.org/10.1038/s41467-024-48632-3?utm_source=chatgpt.com)
+
+Little, D. R., Gerner-Mauro, K. N., Flodby, P., Crandall, E. D., Borok, Z., Akiyama, H., Kimura, S., Ostrin, E. J., & Chen, J. (2019). Transcriptional control of lung alveolar type 1 cell development and maintenance by NK homeobox 2-1. *Proceedings of the National Academy of Sciences, 116*(41), 20545–20555. [https://doi.org/10.1073/pnas.1906663116](https://doi.org/10.1073/pnas.1906663116?utm_source=chatgpt.com)
+
+Little, D. R., Lynch, A. M., Yan, Y., Akiyama, H., Kimura, S., & Chen, J. (2021). Differential chromatin binding of the lung lineage transcription factor NKX2-1 resolves opposing murine alveolar cell fates in vivo. *Nature Communications, 12*, Article 2509. [https://doi.org/10.1038/s41467-021-22817-6](https://doi.org/10.1038/s41467-021-22817-6?utm_source=chatgpt.com)
+
+Toth, A., Kannan, P., Snowball, J., Kofron, M., Wayman, J. A., Bridges, J. P., Miraldi, E. R., Swarr, D., & Zacharias, W. J. (2023). Alveolar epithelial progenitor cells require Nkx2-1 to maintain progenitor-specific epigenomic state during lung homeostasis and regeneration. *Nature Communications, 14*, Article 8452. [https://doi.org/10.1038/s41467-023-44184-0](https://doi.org/10.1038/s41467-023-44184-0?utm_source=chatgpt.com)
+
+**Evidence limitation:** The synopsis is restricted to experimentally demonstrated findings in mouse models and murine organoids. Equivalent functions in human AT2 cells are not asserted.

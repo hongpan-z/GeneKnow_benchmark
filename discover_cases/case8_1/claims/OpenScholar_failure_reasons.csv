@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,"RUNX2 is required for the expression of major bone matrix protein genes, including Col1a1, Spp1, Ibsp, Bglap2, and Fn1, in vitro.",[0],Idk,overstated,"The paper reports that RUNX2 induces these genes in vitro, but does not establish that RUNX2 is required for their expression."
+10,Vegfa expression in bone collar osteoblasts is sufficient for vascular invasion into the cartilage.,[2],Idk,evidence_absent,The cited passage does not discuss Vegfa or vascular invasion into cartilage.
+11,The transdifferentiation of chondrocytes into osteoblasts is necessary for trabecular bone formation in embryonic and neonatal stages.,[2],Idk,evidence_absent,The cited passage does not discuss chondrocyte-to-osteoblast transdifferentiation or trabecular bone formation.
+13,RUNX2 regulation of the BMP4 pathway by inhibiting CHRDL1 transcription suggests that RUNX2 plays a crucial role in osteogenic differentiation.,[3],Idk,evidence_absent,The cited passage does not discuss BMP4 or CHRDL1.
+14,RUNX2 regulation of the BMP4 pathway by inhibiting CHRDL1 transcription suggests that the BMP4 pathway is essential for osteoblast differentiation.,[3],Idk,evidence_absent,The cited passage does not discuss BMP4 signaling or CHRDL1.
+20,RUNX2 plays a crucial role in regulating osteoblast survival.,[2];[4];[6],Idk,evidence_absent,"The cited passage discusses osteoblast differentiation, not survival."

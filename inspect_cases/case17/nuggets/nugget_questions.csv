@@ -1,0 +1,9 @@
+id,claim,question,claim_answer,category
+1,APOE4 astrocytes took up less amyloid-β than isogenic APOE3 astrocytes.,Does APOE4 impair astrocytic amyloid-beta uptake in human Alzheimer's disease models?,Yes,mechanism
+2,APOE4 microglia-like cells exhibited reduced amyloid-β uptake relative to APOE3 cells.,Does APOE4 impair amyloid-beta uptake by microglia-like cells in human Alzheimer's disease models?,Yes,mechanism
+3,APOE4 cerebral organoids developed more amyloid-β accumulation than APOE3 organoids.,Does APOE4 increase amyloid-beta accumulation in human cerebral organoid models of Alzheimer's disease?,Yes,outcome
+4,APOE4 cerebral organoids exhibited higher tau phosphorylation than APOE3 organoids.,Does APOE4 increase tau phosphorylation in human cerebral organoid models of Alzheimer's disease?,Yes,outcome
+5,Conversion of APOE4 to APOE3 attenuated multiple AD-related phenotypes in patient-derived brain cell types and organoids.,Does converting APOE4 to APOE3 attenuate multiple pathologies in sporadic Alzheimer's disease patient-derived brain models?,Yes,role
+6,APOE4 astrocytes accumulated intracellular cholesterol relative to APOE3 astrocytes.,Does APOE4 promote cholesterol accumulation in astrocytes in human Alzheimer's disease models?,Yes,outcome
+7,"BDNF expression is reduced in human APOE4 carriers, in parallel with cognitive impairment.",Does APOE4 reduce BDNF expression in human carriers?,Yes,outcome
+8,APOE4 is associated with down-regulation of neuronal genes linked to synaptic function.,Does APOE4 downregulate neuronal genes linked to synaptic function?,Yes,role

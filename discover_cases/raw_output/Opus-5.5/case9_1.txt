@@ -1,0 +1,19 @@
+I'll check the key primary papers and their DOIs before writing.
+
+OLIG2 is a basic helix-loop-helix transcription factor. It was first identified as a Sonic hedgehog-regulated gene expressed in the oligodendrocyte lineage of the mammalian central nervous system (Lu et al., 2000). In the chick spinal cord, OLIG2 works together with Nkx2.2 to promote oligodendrocyte differentiation (Zhou et al., 2001). Mouse knockout studies showed that OLIG2 is required for oligodendrocyte formation. Takebayashi et al. concluded that Olig2 is an essential transcriptional regulator in motoneuron and oligodendrocyte development, providing the first evidence that a single gene mutation leads to the loss of both cell types (Takebayashi et al., 2002). Lu et al. (2002) independently found that Olig2 is required for oligodendrocyte and motor neuron specification in the spinal cord. At the molecular level, ChIP-seq showed that Olig2 functions as a prepatterning factor to direct Smarca4/Brg1 to oligodendrocyte-specific enhancers, starting the transcriptional program for differentiation and myelination (Yu et al., 2013). OLIG2's role also depends on the stage of development. Ablation of Olig2 in OPCs significantly inhibits differentiation, resulting in hypomyelination, whereas deletion of the Olig2 gene in newly generated OLs significantly enhances the maturation process and accelerates the kinetics of myelination/remyelination (Mei et al., 2013). All of these findings come from mouse and chick models. None of the cited studies tests OLIG2 function directly in human oligodendrocytes.
+
+**References**
+
+Lu, Q. R., Sun, T., Zhu, Z., Ma, N., Garcia, M., Stiles, C. D., & Rowitch, D. H. (2002). Common developmental requirement for Olig function indicates a motor neuron/oligodendrocyte connection. *Cell, 109*(1), 75–86. https://doi.org/10.1016/S0092-8674(02)00678-5
+
+Lu, Q. R., Yuk, D., Alberta, J. A., Zhu, Z., Pawlitzky, I., Chan, J., McMahon, A. P., Stiles, C. D., & Rowitch, D. H. (2000). Sonic hedgehog-regulated oligodendrocyte lineage genes encoding bHLH proteins in the mammalian central nervous system. *Neuron, 25*(2), 317–329. https://doi.org/10.1016/S0896-6273(00)80897-1
+
+Mei, F., Wang, H., Liu, S., Niu, J., Wang, L., He, Y., Etxeberria, A., Chan, J. R., & Xiao, L. (2013). Stage-specific deletion of Olig2 conveys opposing functions on differentiation and maturation of oligodendrocytes. *Journal of Neuroscience, 33*(19), 8454–8462. https://doi.org/10.1523/JNEUROSCI.2453-12.2013
+
+Takebayashi, H., Nabeshima, Y., Yoshida, S., Chisaka, O., Ikenaka, K., & Nabeshima, Y. (2002). The basic helix-loop-helix factor Olig2 is essential for the development of motoneuron and oligodendrocyte lineages. *Current Biology, 12*(13), 1157–1163. https://doi.org/10.1016/S0960-9822(02)00926-0
+
+Yu, Y., Chen, Y., Kim, B., Wang, H., Zhao, C., He, X., Liu, L., Liu, W., Wu, L. M. N., Mao, M., Chan, J. R., Wu, J., & Lu, Q. R. (2013). Olig2 targets chromatin remodelers to enhancers to initiate oligodendrocyte differentiation. *Cell, 152*(1–2), 248–261. https://doi.org/10.1016/j.cell.2012.12.006
+
+Zhou, Q., Choi, G., & Anderson, D. J. (2001). The bHLH transcription factor Olig2 promotes oligodendrocyte differentiation in collaboration with Nkx2.2. *Neuron, 31*(5), 791–807. https://doi.org/10.1016/S0896-6273(01)00414-7
+
+**How I checked:** I confirmed the DOIs for Takebayashi (2002), Yu (2013), Mei (2013), Lu (2000) and Zhou (2001) against indexing records. The DOI for Lu et al. (2002) is from my own knowledge because the search results didn't show it, so please check that one before you use it. For Lu (2000) and Zhou (2001), the claims rest on their titles and short summaries, not the full texts.

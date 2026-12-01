@@ -1,0 +1,8 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+7,The HDAC inhibitor entinostat sensitizes a subset of rhabdomyosarcomas to chemotherapy by specifically blocking HDAC3 activity.,[5],Idk,evidence_absent,The passage does not discuss entinostat or HDAC3 activity.
+8,Entinostat's blockade of HDAC3 activity prevents epigenetic suppression of a microRNA that inhibits PAX3-FOXO1 translation.,[5],Idk,evidence_absent,"The passage does not discuss entinostat, HDAC3, or microRNA suppression."
+9,A microRNA inhibits PAX3-FOXO1 translation.,[5],Idk,evidence_absent,The passage does not discuss microRNA inhibition of PAX3-FOXO1 translation.
+10,HDAC3 inhibition decreases PAX3-FOXO1 protein abundance.,[5],Idk,evidence_absent,The passage does not discuss HDAC3 inhibition.
+11,The decrease in PAX3-FOXO1 protein abundance caused by HDAC3 inhibition leads to chemotherapy sensitization in alveolar rhabdomyosarcoma (ARMS) cells in culture and in vivo.,[5],Idk,evidence_absent,The passage does not discuss HDAC3 inhibition or chemotherapy sensitization.
+19,The PAX3-FOXO1 fusion oncogene is associated with treatment resistance.,[5],Idk,overstated,"The passage links PAX3-FOXO1 to worse outcomes, but does not specifically establish treatment resistance."
+20,The PAX3-FOXO1 fusion oncogene is associated with a 40 to 45% decrease in overall survival.,[5],Idk,overstated,The passage discusses the association but does not quantify a 40–45% decrease in overall survival.

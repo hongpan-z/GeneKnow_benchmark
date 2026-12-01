@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+9,"The swap of transactivation domains, rather than altered DNA affinity, underlies the gain of function of PAX3-FOXO1.","(Fredericks et al., 1995)",Idk,ambiguous_or_inconclusive,The paper suggests an activation-domain role but does not establish that it causes the gain of function.
+16,Pax3:Fkhr is insufficient alone to produce alveolar rhabdomyosarcoma in mice.,"(Keller et al., 2004)",Idk,ambiguous_or_inconclusive,"Additional genetic events may be required, but the paper does not establish their necessity."

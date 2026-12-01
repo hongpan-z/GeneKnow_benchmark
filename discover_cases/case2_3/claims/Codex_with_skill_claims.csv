@@ -1,0 +1,10 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PU.1 is encoded by SPI1.,[1];[2],Is PU.1 encoded by SPI1?,Yes,Yes,
+2,PU.1 is a key developmental regulator in macrophage biology.,[1];[2],Is PU.1 a key developmental regulator in macrophage biology?,Yes,Yes,
+3,"In zebrafish, the study links PU.1 regulation to monocyte/macrophage population development.",[1];[2],"In zebrafish, does the study link PU.1 regulation to monocyte/macrophage population development?",Yes,Yes,
+4,"In mice, PU.1 is required for development of a defined Lyve1-positive perivascular macrophage population in the brain.",[1];[2],"In mice, is PU.1 required for development of a defined Lyve1-positive perivascular macrophage population in the brain?",Yes,Yes,
+5,The relationship between PU.1 and macrophage biology is context- and cell-type-dependent.,[3],Is the relationship between PU.1 and macrophage biology context- and cell-type-dependent?,Yes,Idk,The passage does not discuss PU.1's context- or cell-type-dependent roles.
+6,"In lung adenocarcinoma co-culture models, M2-like macrophage-derived signals induced SPI1 in tumor cells.",[3],"In lung adenocarcinoma co-culture models, did M2-like macrophage-derived signals induce SPI1 in tumor cells?",Yes,Yes,
+7,"In lung adenocarcinoma co-culture models, SPI1 contributed to ITGβ8 transcription in tumor cells.",[3],"In lung adenocarcinoma co-culture models, did SPI1 contribute to ITGα8 transcription in tumor cells?",Yes,Idk,"The passage discusses ITGβ8, not ITGα8."
+8,"The findings span zebrafish, mouse, and tumor-cell models.",,"Do the findings span zebrafish, mouse, and tumor-cell models?",Yes,,
+9,The findings do not imply one uniform PU.1 function across all macrophage populations.,,Do the findings avoid implying one uniform PU.1 function across all macrophage populations?,Yes,,

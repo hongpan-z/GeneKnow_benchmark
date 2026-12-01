@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,The transcription factor TCF7L2 influences the risk of type 2 diabetes through distinct tissue-specific mechanisms.,"(Lyssenko et al., 2007)",Idk,overstated,The passage discusses multiple mechanisms but does not establish distinct tissue-specific mechanisms.
+2,The transcription factor TCF7L2 influences the pathophysiology of type 2 diabetes through distinct tissue-specific mechanisms.,"(Lyssenko et al., 2007)",Idk,overstated,The passage does not establish distinct tissue-specific mechanisms of type 2 diabetes pathophysiology.
+8,"Defective suppression of glucagon secretion by glucose, an abnormality in alpha-cell function, is strongly associated with the rs7903146 variant.","(Zeini et al., 2024)",Idk,overstated,The passage reports an association but does not establish its strength.

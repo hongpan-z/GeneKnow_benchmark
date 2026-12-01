@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+8,"PD-L1 expression is correlated with known alterations in NSCLC oncogenic drivers, such as EGFR, KRAS, and ALK mutations.",[1],No,wrong_fact,The paper reports no statistical association between PD-L1 positivity and the examined driver alterations.
+14,PD-L1 expression was associated with poor prognosis in NSCLC.,[6],Idk,evidence_absent,The passage does not address whether PD-L1 expression predicts poor prognosis.
+16,PD-L1 is a well-known immunosuppressive molecule.,[2],Idk,evidence_absent,The passage does not describe PD-L1 as a well-known immunosuppressive molecule.
+31,"MUC1-C-induced activation of NF-κB→︀ZEB1 signaling represses the TLR9, IFNG, MCP-1, and GM-CSF genes, resulting in a decrease in overall survival.",[2],Idk,overstated,The passage associates the signature with decreased survival but does not establish that it causes the decrease.
+34,Patients with exosomal PD-L1 ≥ 166 pg/mL tended to have a worse overall survival rate than patients with exosomal PD-L1 <166 pg/mL.,[3],Idk,wrong_fact,"The passage reports recurrence-free survival for these groups, not overall survival."
+36,Exosomal PD-L1 levels were associated with progression-free survival of patients receiving anti-PD-1 treatment.,[3],Idk,evidence_absent,The passage does not report progression-free survival by exosomal PD-L1 level.

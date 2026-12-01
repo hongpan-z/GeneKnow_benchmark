@@ -1,0 +1,51 @@
+### **Synopsis**
+
+FOXA1 (forkhead box A1) regulates androgen receptor (AR)-mediated transcription, cellular proliferation, and metastatic behavior in experimental models of prostate cancer. In LNCaP prostate cancer cells, FOXA1 depletion redistributes AR-binding sites across chromatin and alters androgen-responsive gene expression, demonstrating both facilitating and restrictive effects on AR binding (Sahu et al., 2011).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Silencing FOXA1 in LNCaP cells decreases AR activity, inhibits proliferation, and induces G0/G1 cell-cycle arrest through increased expression of insulin-like growth factor-binding protein 3 (IGFBP-3) (Imamura et al., 2012).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;In castration-resistant prostate cancer (CRPC) cells, FOXA1 promotes G1-to-S cell-cycle progression independently of steroid receptor activity through transcriptional mechanisms involving MYBL2, CREB1, cyclin E2, and cyclin A2 (Zhang et al., 2011).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Conversely, FOXA1 suppresses cellular migration and epithelial-to-mesenchymal transition independently of AR signaling and reduces prostate tumor metastasis in orthotopic mouse models; experimentally tested prostate cancer-associated FOXA1 mutants exhibit diminished migration-suppressing activity (Jin et al., 2013).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://aacrjournals.org\&sz=32)
+
+AACR Journals
+
+&#x20;Genomic and functional analyses further identified three structural classes of FOXA1 alterations, with class-1 mutations increasing chromatin-binding frequency and enhancing transcription of luminal AR-associated genes (Parolia et al., 2019).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+&#x20;Clinical tissue analysis also demonstrated an association between elevated FOXA1 protein expression in primary prostate tumors and unfavorable disease outcomes (Sahu et al., 2011).&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed
+
+
+
+### **References (APA 7th edition)**
+
+Imamura, Y., Sakamoto, S., Endo, T., Utsumi, T., Fuse, M., Suyama, T., Kawamura, K., Imamoto, T., Yano, K., Uzawa, K., Nihei, N., Suzuki, H., Mizokami, A., Ueda, T., Seki, N., Tanzawa, H., & Ichikawa, T. (2012). FOXA1 promotes tumor progression in prostate cancer via the insulin-like growth factor binding protein 3 pathway. *PLOS ONE, 7*(8), e42456. [https://doi.org/10.1371/journal.pone.0042456](https://doi.org/10.1371/journal.pone.0042456?utm_source=chatgpt.com)
+
+Jin, H.-J., Zhao, J. C., Ogden, I., Bergan, R. C., & Yu, J. (2013). Androgen receptor-independent function of FoxA1 in prostate cancer metastasis. *Cancer Research, 73*(12), 3725–3736. [https://doi.org/10.1158/0008-5472.CAN-12-3468](https://doi.org/10.1158/0008-5472.CAN-12-3468?utm_source=chatgpt.com)
+
+Parolia, A., Cieslik, M., Chu, S.-C., Xiao, L., Ouchi, T., Zhang, Y., Wang, X., Vats, P., Cao, X., Pitchiaya, S., Su, F., Wang, R., Feng, F. Y., Wu, Y.-M., Lonigro, R. J., Robinson, D. R., & Chinnaiyan, A. M. (2019). Distinct structural classes of activating FOXA1 alterations in advanced prostate cancer. *Nature, 571*(7765), 413–418. [https://doi.org/10.1038/s41586-019-1347-4](https://doi.org/10.1038/s41586-019-1347-4?utm_source=chatgpt.com)
+
+Sahu, B., Laakso, M., Ovaska, K., Mirtti, T., Lundin, J., Rannikko, A., Sankila, A., Turunen, J.-P., Lundin, M., Konsti, J., Vesterinen, T., Nordling, S., Kallioniemi, O., Hautaniemi, S., & Jänne, O. A. (2011). Dual role of FoxA1 in androgen receptor binding to chromatin, androgen signalling and prostate cancer. *The EMBO Journal, 30*(19), 3962–3976. [https://doi.org/10.1038/emboj.2011.328](https://doi.org/10.1038/emboj.2011.328?utm_source=chatgpt.com)
+
+Zhang, C., Wang, L., Wu, D., Chen, H., Chen, Z., Thomas-Ahner, J. M., Zynger, D. L., Eeckhoute, J., Yu, J., Luo, J., Brown, M., Clinton, S. K., Nephew, K. P., Huang, T. H.-M., Li, W., & Wang, Q. (2011). Definition of a FoxA1 cistrome that is crucial for G1 to S-phase cell-cycle transit in castration-resistant prostate cancer. *Cancer Research, 71*(21), 6738–6748. [https://doi.org/10.1158/0008-5472.CAN-11-1882](https://doi.org/10.1158/0008-5472.CAN-11-1882?utm_source=chatgpt.com)

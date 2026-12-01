@@ -1,0 +1,12 @@
+PAX5 acts as the master transcriptional regulator essential for both the initial commitment and ongoing maintenance of the B cell lineage. Functionally, PAX5 drives B cell development by actively tailoring the gene expression profile toward a B-lineage program. It achieves this dual function by upregulating the expression of B-cell-specific genes that are necessary for structural and functional maturation, such as CD19. Concurrently, PAX5 represses lineage-inappropriate genes to actively suppress alternative hematopoietic cell fates. Notably, the requirement for PAX5 is not limited to early developmental stages; continuous PAX5 expression remains strictly necessary to preserve cellular identity throughout the entire process of B cell differentiation. If PAX5 expression is compromised or lost in mature B cells, the cells fail to maintain their lineage identity and can dedifferentiate back into uncommitted, promiscuous progenitor states. Collectively, this transcription factor safeguards B lymphopoiesis by ensuring that early progenitor cells firmly commit to the B cell fate and permanently lock into this identity to produce functional mature cells.
+
+**References**
+
+Carotta, S., Holmes, M., Pridans, C., & Nutt, S. L. (2006). Pax5 Maintains Cellular Identity by Repressing Gene Expression Throughout B Cell Differentiation. *Cell Cycle*, *5*(21), 2452–2456. [https://doi.org/10.4161/cc.5.21.3396](https://doi.org/10.4161/cc.5.21.3396)
+Cited by: 34
+
+Jia, Z., & Gu, Z. (2022). PAX5 alterations in B-cell acute lymphoblastic leukemia. *Frontiers in Oncology*, *12*. [https://doi.org/10.3389/fonc.2022.1023606](https://doi.org/10.3389/fonc.2022.1023606)
+Cited by: 58
+
+Medvedovic, J., Ebert, A., Tagoh, H., & Busslinger, M. (2011). Pax5. *Advances in Immunology*, 179–206. [https://doi.org/10.1016/b978-0-12-385991-4.00005-2](https://doi.org/10.1016/b978-0-12-385991-4.00005-2)
+Cited by: 333

@@ -4,10 +4,10 @@ library(dplyr)
 library(tidyr)
 library(ggsignif)
 library(extrafont)
-font_import("/mnt/d/projects/RAG_project/fonts", prompt = FALSE)
+font_import("/mnt/c/projects_update/RAG_project/fonts", prompt = FALSE)
 
-plot_dir = "/mnt/d/projects/RAG_project/plots"
-eval_dir = "/mnt/d/projects/RAG_project/evaluation/inspect_cases"
+plot_dir = "/mnt/c/projects_update/RAG_project/expanded_evaluation/plots"
+eval_dir = "/mnt/c/projects_update/RAG_project/expanded_evaluation/inspect_cases"
 cases_included = paste0("case", seq(1,20))
 
 methods_test = c("GeneKnow_inspect" = "GeneKnow Inspect", "naive_inspect_1" = "Full-paper LLM", "naive_inspect_2" = "Hierarchical LLM")
@@ -46,7 +46,7 @@ cvg_count_df <- data.frame()
 
 for(case in cases_included){
     for(m in names(methods_test)){
-        alg_df <- read.csv(file.path(eval_dir, case, "alignment_eval", paste0(m, "_claims.csv")), header = T)
+        alg_df <- read.csv(file.path(eval_dir, case, "alignment_fulltext_eval", paste0(m, "_claims.csv")), header = T)
         alg_count_df <- rbind(alg_count_df, c("case" = case, "method" = m, parse_alignment_df(alg_df)))
         
         cvg_df <- read.csv(file.path(eval_dir, case, "coverage_eval", paste0(m, "_coverage.csv")), header = T)

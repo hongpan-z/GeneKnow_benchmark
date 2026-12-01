@@ -1,0 +1,16 @@
+# OLIG2 in oligodendrocyte development
+
+## Synopsis
+
+OLIG2 is a basic helix-loop-helix transcription factor with a central, context-dependent role in oligodendrocyte-lineage development: in embryonic neural progenitors it helps specify OPCs, remains expressed as OPCs prepare to differentiate, and its effects can differ by stage, with deletion during differentiating OL stages reported to accelerate maturation. [1] In embryonic spinal cord models, changing OLIG2 phosphorylation at serine 147 altered the motor-neuron/oligodendrocyte-precursor choice; the S147A mutant blocked motor-neuron generation while allowing precursor generation, supporting a role in the developmental fate switch. [2] OLIG2 also binds regulatory targets across neural stem-cell, OPC, and newly formed oligodendrocyte stages, including lncRNAs; predicted lncRNA functions in oligodendrocyte development are suggestive because they were inferred computationally. [3] Perturbation evidence links the regulatory neighborhood in both directions: silencing an oligodendrocyte-lineage enhancer reduces Olig2 expression, while OLIG2 was included with SOX10 and NKX6.2 in a combination that reprogrammed human fibroblasts into oligodendrocyte-like cells, so that experiment does not assign the effect to OLIG2 alone. [1, 4] The synthesis draws on five inspected full-text papers among PubMed relevance-ranked results; models span mouse, chick, cultured cells, and in-vitro human cell reprogramming, so findings should not be treated as one universal mechanism. Two additional open-access candidates could not be retrieved because of source-server/network errors.
+
+## References
+
+[1] Fan C, Kim D, An H, Park Y (2023). [Identifying an oligodendrocyte enhancer that regulates Olig2 expression.](https://pubmed.ncbi.nlm.nih.gov/36193754/). Human molecular genetics. https://doi.org/10.1093/hmg/ddac249
+
+[2] Li H, de Faria JP, Andrew P, Nitarska J, Richardson WD (2011). [Phosphorylation regulates OLIG2 cofactor choice and the motor neuron-oligodendrocyte fate switch.](https://pubmed.ncbi.nlm.nih.gov/21382552/). Neuron. https://doi.org/10.1016/j.neuron.2011.01.030
+
+[3] Wei H, Dong X, You Y, Hai B, Duran RC, Wu X, Kharas N, Wu JQ (2021). [OLIG2 regulates lncRNAs and its own expression during oligodendrocyte lineage formation.](https://pubmed.ncbi.nlm.nih.gov/34172044/). BMC biology. https://doi.org/10.1186/s12915-021-01057-6
+
+[4] Chanoumidou K, Hernández-Rodríguez B, Windener F, Thomas C, Stehling M, Mozafari S, Albrecht S, Ottoboni L, Antel J, Kim KP, Velychko S, Cui QL, Xu YKT, Martino G, Winkler J, Schöler HR, Baron-Van Evercooren A, Boespflug-Tanguy O, Vaquerizas JM, Ehrlich M, Kuhlmann T (2021). [One-step Reprogramming of Human Fibroblasts into Oligodendrocyte-like Cells by SOX10, OLIG2, and NKX6.2.](https://pubmed.ncbi.nlm.nih.gov/33770499/). Stem cell reports. https://doi.org/10.1016/j.stemcr.2021.03.001
+

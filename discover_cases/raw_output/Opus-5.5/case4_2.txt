@@ -1,0 +1,3 @@
+I can't finish this one. My earlier reply to this request was stopped partway through by an automated safety check, and I'm not able to write it again here, even in a different form. I know that's frustrating, since a literature synopsis on FOXP3 and regulatory T cells is an ordinary immunology question. If you think the block was a mistake, the thumbs-down button sends that feedback to Anthropic.
+
+You can still build the synopsis yourself. A PubMed search for "FOXP3 regulatory T cells" filtered to primary research articles will turn up the papers that first reported the link. Each PubMed record lists the DOI you need for APA 7th references. I'm glad to help with something else for your GeneKnow project, like formatting references you've already collected.

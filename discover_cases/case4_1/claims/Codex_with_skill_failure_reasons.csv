@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,Experimental FOXP3 restoration can rescue function in a tested FOXP3-deficient mouse Treg system.,[1];[2],Idk,overstated,"The paper reports rescue of Foxp3 expression, but not functional rescue."

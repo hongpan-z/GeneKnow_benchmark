@@ -1,0 +1,9 @@
+id,claim,question,claim_answer,category
+1,NOTCH1 dimeric signaling was required for malignant transformation of human T-cell precursors in the synthetic T-ALL models studied.,Is NOTCH1 dimeric signaling required for malignant transformation of human T-cell precursors?,Yes,role
+2,"NOTCH1 dimeric signaling supports established human T-cell leukemia, although sensitivity varied among the models studied.",Does NOTCH1 dimeric signaling support the maintenance of established human T-ALL?,Yes,role
+3,HES4 is a NOTCH1 dimer-dependent target implicated in human T-cell leukemogenesis and established leukemia.,Is HES4 a target of NOTCH1 dimeric signaling in human T-ALL?,Yes,mechanism
+4,The proposed NOTCH1 dimer–HES4–Δ133p53 axis reduces apoptosis in human T-cell leukemia.,Does the NOTCH1 dimer–HES4–p53 axis reduce apoptosis in T-ALL?,Yes,outcome
+5,"HES4, a NOTCH1 dimer target, induces BCL2L1 expression in T-ALL cells and patient-derived xenografts.",Does NOTCH1 dimer target HES4 induce BCL2L1 expression in T-ALL?,Yes,mechanism
+6,Patients with T-ALL and a high NOTCH1 dimer target signature had poorer event-free survival in the analyzed cohort.,Is a high NOTCH1 dimer target signature associated with poorer event-free survival in T-ALL?,Yes,outcome
+7,The NOTCH1 dimer target signature inversely correlated with a proapoptosis signature in specific primary T-ALL cell subsets and patient subtypes.,Is the NOTCH1 dimer target signature inversely associated with proapoptotic gene expression in primary T-ALL?,Yes,outcome
+8,Established T-ALL-like leukemia models differed in sensitivity to loss of NOTCH1 dimeric signaling.,Does sensitivity to NOTCH1 dimer signaling vary among established T-ALL-like leukemias?,Yes,role

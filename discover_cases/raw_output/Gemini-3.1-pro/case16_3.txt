@@ -1,0 +1,14 @@
+*ESR1* encodes estrogen receptor alpha (ERα), and its genomic alterations are fundamentally linked to breast cancer progression and endocrine treatment resistance. While *ESR1* mutations are rare in primary, untreated breast tumors, they are frequently acquired during tumor progression under the selective pressure of estrogen-deprivation therapies, such as aromatase inhibitors. Specifically, somatic mutations clustering within the ligand-binding domain (LBD) of *ESR1* induce a constitutively active, agonist-like conformation of the receptor. This enables ligand-independent transcriptional signaling and tumor growth even in the absence of estrogen, serving as a primary mechanism for acquired endocrine resistance in metastatic breast cancer. Beyond point mutations, recurrent genomic rearrangements, such as *ESR1-CCDC170* fusions, can utilize the *ESR1* promoter to drive the expression of truncated proteins associated with enhanced cellular motility and endocrine resistance. The functional significance of *ESR1* gene amplification remains actively debated, though some studies demonstrate a significant correlation between amplification events and increased ERα protein expression. While broader genomic networks may be explored in supplementary datasets like the "Gene-context relationship" file, current peer-reviewed evidence strictly localizes the primary functional drivers of resistance to these acquired LBD mutations and structural variations.
+
+**References**
+[1] Robinson, D. R., Wu, Y.-M., Vats, P., et al. (2013). Activating ESR1 mutations in hormone-resistant metastatic breast cancer. *Nature Genetics*, *45*(12), 1446–1451. [https://doi.org/10.1038/ng.2823](https://doi.org/10.1038/ng.2823)
+Cited by: 1430
+
+[2] Oesterreich, S., & Davidson, N. E. (2013). The search for ESR1 mutations in breast cancer. *Nature Genetics*, *45*(12), 1415–1416. [https://doi.org/10.1038/ng.2831](https://doi.org/10.1038/ng.2831)
+Cited by: 109
+
+[3] Jeselsohn, R., Buchwalter, G., De Angelis, C., Brown, M., & Schiff, R. (2015). ESR1 mutations—a mechanism for acquired endocrine resistance in breast cancer. *Nature Reviews Clinical Oncology*, *12*(10), 573–583. [https://doi.org/10.1038/nrclinonc.2015.117](https://doi.org/10.1038/nrclinonc.2015.117)
+Cited by: 949
+
+[4] Holst, F. (2016). Estrogen receptor alpha gene amplification in breast cancer: 25 years of debate. *World Journal of Clinical Oncology*, *7*(2), 160. [https://doi.org/10.5306/wjco.v7.i2.160](https://doi.org/10.5306/wjco.v7.i2.160)
+Cited by: 41

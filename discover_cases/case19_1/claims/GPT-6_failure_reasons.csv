@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,FOXR2 (forkhead box R2) contributes to neuroblastoma cell proliferation through stabilization of the MYCN oncoprotein.,"(Schmitt-Hoffner et al., 2021)",Idk,overstated,"The paper supports FOXR2-mediated MYCN stabilization, but does not establish that this causes neuroblastoma cell proliferation."
+2,FOXR2 (forkhead box R2) contributes to neuroblastoma cell survival through stabilization of the MYCN oncoprotein.,"(Schmitt-Hoffner et al., 2021)",Idk,overstated,"The paper supports FOXR2-mediated MYCN stabilization, but does not establish that this causes neuroblastoma cell survival."
+11,Experimental silencing of FOXR2 accelerated degradation of MYC or MYCN proteins in neuroblastoma cell lines SK-N-AS and SK-N-FI.,"(Schmitt-Hoffner et al., 2021)",Idk,overstated,"The claim specifies degradation after FOXR2 silencing in SK-N-AS and SK-N-FI, which the paper does not specifically report."

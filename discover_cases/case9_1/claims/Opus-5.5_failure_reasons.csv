@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,OLIG2 is a basic helix-loop-helix transcription factor.,"(Lu et al., 2000)",Idk,evidence_absent,The passage does not identify OLIG2 or establish that it is the protein named Olg-2.
+2,OLIG2 was first identified as a Sonic hedgehog-regulated gene expressed in the oligodendrocyte lineage of the mammalian central nervous system.,"(Lu et al., 2000)",Idk,evidence_absent,The passage does not identify OLIG2 or establish that it is the protein named Olg-2.
+7,Lu et al. (2002) independently found that Olig2 is required for oligodendrocyte specification in the spinal cord.,Lu et al. (2002),Idk,evidence_absent,The passage does not identify the study’s authors as Lu et al. (2002).
+8,Lu et al. (2002) independently found that Olig2 is required for motor neuron specification in the spinal cord.,Lu et al. (2002),Idk,evidence_absent,The passage does not identify the study’s authors as Lu et al. (2002).

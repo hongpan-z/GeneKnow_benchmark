@@ -1,0 +1,12 @@
+While the provided notebook file Gene-context relationship does not contain explicit data on this interaction, peer-reviewed literature demonstrates that in non-small cell lung cancer (NSCLC), the functional relationship between programmed death-ligand 1 (PD-L1) and the tumor microenvironment primarily centers on immune evasion. The epithelial-mesenchymal transition (EMT) process in NSCLC cells significantly upregulates PD-L1 expression, which subsequently inhibits T cell function and suppresses the immune system's ability to recognize and attack tumor cells. Interestingly, while DNA methylation of the PD-L1 promoter region can functionally decrease PD-L1 mRNA expression in controlled settings, tumor biopsy analyses reveal only a negligible inverse correlation between PD-L1 methylation and actual mRNA expression within the complex NSCLC tumor milieu. Furthermore, clinical response to immunotherapy in NSCLC is not accurately predicted merely by the presence of PD-L1 expression. Instead, the actual functional engagement of the PD-1/PD-L1 complex serves as a highly predictive biomarker for patient response to checkpoint immunotherapy. Consequently, relying solely on PD-L1 expression levels can inadvertently exclude responsive patients with high receptor interaction or result in ineffective treatment for those with high expression but low functional engagement.
+
+**References**
+
+Larsen, T. V., Dybdal, N., Daugaard, T. F., et al. (2023). Examination of the functional relationship between PD-L1 DNA methylation and mRNA expression in non-small-cell lung cancer. *Cancers*, *15*(6), 1909. [https://doi.org/10.3390/cancers15061909](https://doi.org/10.3390/cancers15061909)
+Cited by: 10
+
+Li, F., Zhu, T., Yue, Y., et al. (2018). Preliminary mechanisms of regulating PD‑L1 expression in non‑small cell lung cancer during the EMT process. *Oncology Reports*, *40*, 775–782. [https://doi.org/10.3892/or.2018.6474](https://doi.org/10.3892/or.2018.6474)
+Cited by: 39
+
+Sánchez-Magraner, L., Gumuzio, J., Miles, J., et al. (2023). Functional engagement of the PD-1/PD-L1 complex but not PD-L1 expression is highly predictive of patient response to immunotherapy in non–small-cell lung cancer. *Journal of Clinical Oncology*, *41*(14), 2561–2570. [https://doi.org/10.1200/jco.22.01748](https://doi.org/10.1200/jco.22.01748)
+Cited by: 74

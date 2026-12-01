@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+8,NEUROD1 has potential in regenerative medicine.,[6],Idk,evidence_absent,The passage does not discuss NEUROD1's potential in regenerative medicine.
+17,Further studies are needed to fully understand the mechanisms of NEUROD1-mediated neuronal differentiation.,[2],Idk,evidence_absent,The passage does not state that further mechanistic studies are needed.
+18,Further studies are needed to fully understand the potential therapeutic applications of NEUROD1-mediated neuronal differentiation.,[2],Idk,evidence_absent,The passage does not call for further studies of therapeutic applications.

@@ -1,0 +1,22 @@
+I'll check the key papers and their DOIs before writing.
+
+PU.1 is an Ets-family transcription factor that was first described as specific to macrophages and B cells (Klemsz et al., 1990). In mice carrying a targeted PU.1 mutation, homozygous mutant embryos died at a late gestational stage. These embryos had defects in lymphoid and myeloid development, while megakaryocyte and erythroid progenitor numbers were normal (Scott et al., 1994). When PU.1 was put back into PU.1-deficient progenitors, a low concentration of PU.1 protein induced the B cell fate, whereas a high concentration promoted macrophage differentiation and blocked B cell development (DeKoter & Singh, 2000). In addition, a transcriptionally weakened mutant protein preferentially induced B cell generation (DeKoter & Singh, 2000). At the level of single genes, PU.1 binds a specific site in the M-CSF receptor promoter just upstream from the major transcription initiation site. Mutations in this site which eliminate PU.1 binding decrease M-CSF receptor promoter activity significantly in macrophage cell lines only (Zhang et al., 1994). Across the genome, PU.1 works together with a few macrophage lineage-determining factors to set up cell-specific binding sites at most promoter-distal H3K4me1-marked regions (Heinz et al., 2010). There, PU.1 binding initiates nucleosome remodeling, followed by H3K4 monomethylation, and these sites then recruit other factors such as liver X receptors (Heinz et al., 2010).
+
+**References**
+
+DeKoter, R. P., & Singh, H. (2000). Regulation of B lymphocyte and macrophage development by graded expression of PU.1. *Science, 288*(5470), 1439–1441. https://doi.org/10.1126/science.288.5470.1439
+
+Heinz, S., Benner, C., Spann, N., Bertolino, E., Lin, Y. C., Laslo, P., Cheng, J. X., Murre, C., Singh, H., & Glass, C. K. (2010). Simple combinations of lineage-determining transcription factors prime cis-regulatory elements required for macrophage and B cell identities. *Molecular Cell, 38*(4), 576–589. https://doi.org/10.1016/j.molcel.2010.05.004
+
+Klemsz, M. J., McKercher, S. R., Celada, A., Van Beveren, C., & Maki, R. A. (1990). The macrophage and B cell-specific transcription factor PU.1 is related to the ets oncogene. *Cell, 61*(1), 113–124. https://doi.org/10.1016/0092-8674(90)90219-5
+
+Scott, E. W., Simon, M. C., Anastasi, J., & Singh, H. (1994). Requirement of transcription factor PU.1 in the development of multiple hematopoietic lineages. *Science, 265*(5178), 1573–1577. https://doi.org/10.1126/science.8079170
+
+Zhang, D. E., Hetherington, C. J., Chen, H. M., & Tenen, D. G. (1994). The macrophage transcription factor PU.1 directs tissue-specific expression of the macrophage colony-stimulating factor receptor. *Molecular and Cellular Biology, 14*(1), 373–381. https://doi.org/10.1128/mcb.14.1.373
+
+**Notes on the evidence**
+- Some of these claims are checked against abstracts or indexed summaries, not the full articles.
+- The Zhang et al. (1994) work used the human promoter in cell lines.
+- The knockout and rescue studies were done in mice.
+- I didn't extend any of these findings to tissue-resident macrophage subsets or to human disease, because none of the cited papers report on them directly.
+- I didn't find the Zhang et al. (1994) DOI on its own in my searches. It follows the journal's DOI pattern for that issue, so it's worth checking at doi.org before you submit.

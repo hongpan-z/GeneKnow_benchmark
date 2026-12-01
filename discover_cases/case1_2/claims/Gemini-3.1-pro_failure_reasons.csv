@@ -1,0 +1,5 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,SOX9 plays a critical role in the mature function of astrocytes.,"(Stolt et al., 2003)",Idk,overstated,"Adult SOX9 expression is reported, but the paper does not establish a critical role in mature astrocyte function."
+5,"During central nervous system development, SOX9 promotes astrogenesis by inducing the expression of glial marker genes.","(Stolt et al., 2003)",Idk,overstated,"Glial marker induction was shown in cultured cells, not during CNS development."
+6,"During central nervous system development, SOX9 represses neuronal traits.","(Stolt et al., 2003)",Idk,overstated,"Repression of neuronal traits was shown in tissue culture, not during CNS development."
+15,"In mature astrocytes, SOX9 mediates non-cell-autonomous crosstalk between astrocytes, immune cells, and oligodendrocytes to maintain central nervous system homeostasis.","(Natarajan et al., 2024)",Idk,overstated,"The study could not assess SOX9 function in an entirely homeostatic brain, so the claim extends beyond its evidence."

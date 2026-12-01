@@ -1,0 +1,18 @@
+As contextualized within the Gene-context relationship file, FOXA1 functions as a critical pioneer transcription factor in prostate cancer by remodeling chromatin accessibility to direct androgen receptor (AR) binding across discrete genomic regions (Teng et al., 2020; Yang & Yu, 2015). Elevated FOXA1 expression facilitates increased AR chromatin binding, which drives tumor proliferation even in low-androgen environments and promotes a castration-resistant prostate cancer (CRPC) phenotype (Robinson et al., 2013). Clinically, high FOXA1 expression in primary tumors is directly associated with higher Gleason scores, progression to metastatic disease, and poorer overall disease-specific survival (Dong et al., 2022). Furthermore, FOXA1 is recurrently altered by coding mutations throughout disease progression; specifically, activating missense mutations in the Wing2 domain and C-terminal truncating frameshifts are significantly enriched in metastatic prostate cancers (Parolia et al., 2019; Teng et al., 2020). These advanced structural mutations enable dominant, rapid chromatin opening and drive oncogenic transcriptional programs beyond baseline wild-type activity (Parolia et al., 2019; Teng et al., 2020).
+
+**References**
+
+Dong, H.-Y., Ding, L., Zhou, T.-R., Yan, T., Li, J., & Liang, C. (2022). FOXA1 in prostate cancer. *Asian Journal of Andrology*, *25*, 287–295. [https://doi.org/10.4103/aja202259](https://doi.org/10.4103/aja202259)
+Cited by: 52
+
+Parolia, A., Cieslik, M., Chu, S.-C., et al. (2019). Distinct structural classes of activating FOXA1 alterations in advanced prostate cancer. *Nature*, *571*, 413–418. [https://doi.org/10.1038/s41586-019-1347-4](https://doi.org/10.1038/s41586-019-1347-4)
+Cited by: 360
+
+Robinson, J. L. L., Hickey, T. E., Warren, A. Y., et al. (2013). Elevated levels of FOXA1 facilitate androgen receptor chromatin binding resulting in a CRPC-like phenotype. *Oncogene*, *33*, 5666–5674. [https://doi.org/10.1038/onc.2013.508](https://doi.org/10.1038/onc.2013.508)
+Cited by: 114
+
+Teng, M., Zhou, S., Cai, C., et al. (2020). Pioneer of prostate cancer: past, present and the future of FOXA1. *Protein & Cell*, *12*, 29–38. [https://doi.org/10.1007/s13238-020-00786-8](https://doi.org/10.1007/s13238-020-00786-8)
+Cited by: 204
+
+Yang, Y. A., & Yu, J. (2015). Current perspectives on FOXA1 regulation of androgen receptor signaling and prostate cancer. *Genes & Diseases*, *2*, 144–151. [https://doi.org/10.1016/j.gendis.2015.01.003](https://doi.org/10.1016/j.gendis.2015.01.003)
+Cited by: 101

@@ -1,0 +1,11 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,TCF7L2 genetic variation is associated with diabetes mellitus susceptibility.,[1];[2],Is TCF7L2 genetic variation associated with susceptibility to diabetes mellitus?,Yes,Yes,
+2,TCF7L2 genetic variation is associated with diabetes mellitus pathogenesis.,[1];[2],Is TCF7L2 genetic variation associated with diabetes mellitus pathogenesis?,Yes,Yes,
+3,The rs7903146 risk T allele reportedly increases insulin secretion disorderliness.,[2],Does the rs7903146 risk T allele reportedly increase insulin secretion disorderliness?,Yes,Yes,
+4,The rs7903146 risk T allele reportedly impairs postprandial glucagon suppression.,[2],Does the rs7903146 risk T allele reportedly impair postprandial glucagon suppression?,Yes,Yes,
+5,Genotype did not affect the insulin–glucagon relationship in the analysis of the rs7903146 risk T allele.,[2],Did genotype have no effect on the insulin–glucagon relationship in the analysis?,Yes,Yes,
+6,"Across populations, TCF7L2 risk variants are associated with T2D.",[1],Are TCF7L2 risk variants associated with T2D across populations?,Yes,Yes,
+7,TCF7L2 risk variants predicted T2D onset in the Finnish Diabetes Prevention Study.,[1],Did TCF7L2 risk variants predict T2D onset in the Finnish Diabetes Prevention Study?,Yes,Yes,
+8,A meta-analysis suggested that TCF7L2 is involved in nearly one-fifth of T2D cases.,[1],Did a meta-analysis suggest that TCF7L2 is involved in nearly one-fifth of T2D cases?,Yes,Yes,
+9,The TCF7L2 rs4277044-AG risk genotype was associated with longer diabetes duration.,[3],Was the TCF7L2 rs4277044-AG risk genotype associated with longer diabetes duration?,Yes,Yes,
+10,The TCF7L2 rs4277044-AG risk genotype was associated with higher diastolic blood pressure.,[3],Was the TCF7L2 rs4277044-AG risk genotype associated with higher diastolic blood pressure?,Yes,Yes,

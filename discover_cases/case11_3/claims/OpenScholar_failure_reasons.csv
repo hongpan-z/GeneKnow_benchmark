@@ -1,0 +1,25 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,"In CML, NOTCH1 is often upregulated.",[3],Idk,overstated,"The paper reports variable NOTCH1 results in CML, but does not establish that upregulation is frequent."
+3,"In ALL, NOTCH1 mutations are associated with poor outcome.",[7],Idk,evidence_absent,"The cited paper concerns NOTCH1 in CLL, not poor outcomes associated with NOTCH1 mutations in ALL."
+4,NOTCH1 is involved in the pathogenesis of certain AML subtypes.,[2],Idk,overstated,The paper links Notch activation to AML cell growth but does not establish a role in pathogenesis.
+10,NOTCH1 mutations are found in approximately 50% of T-ALL patients.,[4],Idk,overstated,The paper concerns NOTCH1 in T-ALL but does not establish the claimed mutation frequency.
+13,NOTCH1 is involved in the regulation of CLL cells.,[1],Idk,evidence_absent,The cited paper concerns Notch signalling in CML cells and does not address NOTCH1 regulation of CLL cells.
+14,NOTCH1 has been shown to play a role in the pathogenesis of CLL.,[1],Idk,evidence_absent,The cited paper concerns CML and does not identify NOTCH1 as a factor in CLL pathogenesis.
+19,"The NOTCH1 pathway plays a critical role in the pathogenesis of various types of leukemia, including CML, ALL, AML, CLL, and T-ALL.",[2],Idk,overstated,The paper does not establish a critical role for NOTCH1 across all the listed leukemia types.
+20,NOTCH1 signaling is crucial for the development of CML.,[0],Idk,overstated,The paper does not establish that NOTCH1 signalling is necessary for CML development.
+21,NOTCH1 signaling is crucial for the progression of CML.,[0],Idk,overstated,"The paper suggests a contribution to progression in a model, but does not establish that NOTCH1 is crucial."
+22,"NOTCH1 mutations, particularly Notch1ΔC, can lead to the development of CML by disrupting the normal Notch1 signaling pathway.",[0],Idk,wrong_fact,"The paper links Notch1ΔC to acute leukemia progression, not to initiating CML."
+23,"NOTCH1 mutations, particularly Notch1ΔC, can lead to the development of CML by promoting leukemic stem cell survival.",[0],Idk,overstated,The paper does not discuss leukemic stem cell survival as a mechanism.
+24,"NOTCH1 mutations, particularly Notch1ΔC, can lead to the development of CML by promoting leukemic stem cell self-renewal.",[0],Idk,overstated,The paper does not discuss leukemic stem cell self-renewal as a mechanism.
+27,Generation of a truncated Notch intracellular domain (NICDΔC) through overexpression of Notch1ΔC contributes to the development of CML.,[0],Idk,wrong_fact,"The paper links NICDΔC to progression to acute leukemia, not initial CML development."
+28,"In ALL, NOTCH1 mutations, such as the Notch1-ICR/ICR3 mutation, can lead to disease development by promoting leukemic stem cell survival.",[4],Idk,overstated,The paper does not establish that these specific mutations promote leukemic stem cell survival.
+29,"In ALL, NOTCH1 mutations, such as the Notch1-ICR/ICR3 mutation, can lead to disease development by promoting leukemic stem cell self-renewal.",[4],Idk,overstated,The paper does not establish that these specific mutations promote leukemic stem cell self-renewal.
+31,Upregulation of Notch1 signaling in ALL cells contributes to ALL progression.,[1],Idk,evidence_absent,The cited paper concerns CML cells and does not link NOTCH1 upregulation to ALL progression.
+32,NOTCH1 signaling is involved in the pathogenesis of AML.,[2],Idk,overstated,The paper links Notch activation to AML cell growth but does not establish a role in pathogenesis.
+33,Studies suggest that NOTCH1 mutations can contribute to the development of AML.,[2],Idk,evidence_absent,"The paper discusses NOTCH1 mutations in T-ALL, not their contribution to AML development."
+34,Studies suggest that NOTCH1 mutations can contribute to the progression of AML.,[2],Idk,evidence_absent,The paper does not discuss NOTCH1 mutations in AML progression.
+35,Notch1 expression has been found in various AML cell lines and patient samples.,[2],Idk,overstated,"The paper reports NOTCH1 in AML samples, but does not identify the leukemia types of the cell lines."
+36,Jagged1 expression has been found in various AML cell lines and patient samples.,[2],Idk,overstated,"The paper reports Jagged1 in AML samples, but does not identify the leukemia types of the cell lines."
+43,NOTCH1 signaling has been shown to be upregulated in CLL cells.,[1],Idk,evidence_absent,The cited paper does not report NOTCH1 signalling upregulation in CLL cells.
+44,Upregulation of NOTCH1 signaling in CLL cells contributes to CLL progression.,[1],Idk,evidence_absent,The cited paper does not link NOTCH1 signalling upregulation to CLL progression.
+48,NOTCH1 signaling has been found to be involved in the transformation of chronic lymphocytic leukemia (CLL) to Richter's transformation.,[0],Idk,evidence_absent,The cited paper does not discuss CLL or Richter's transformation.

@@ -1,0 +1,17 @@
+The functional relationship between programmed cell death protein 1 (PD-1) and melanoma is fundamentally rooted in the immune system's mechanism for regulating T-cell exhaustion and peripheral tolerance. Under physiological conditions, PD-1 acts as an inhibitory receptor that mitigates tissue damage during chronic inflammation by suppressing effector T-cell activity. However, melanoma frequently exploits this regulatory axis by upregulating PD-1 ligands, particularly PD-L1, on the surface of tumor cells. When tumor-expressed PD-L1 binds to PD-1 on tumor-infiltrating CD8+ T cells, it transmits a coinhibitory signal that impairs cytotoxic effector functions, thereby allowing malignant melanoma cells to evade immune destruction. Because of this immunosuppressive effect, elevated PD-L1 expression in untreated melanoma is associated with a poorer prognosis and more advanced tumor spread. Therapeutically, blocking the PD-1 receptor with targeted monoclonal antibodies, such as nivolumab or pembrolizumab, reverses this exhaustion pathway and restores the anti-tumor capacity of CD8+ T cells. By preventing the PD-1/PD-L1 interaction, these inhibitors transform the tumor microenvironment from an immunosuppressive state to an immune-engaged state, resulting in historically unprecedented improvements in long-term melanoma-specific survival rates. For additional structural mapping of how these markers interact, you can consult the file Gene-context relationship.
+
+**References**
+Kythreotou, A., Siddique, A., Mauri, F. A., Bower, M., & Pinato, D. J. (2017). PD-L1. *Journal of Clinical Pathology*, *71*, 189–194. [https://doi.org/10.1136/jclinpath-2017-204853](https://doi.org/10.1136/jclinpath-2017-204853)
+Cited by: 443
+
+Lee, J., Ahn, E., Kissick, H. T., & Ahmed, R. (2015). Reinvigorating Exhausted T Cells by Blockade of the PD-1 Pathway. *Forum on Immunopathological Diseases and Therapeutics*, *6*, 7–17. [https://doi.org/10.1615/forumimmundisther.2015014188](https://doi.org/10.1615/forumimmundisther.2015014188)
+Cited by: 253
+
+Mehta, A., Motavaf, M., Nebo, I., et al. (2025). Advancements in Melanoma Treatment: A Review of PD-1 Inhibitors, T-VEC, mRNA Vaccines, and Tumor-Infiltrating Lymphocyte Therapy in an Evolving Landscape of Immunotherapy. *Journal of Clinical Medicine*, *14*, 1200. [https://doi.org/10.3390/jcm14041200](https://doi.org/10.3390/jcm14041200)
+Cited by: 42
+
+Wolchok, J. D., Chiarion-Sileni, V., Rutkowski, P., et al. (2025). Final, 10-Year Outcomes with Nivolumab plus Ipilimumab in Advanced Melanoma. *New England Journal of Medicine*, *392*, 11–22. [https://doi.org/10.1056/nejmoa2407417](https://doi.org/10.1056/nejmoa2407417)
+Cited by: 876
+
+[Long-term efficacy of pembrolizumab in advanced melanoma](https://www.youtube.com/watch?v=vSjeWTh7pfw)
+This presentation provides further clinical context on how targeting the PD-1 pathway yields extended real-world survival benefits for patients with advanced melanoma.

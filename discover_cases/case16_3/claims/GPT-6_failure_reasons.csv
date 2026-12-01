@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+1,*ESR1* encodes estrogen receptor alpha (ERα).,"(Fu et al., 2006)",Idk,evidence_absent,The passage discusses estrogen receptor alpha but does not identify ESR1 as the gene encoding it.
+15,The experimental and clinical findings document the involvement of *ESR1* in breast cancer cell proliferation within the investigated models and patient populations.,"(Schiavon et al., 2015)",Idk,evidence_absent,The passage does not directly establish ESR1's role in breast cancer cell proliferation.

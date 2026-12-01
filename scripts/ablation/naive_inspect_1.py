@@ -142,15 +142,17 @@ async def async_naive_inspect_1(args, locks_dict):
     print(
         f"Extracted {len(paragraphs)} paragraphs, total text length: {len(full_text)} characters")
 
-    async def per_gene_inspect(g_primary_name, args, client, semaphore, error_genes):
-        report_dict = {"Gene": g_primary_name, "Summary": "",
-                       "PMID": target_pmid, "Reference": citation, "Note": ""}
+    async def per_gene_inspect(qid, gene_spec, args, client, semaphore, error_genes):
+        g_primary_name = gene_spec.primary
+        report_dict = {"QueryID": qid, "Gene": g_primary_name, "Summary": "",
+                       "PMID": target_pmid, "References": citation, "Note": ""}
         tracker = GPTUsageTracker()
 
         # Prepare gene context (aliases and prompt parameters)
         gene_context = await prepare_gene_context(
             g_primary_name, args.species, args.auto_alias,
-            ct_all_names, ncbi_lock, client
+            ct_all_names, ncbi_lock, client,
+            extra_aliases=gene_spec.aliases
         )
         g_secondary_names = gene_context["secondary_names"]
         prompt_paramters = gene_context["prompt_parameters"]
@@ -207,7 +209,7 @@ async def async_naive_inspect_1(args, locks_dict):
 
         return None
 
-    await asyncio.gather(*(per_gene_inspect(g, args, client_async, openai_semaphore, error_genes) for g in g_list), return_exceptions=True)
+    await asyncio.gather(*(per_gene_inspect(qid, spec, args, client_async, openai_semaphore, error_genes) for qid, spec in enumerate(g_list, start=1)), return_exceptions=True)
 
     # Write error genes to file
     if error_genes:

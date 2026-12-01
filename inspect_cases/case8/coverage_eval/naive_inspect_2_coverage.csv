@@ -1,6 +1,10 @@
 id,claim,question,claim_answer,summary_answer,answer_note
-1,RUNX2 is the first transcription factor and is required to specify/commit multipotent mesenchymal cells into the osteoblast lineage.,Is RUNX2 the first transcription factor required to commit multipotent mesenchymal cells to the osteoblast lineage?,Yes,Yes,
-2,"In mice, Runx2 is the first transcription factor directing multipotent mesenchymal cells to the osteoblast lineage.","In mice, is Runx2 the first transcription factor directing multipotent mesenchymal cells to the osteoblast lineage?",Yes,Yes,
-3,"Runx2 induces Sp7 expression, producing Runx2+Sp7+ preosteoblasts.","Does Runx2 induce Sp7 expression, producing Runx2+Sp7+ preosteoblasts?",Yes,Yes,
-4,"Runx2 induces expression of genes in multiple signaling pathways, including Hedgehog, Wnt, Pthlh, and FGF pathway genes (including Fgfr2 and Fgfr3).","Does Runx2 induce genes in Hedgehog, Wnt, Pthlh, and FGF pathways including Fgfr2 and Fgfr3?",Yes,Idk,Passage doesn't mention Fgfr2 or Fgfr3.
-5,"Runx2 together with Sp7 are required for immature osteoblasts to mature and to express bone matrix genes, including Bglap/Bglap2 and high levels of Col1a1.",Are Runx2 and Sp7 required for immature osteoblasts to mature and express Bglap/Bglap2 and high Col1a1?,Yes,Yes,
+1,RUNX2 induces commitment of multipotent mesenchymal cells to the osteoblast lineage.,Does RUNX2 promote commitment of mesenchymal cells to the osteoblast lineage?,Yes,Yes,
+2,RUNX2 is required in osteoblasts for bone formation.,Is RUNX2 required in osteoblasts for bone formation?,Yes,Yes,
+3,RUNX2 induces major bone matrix protein genes in osteoblasts.,Does RUNX2 induce major bone matrix protein genes in osteoblasts?,Yes,Idk,"RUNX2 is required for expression, but direct induction is not stated."
+4,RUNX2 promotes maturation of immature osteoblasts.,Does RUNX2 promote maturation of immature osteoblasts?,Yes,Yes,
+5,RUNX2 enhances proliferation of osteoprogenitors and immature osteoblasts.,Does RUNX2 promote proliferation of osteoblast-lineage cells?,Yes,Idk,The passage does not discuss osteoblast-lineage cell proliferation.
+6,RUNX2 induces SP7 expression as osteoprogenitors develop into preosteoblasts.,Does RUNX2 induce SP7 expression during osteoblast-lineage development?,Yes,Yes,
+7,The review identifies reciprocal regulation between RUNX2 and signaling pathways including Wnt as important for differentiation of mesenchymal cells into osteoblasts.,Is reciprocal regulation between RUNX2 and Wnt signaling highlighted for osteoblast differentiation?,Yes,Yes,
+8,Germline deletion of Runx2 causes a complete lack of intramembranous and endochondral bone.,Does germline RUNX2 deletion cause a complete lack of bone?,Yes,Yes,
+9,Appropriate Runx2 upregulation or activation increases bone mass but accelerates osteoarthritis progression.,Does increased RUNX2 activity accelerate osteoarthritis progression?,Yes,Yes,

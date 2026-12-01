@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,APOE4 dramatically increases susceptibility to late-onset AD compared with its isoforms ApoE2 and ApoE3.,[1],Idk,overstated,"The claim says risk increases dramatically relative to multiple isoforms, but the passage does not quantify the increase relative to APOE3."
+3,APOE4 accelerates the onset of late-onset AD compared with its isoforms ApoE2 and ApoE3.,[1],Idk,evidence_absent,The passage does not compare disease onset across the three isoforms.
+9,APOE4 impairment of autophagy and Aβ clearance by microglial cells leads to compromised lysosomal function.,[4],Idk,overstated,The paper discusses impaired autophagy and Aβ clearance but does not establish that these cause compromised lysosomal function.
+10,APOE4 impairment of autophagy and Aβ clearance by microglial cells leads to lipid droplet accumulation.,[4],Idk,evidence_absent,The passage does not discuss lipid droplet accumulation.
+24,APOE4 has been linked to impaired cholesterol efflux in neurons and glial cells in Alzheimer's disease.,[7],Idk,overstated,The passage describes impaired astrocytic cholesterol efflux but does not address neuronal cholesterol efflux.
+29,APOE4 compromise of blood-brain barrier integrity and activation of the CypA-MMP9 pathway facilitate infiltration of peripheral inflammatory cytokines.,[7],Idk,overstated,The passage describes inflammatory factor infiltration but does not specifically establish cytokine infiltration.

@@ -1,0 +1,22 @@
+## Synopsis
+
+RUNX2 has been found to play a crucial role in regulating osteoblast differentiation and bone formation [0]. It enhances the proliferation of osteoblast progenitors by directly regulating Fgfr2 and Fgfr3 [0]. Additionally, RUNX2 is required for the expression of major bone matrix protein genes, including Col1a1, Spp1, Ibsp, Bglap2, and Fn1, in vitro [0]. Furthermore, RUNX2 regulates the proliferation of osteoblast progenitors and their differentiation into osteoblasts via reciprocal regulation with hedgehog, Fgf, Wnt, and Pthlh signaling molecules, and transcription factors, including Dlx5 and Sp7 [0].
+
+RUNX2 is also essential for the transdifferentiation of chondrocytes into osteoblasts, and its expression in terminal hypertrophic chondrocytes is required for their survival and transdifferentiation into osteoblasts [1]. The study also found that Vegfa expression in bone collar osteoblasts is sufficient for vascular invasion into the cartilage, and that the transdifferentiation of chondrocytes into osteoblasts is necessary for trabecular bone formation in embryonic and neonatal stages.
+
+RUNX2 regulates the BMP4 pathway by inhibiting CHRDL1 transcription [2]. This suggests that RUNX2 plays a crucial role in osteogenic differentiation and that the BMP4 pathway is essential for osteoblast differentiation.
+
+ RUNX2 may regulate osteoblast differentiation and autophagy by mediating autophagy-related and osteoblast differentiation-related genes/proteins, as well as the p38MAPK signaling pathway [3].
+
+RUNX2 is required for the expression of major bone matrix protein genes and Tnfsf11 after commitment into osteoblasts in mice [6]. 
+
+In summary, RUNX2 plays a crucial role in regulating osteoblast differentiation, proliferation, and survival, and its dysregulation can lead to bone disorders such as osteoporosis [2][4][6].
+
+## References
+
+- [0] T. Komori. Regulation of Proliferation, Differentiation and Functions of Osteoblasts by Runx2. n.d.. https://www.semanticscholar.org/paper/a9b97b13d50de9869bd2eb8ff35d1dddb43f0d30
+- [1] Xin Qin, Qing Jiang, Kenichi Nagano, T. Moriishi, T. Miyazaki, H. Komori et al.. Runx2 is essential for the transdifferentiation of chondrocytes into osteoblasts. n.d.. https://www.semanticscholar.org/paper/d3066017a258680ef7bc83b7ef77482b36dfb4b6
+- [2] D.-D. Liu, C.-Y. Zhang, Y. Liu, J. Li, Y.-X. Wang, S.-G. Zheng. RUNX2 Regulates Osteoblast Differentiation via the BMP4 Signaling Pathway. n.d.. https://www.semanticscholar.org/paper/9f4077dacb89baf1798213eacc55284d3f4ff876
+- [3] Cheng Ren, Yi-Bo Xu, Hong-Liang Liu, Zhi-Meng Wang, T. Ma, Zhong Li et al.. Effects of runt-related transcription factor 2 (RUNX2) on the autophagy of rapamycin-treated osteoblasts. n.d.. https://www.semanticscholar.org/paper/b58524cb6588a4f0d1d977782e9f16c7fa4b6a82
+- [4] Qi Dong, Hao-Yuan Fu, Wenxiao Li, Xiao-Fang Ji, Ying-Chao Yin, Yi-Ran Zhang et al.. Nuclear farnesoid X receptor protects against bone loss by driving osteoblast differentiation through stabilizing RUNX2. n.d.. https://www.semanticscholar.org/paper/3ff23eddcb3a16bc3216e089c423ed6a84199925
+- [6] Xin Qin, Qing Jiang, H. Komori, Chiharu Sakane, Ryo Fukuyama, Yuki Matsuo et al.. Runt‐related transcription factor‐2 (Runx2) is required for bone matrix protein gene expression in committed osteoblasts in mice. n.d.. https://www.semanticscholar.org/paper/272dc2e7c3c61b6c2a26ecd5c7b3109cff32aec9

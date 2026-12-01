@@ -1,0 +1,7 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+14,High PD-L1 expression in tumor tissues is associated with reduced tumor cell death in response to anti-PD-1 therapy in NSCLC.,[0];[7],Idk,evidence_absent,The passage does not provide evidence comparing tumor cell death by PD-L1 expression after anti-PD-1 therapy.
+21,MUC1-C-induced activation of NF-κB→︀ZEB1 signaling represses the TLR9 (toll-like receptor 9) gene.,[5],Idk,evidence_absent,The cited passage does not discuss MUC1-C signaling or TLR9 repression.
+22,MUC1-C-induced activation of NF-κB→︀ZEB1 signaling represses the IFNG gene.,[5],Idk,evidence_absent,The cited passage does not discuss MUC1-C signaling or IFNG gene repression.
+23,MUC1-C-induced activation of NF-κB→︀ZEB1 signaling represses the MCP-1 (monocyte chemoattractant protein-1) gene.,[5],Idk,evidence_absent,The cited passage does not discuss MUC1-C signaling or MCP-1 repression.
+24,MUC1-C-induced activation of NF-κB→︀ZEB1 signaling represses the GM-CSF gene.,[5],Idk,evidence_absent,The cited passage does not discuss MUC1-C signaling or GM-CSF repression.
+25,"The signature of MUC1-C-induced NF-κB→︀ZEB1 signaling repressing the TLR9, IFNG, MCP-1 and GM-CSF genes is associated with decreases in overall survival.",[5],Idk,evidence_absent,The cited passage does not discuss the repression signature or its association with survival.

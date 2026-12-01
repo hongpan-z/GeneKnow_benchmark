@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+2,MyoD is a transcriptional regulator.,"(Davis et al., 1987)",Idk,overstated,The paper reports MyoD-induced myogenic conversion but does not establish that MyoD directly regulates transcription.

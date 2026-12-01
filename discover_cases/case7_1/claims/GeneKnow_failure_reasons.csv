@@ -1,0 +1,2 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,"During the progenitor-to-AT2 transition, CEBPA is required for NKX2-1 binding at shared genomic sites.",[1],Idk,overstated,"Binding decreased after CEBPA deletion, but the paper did not establish that CEBPA is required during the transition."

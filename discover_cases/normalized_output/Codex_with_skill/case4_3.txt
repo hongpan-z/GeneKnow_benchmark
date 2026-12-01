@@ -1,0 +1,7 @@
+## Synopsis
+
+Mouse genetic evidence places Foxp3 at the center of regulatory T cell biology: mutations or deficiency are associated with Treg paucity and severe autoimmunity, supporting a role for Foxp3-expressing Tregs in dominant immune tolerance and in restraining organ-specific autoimmune responses. [1] The relationship is context dependent: in one mouse study, peripheral Tregs adapted and partly compensated for loss of thymic Treg development on a C57BL/6 background, while an autoimmune-prone NOD background exposed limits to this compensation. [1]
+
+## References
+
+- [1] Yilmazer A, Zevla DM, Malmkvist R, Rodríguez CAB, Undurraga P, Kirgin E, Boernert M, Voehringer D, Kershaw O, Schlenner S, Kretschmer K (2023). [Selective ablation of thymic and peripheral Foxp3 + regulatory T cell development.](https://pubmed.ncbi.nlm.nih.gov/38164128/). Frontiers in immunology. https://doi.org/10.3389/fimmu.2023.1298938

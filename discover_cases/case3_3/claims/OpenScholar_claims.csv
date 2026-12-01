@@ -1,0 +1,24 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"PAX5 has been identified as a crucial transcription factor in the development, differentiation, and function of B cells.",[0],"Is PAX5 a crucial transcription factor in B cell development, differentiation, and function?",Yes,Yes,
+2,The Pax5 gene is essential for B lineage commitment and development.,[0];[6],Is the Pax5 gene essential for B lineage commitment and development?,Yes,Yes,
+3,Mutations of the Pax5 gene are associated with B cell acute lymphoblastic leukemia (B-ALL).,[0];[6],Are Pax5 gene mutations associated with B-cell acute lymphoblastic leukemia (B-ALL)?,Yes,Yes,
+4,The SIRT7 enzyme modulates Pax5 function by deacetylating Pax5 at a specific site.,[0],Does SIRT7 modulate Pax5 function by deacetylating it at a specific site?,Yes,Yes,
+5,SIRT7-mediated deacetylation of Pax5 at a specific site promotes Pax5 protein stability.,[0],Does SIRT7-mediated deacetylation at a specific Pax5 site promote Pax5 protein stability?,Yes,Yes,
+6,SIRT7-mediated deacetylation of Pax5 at a specific site promotes Pax5 transcriptional activity.,[0],Does SIRT7-mediated deacetylation at a specific Pax5 site promote Pax5 transcriptional activity?,Yes,Yes,
+7,PAX5 is a key regulator of the transcriptional program in B cells.,[1];[2],Is PAX5 a key regulator of the transcriptional program in B cells?,Yes,Idk,"PAX5 is essential for B-cell lineage commitment, but its transcriptional program role isn't specified."
+8,PAX5 expression is influenced by interaction with other proteins such as Thy28 and MYH9.,[1];[2],Is PAX5 expression influenced by interactions with proteins such as Thy28 and MYH9?,Yes,Yes,
+9,PAX5 is required for B cell-specific expression of the Pax5 gene.,[1],Is PAX5 required for B cell-specific expression of the Pax5 gene?,Yes,Idk,The passage does not say PAX5 regulates its own expression.
+10,PAX5 dysregulation can lead to B cell dysfunction.,[1],Can PAX5 dysregulation lead to B cell dysfunction?,Yes,Yes,
+11,PAX5 dysregulation can lead to leukemia.,[1],Can PAX5 dysregulation lead to leukemia?,Yes,Idk,The passage does not mention leukemia.
+12,PAX5 is involved in the regulation of Pax5 target genes.,[6],Is PAX5 involved in regulating its target genes?,Yes,Yes,
+13,The C-terminal domain of PAX5 is essential for B cell commitment and development.,[6],Is the PAX5 C-terminal domain essential for B cell commitment and development?,Yes,Yes,
+14,PAX5 interacts with CD74.,[9],Does PAX5 interact with CD74?,Yes,Yes,
+15,CD74 is involved in transcriptional regulation in normal B cells.,[9],Is CD74 involved in transcriptional regulation in normal B cells?,Yes,Yes,
+16,"The interaction between PAX5 and CD74 regulates the expression of tumor-suppressor genes, such as DMTF1.",[9],Does the PAX5–CD74 interaction regulate tumor-suppressor genes such as DMTF1?,Yes,Yes,
+17,The interaction between PAX5 and CD74 may play a role in oncogenic transformation.,[9],May the PAX5–CD74 interaction play a role in oncogenic transformation?,Yes,Yes,
+18,PAX5 has been implicated in the regulation of B cell-specific expression of genes.,[0];[1];[3],Has PAX5 been implicated in regulating B cell-specific gene expression?,Yes,Yes,
+19,The Pax5 gene is required for B cell differentiation and lineage commitment.,[0],Is the Pax5 gene required for B cell differentiation and lineage commitment?,Yes,Yes,
+20,PAX5 is a critical regulator of B cell fate commitment and development.,[6],Is PAX5 a critical regulator of B cell fate commitment and development?,Yes,Yes,
+21,"PAX5 interacts with other transcription factors, such as Ebf1, to regulate chromatin reorganization in B cells.",[5],Does PAX5 interact with transcription factors such as Ebf1 to regulate chromatin reorganization in B cells?,Yes,Idk,The passage does not establish that PAX5 and Ebf1 jointly regulate chromatin reorganization.
+22,"PAX5 interacts with other transcription factors, such as Ebf1, to regulate transcription in B cells.",[5],Does PAX5 interact with transcription factors such as Ebf1 to regulate transcription in B cells?,Yes,Yes,
+23,PAX5 has been implicated in the regulation of Pax5 gene expression in chicken B cells.,[1],Has PAX5 been implicated in regulating Pax5 gene expression in chicken B cells?,Yes,Idk,"The passage implicates Thy28 and MYH9, not PAX5 itself, in regulating Pax5 expression."

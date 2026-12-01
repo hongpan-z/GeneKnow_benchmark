@@ -1,0 +1,9 @@
+## Synopsis
+
+OLIG2 is a lineage regulator rather than only a cell marker: in embryonic mouse spinal cord it is required for oligodendrocyte precursor development, and stage-resolved mouse data show it binding genes whose changing expression is associated with lineage formation and differentiation. [1, 2] Its activity is context dependent: in embryonic fate choice, phosphorylation at S147 is associated with motor-neuron production while dephosphorylation favors oligodendrocyte precursor genesis; an oligodendrocyte-lineage enhancer contributes to Olig2 expression in OPCs. [1, 3] Evidence spans mouse, chick, cultured-cell, and rat OPC systems, and stage-resolved binding plus expression association does not establish direct regulation of every OLIG2-bound gene. The Olig2-E1 study notes that conditional in vivo deletion remains to be tested.
+
+## References
+
+- [1] Li H, de Faria JP, Andrew P, Nitarska J, Richardson WD (2011). [Phosphorylation regulates OLIG2 cofactor choice and the motor neuron-oligodendrocyte fate switch.](https://pubmed.ncbi.nlm.nih.gov/21382552/). Neuron. https://doi.org/10.1016/j.neuron.2011.01.030
+- [2] Wei H, Dong X, You Y, Hai B, Duran RC, Wu X, Kharas N, Wu JQ (2021). [OLIG2 regulates lncRNAs and its own expression during oligodendrocyte lineage formation.](https://pubmed.ncbi.nlm.nih.gov/34172044/). BMC biology. https://doi.org/10.1186/s12915-021-01057-6
+- [3] Fan C, Kim D, An H, Park Y (2023). [Identifying an oligodendrocyte enhancer that regulates Olig2 expression.](https://pubmed.ncbi.nlm.nih.gov/36193754/). Human molecular genetics. https://doi.org/10.1093/hmg/ddac249

@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,KLF4 mediated part of the WNT-suppressive effect of MEX3A depletion in cell and xenograft models.,[1];[2],Idk,overstated,"WNT rescue was reported in cells, but not specifically in xenografts."
+11,"In 5-FU-resistant colon cancer cell lines, KLF4 restoration increased drug sensitivity in association with reduced RAB26 signaling.",[5],No,wrong_fact,KLF4 increased RAB26 expression; the claim incorrectly says sensitivity was associated with reduced RAB26 signaling.

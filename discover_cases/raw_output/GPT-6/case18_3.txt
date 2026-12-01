@@ -1,0 +1,21 @@
+### **Synopsis**
+
+*TCF7L2* (transcription factor 7-like 2) is associated with susceptibility to type 2 diabetes (T2D) and experimentally demonstrated alterations in pancreatic β-cell function. In the Diabetes Prevention Program, individuals carrying the rs7903146 TT genotype had a 1.55-fold higher risk of progression from impaired glucose tolerance to diabetes than CC homozygotes, alongside reduced insulin secretion but not increased insulin resistance (Florez et al., 2006). In human pancreatic islets, *TCF7L2* expression was approximately fivefold higher in donors with T2D, and experimental overexpression reduced glucose-stimulated insulin secretion (Lyssenko et al., 2007). Experimental suppression of *TCF7L2* in rodent β-cell models reduced glucose-stimulated insulin secretion, decreased Munc18-1 and ZnT8 mRNA expression, and impaired insulin granule fusion (da Silva Xavier et al., 2009). Furthermore, individuals carrying rs7903146 risk genotypes exhibited a 50% reduction in β-cell responsiveness to oral glucose and a 30% reduction in the incretin effect, despite comparable circulating GLP-1 and GIP responses to oral glucose (Villareal et al., 2010). These findings document genotype-associated abnormalities in insulin secretion and incretin responsiveness, as well as experimentally demonstrated effects of altered *TCF7L2* expression on β-cell secretory function.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.nejm.org\&sz=32)
+
+New England Journal of Medicine+3
+
+
+
+### **References (APA 7th edition)**
+
+da Silva Xavier, G., Loder, M. K., McDonald, A., Tarasov, A. I., Carzaniga, R., Kronenberger, K., Barg, S., & Rutter, G. A. (2009). TCF7L2 regulates late events in insulin secretion from pancreatic islet beta-cells. *Diabetes, 58*(4), 894–905. [https://doi.org/10.2337/db08-1187](https://doi.org/10.2337/db08-1187?utm_source=chatgpt.com)
+
+Florez, J. C., Jablonski, K. A., Bayley, N., Pollin, T. I., de Bakker, P. I. W., Shuldiner, A. R., Knowler, W. C., Nathan, D. M., & Altshuler, D. (2006). TCF7L2 polymorphisms and progression to diabetes in the Diabetes Prevention Program. *The New England Journal of Medicine, 355*(3), 241–250. [https://doi.org/10.1056/NEJMoa062418](https://doi.org/10.1056/NEJMoa062418?utm_source=chatgpt.com)
+
+Lyssenko, V., Lupi, R., Marchetti, P., Del Guerra, S., Orho-Melander, M., Almgren, P., Sjögren, M., Ling, C., Eriksson, K.-F., Lethagen, Å.-L., Mancarella, R., Berglund, G., Tuomi, T., Nilsson, P., Del Prato, S., & Groop, L. (2007). Mechanisms by which common variants in the TCF7L2 gene increase risk of type 2 diabetes. *Journal of Clinical Investigation, 117*(8), 2155–2163. [https://doi.org/10.1172/JCI30706](https://doi.org/10.1172/JCI30706?utm_source=chatgpt.com)
+
+Villareal, D. T., Robertson, H., Bell, G. I., Patterson, B. W., Tran, H., Wice, B., & Polonsky, K. S. (2010). TCF7L2 variant rs7903146 affects the risk of type 2 diabetes by modulating incretin action. *Diabetes, 59*(2), 479–485. [https://doi.org/10.2337/db09-1169](https://doi.org/10.2337/db09-1169?utm_source=chatgpt.com)
+
+**Evidence scope:** The synopsis is restricted to type 2 diabetes. The cited studies do not establish a single definitive molecular mechanism connecting rs7903146 to diabetes development.

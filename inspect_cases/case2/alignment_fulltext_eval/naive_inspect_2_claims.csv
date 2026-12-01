@@ -1,0 +1,30 @@
+id,claim,question,claim_answer,evidence_answer,answer_note
+1,The passages present PU.1/SPI1 as required for macrophage-lineage development in fish and mammals.,Do the passages present PU.1/SPI1 as required for macrophage-lineage development in fish as well as mammals?,Yes,Yes,
+2,The passages present PU.1/SPI1 as required for microglia maintenance in fish and mammals.,Do the passages present PU.1/SPI1 as required for microglia maintenance in fish as well as mammals?,Yes,Yes,
+3,"In mice, germline disruption of PU.1/SPI1 caused embryonic lethality.",Did germline disruption of PU.1/SPI1 cause embryonic lethality in mice?,Yes,Yes,
+4,"In mice, germline disruption of PU.1/SPI1 caused absence of macrophages, including brain microglia.","Did germline disruption of PU.1/SPI1 eliminate macrophages, including brain microglia, in mice?",Yes,Yes,
+5,Conditional adult deletion of Spi1 in Spi1 Fl/Fl;Cx3cr1 CreER mice drastically reduced IBA1+ microglia at 7 dpi.,Did conditional adult Spi1 deletion drastically reduce IBA1+ microglia at 7 dpi in Spi1 Fl/Fl;Cx3cr1 CreER mice?,Yes,Yes,
+6,Conditional adult deletion of Spi1 in Spi1 Fl/Fl;Cx3cr1 CreER mice indicates that PU.1 is required for adult microglia survival.,Does conditional adult Spi1 deletion in Spi1 Fl/Fl;Cx3cr1 CreER mice indicate that PU.1 is required for adult microglia survival?,Yes,Yes,
+7,Partial PU.1 loss produced mosaic microglia in Spi1 Fl/+;Cx3cr1 CreER mice.,Did partial PU.1 loss produce mosaic microglia in Spi1 Fl/+;Cx3cr1 CreER mice?,Yes,Yes,
+8,The Spi1 KO/+ microglia population in Spi1 Fl/+;Cx3cr1 CreER mice declined by 3.5 mpi.,Did Spi1 KO/+ microglia decline by 3.5 mpi in Spi1 Fl/+;Cx3cr1 CreER mice?,Yes,Yes,
+9,The decline of the Spi1 KO/+ microglia population in Spi1 Fl/+;Cx3cr1 CreER mice indicates that dosage-dependent cell competition regulates microglia maintenance.,Does the Spi1 KO/+ microglia decline indicate that dosage-dependent cell competition regulates microglia maintenance?,Yes,Yes,
+10,"In zebrafish, pu.1-null mutants blocked macrophage development at early stages.",Did pu.1-null mutations block early macrophage development in zebrafish?,Yes,Yes,
+11,"In zebrafish, pu.1-null mutants blocked microglia development at early stages.",Did pu.1-null mutations block early microglia development in zebrafish?,Yes,Yes,
+12,"In zebrafish, a pu.1 KI allele recapitulated endogenous pu.1 expression.",Did a zebrafish pu.1 KI allele recapitulate endogenous pu.1 expression?,Yes,Yes,
+13,"In zebrafish, a pu.1 KI allele labeled embryonic and adult microglia.",Did a zebrafish pu.1 KI allele label embryonic as well as adult microglia?,Yes,Yes,
+14,Conditional ablation of PU.1 in mice caused rapid microglial depletion.,Did conditional PU.1 ablation cause rapid microglial depletion in mice?,Yes,Yes,
+15,Conditional ablation of Pu.1/Spi‑b in zebrafish caused rapid microglial depletion.,Did conditional Pu.1/Spi-b ablation cause rapid microglial depletion in zebrafish?,Yes,Yes,
+16,PU.1 loss downregulated Csf1r.,Did PU.1 loss downregulate Csf1r?,Yes,Idk,"Csf1r downregulation is proposed as a possible cause, not established."
+17,PU.1 loss downregulated anti-apoptotic genes such as BCL2A1.,Did PU.1 loss downregulate anti-apoptotic genes such as BCL2A1?,Yes,Idk,"Loss of anti-apoptotic genes is proposed as a possible cause, not established."
+18,PU.1 loss abolished other cell-integrity genes.,Did PU.1 loss abolish expression of cell-integrity genes?,Yes,Idk,"Absence of cell-integrity genes is proposed as a possibility, not established."
+19,PU.1 remained highly expressed after microglial terminal differentiation.,Did PU.1 remain highly expressed after microglial terminal differentiation?,Yes,Yes,
+20,ChIP-Seq in BV2 cells identified thousands of PU.1 targets.,Did ChIP-Seq in BV2 cells identify thousands of PU.1 targets?,Yes,Yes,
+21,PU.1 siRNA reduced microglial viability in mixed human glial culture.,Did PU.1 siRNA reduce microglial viability in mixed human glial culture?,Yes,Yes,
+22,PU.1 siRNA reduced microglial Aβ42 phagocytosis in mixed human glial culture.,Did PU.1 siRNA reduce microglial Aβ42 phagocytosis in mixed human glial culture?,Yes,Yes,
+23,ER-retained inactivation of one or two SPI1 copies did not affect alveolar macrophage viability.,Did ER-retained inactivation of one to two SPI1 copies leave alveolar macrophage viability unaffected?,Yes,Yes,
+24,One study attributed the lack of an effect of ER-retained inactivation of one or two SPI1 copies on alveolar macrophage viability to ER leakiness.,Did one study attribute the lack of an alveolar macrophage viability effect to ER leakiness?,Yes,Idk,"The passage proposes ER leakiness as a possible explanation, not an established cause."
+25,Human SPI1-expression–altering SNPs associate with Alzheimer’s disease.,Are human SPI1-expression-altering SNPs associated with Alzheimer’s disease?,Yes,Yes,
+26,Conditional or pharmacological PU.1 inhibition in an AD mouse model ameliorated neuroinflammation.,Did PU.1 inhibition ameliorate neuroinflammation in an AD mouse model?,Yes,Yes,
+27,Conditional or pharmacological PU.1 inhibition in an AD mouse model prevented microgliosis.,Did PU.1 inhibition prevent microgliosis in an AD mouse model?,Yes,Yes,
+28,Conditional or pharmacological PU.1 inhibition in an AD mouse model improved cognition.,Did PU.1 inhibition improve cognition in an AD mouse model?,Yes,Yes,
+29,The passages state that whether PU.1 directly regulates microglial survival in vivo remains to be revisited.,Do the passages say that whether PU.1 directly regulates microglial survival in vivo remains to be revisited?,Yes,Yes,

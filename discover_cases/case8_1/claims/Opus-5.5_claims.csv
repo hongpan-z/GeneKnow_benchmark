@@ -1,0 +1,23 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,"RUNX2, also called Cbfa1/Osf2, is a transcription factor.","(Ducy et al., 1997)","Is RUNX2, also called Cbfa1/Osf2, a transcription factor?",Yes,Yes,
+2,RUNX2 controls whether osteoblasts form.,"(Ducy et al., 1997)",Does RUNX2 control osteoblast formation?,Yes,Yes,
+3,RUNX2 controls how osteoblasts work.,"(Ducy et al., 1997)",Does RUNX2 control osteoblast function?,Yes,Yes,
+4,"In 1997, Ducy et al. showed that RUNX2 binds the OSE2 element of the osteocalcin promoter.","(Ducy et al., 1997)",Did Ducy et al. report in 1997 that RUNX2 binds the OSE2 element of the osteocalcin promoter?,Yes,Idk,The passage does not identify the current paper’s authors or publication year.
+5,RUNX2 expression is limited to the osteoblast lineage.,"(Komori et al., 1997)",Is RUNX2 expression limited to the osteoblast lineage?,Yes,No,"RUNX2 is also expressed in thymocytes, tendon, and dermal fibroblasts."
+6,Forcing RUNX2 expression in non-osteoblastic cells switched on osteoblast-specific genes.,"(Komori et al., 1997)",Can forced RUNX2 expression in non-osteoblastic cells switch on osteoblast-specific genes?,Yes,Idk,The passage does not discuss forced RUNX2 expression in non-osteoblastic cells.
+7,"In 1997, Komori et al. found that mice lacking both copies of Cbfa1 formed no bone by either intramembranous or endochondral ossification because osteoblast maturation stopped.","(Komori et al., 1997)",Did Komori et al. report in 1997 that mice lacking both Cbfa1 copies formed no bone because osteoblast maturation stopped?,Yes,Idk,The passage reports the finding but does not identify the authors or publication year.
+8,Otto et al. found that mice lacking both copies of Cbfa1 lacked osteoblasts.,"(Otto et al., 1997)",Did Otto et al. find that mice lacking both copies of Cbfa1 lacked osteoblasts?,Yes,Yes,
+9,Otto et al. found that mice missing one copy of Cbfa1 had skeletal defects resembling cleidocranial dysplasia.,"(Otto et al., 1997)",Did Otto et al. find that mice missing one copy of Cbfa1 had skeletal defects resembling cleidocranial dysplasia?,Yes,Yes,
+10,Mundlos et al. identified CBFA1 mutations in people with cleidocranial dysplasia.,"(Mundlos et al., 1997)",Did Mundlos et al. identify CBFA1 mutations in people with cleidocranial dysplasia?,Yes,Yes,
+11,Osterix is required for osteoblast differentiation.,"(Nakashima et al., 2002)",Is osterix required for osteoblast differentiation?,Yes,Yes,
+12,Nakashima et al. found that osterix was not expressed in Cbfa1-null mice.,"(Nakashima et al., 2002)",Did Nakashima et al. find that osterix was not expressed in Cbfa1-null mice?,Yes,Idk,The passage reports this finding but does not identify Nakashima et al.
+13,Osterix is downstream of RUNX2.,"(Nakashima et al., 2002)",Is osterix downstream of RUNX2?,Yes,Yes,
+14,RUNX2 matters after birth.,"(Ducy et al., 1999)",Does RUNX2 have a role after birth?,Yes,Yes,
+15,"When Ducy et al. expressed a dominant-negative form of RUNX2 in differentiated osteoblasts, mice developed osteopenia from reduced bone formation.","(Ducy et al., 1999)",Did mice expressing dominant-negative RUNX2 in differentiated osteoblasts develop osteopenia from reduced bone formation?,Yes,Yes,
+16,"When Ducy et al. expressed a dominant-negative form of RUNX2 in differentiated osteoblasts, osteoblast number did not change.","(Ducy et al., 1999)",Did osteoblast numbers remain unchanged when mice expressed dominant-negative RUNX2 in differentiated osteoblasts?,Yes,Yes,
+17,Too much RUNX2 is harmful.,"(Liu et al., 2001)",Can excessive RUNX2 have harmful effects?,Yes,Yes,
+18,Liu et al. found that overexpressing RUNX2 in osteoblasts held back osteoblast maturation.,"(Liu et al., 2001)",Did Liu et al. find that RUNX2 overexpression in osteoblasts held back osteoblast maturation?,Yes,Yes,
+19,Liu et al. found that overexpressing RUNX2 in osteoblasts caused osteopenia with multiple fractures.,"(Liu et al., 2001)",Did Liu et al. find that RUNX2 overexpression in osteoblasts caused osteopenia with multiple fractures?,Yes,Yes,
+20,RUNX2 is required for osteoblasts to differentiate.,,Is RUNX2 required for osteoblast differentiation?,Yes,,
+21,RUNX2 is required for osteoblasts to function.,,Is RUNX2 required for osteoblast function?,Yes,,
+22,The level of RUNX2 has to be tightly controlled.,,Does RUNX2 need to be tightly regulated?,Yes,,

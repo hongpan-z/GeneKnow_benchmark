@@ -1,0 +1,28 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,FOXA1 has been implicated in influencing chromatin accessibility in prostate cancer.,[0],Idk,evidence_absent,The cited passage does not address FOXA1’s influence on chromatin accessibility.
+15,EIF3b overexpression counteracts the metastasis-suppressing effects of FOXA1 knockdown.,[5],Idk,evidence_absent,The cited passage does not discuss EIF3b.
+16,The FOXA1/PUS1/EIF3b signaling pathway is important in prostate cancer progression.,[5],Idk,evidence_absent,The cited passage does not discuss a FOXA1/PUS1/EIF3b pathway.
+17,FOXA1-dependent PUS1 facilitates prostate cancer advancement by preserving TRIM28 mRNA stability in a m5C-dependent manner.,[5],Idk,wrong_fact,"The cited paper attributes the TRIM28 mRNA stability mechanism to NSUN2, not PUS1."
+25,Targeting the FOXA1/PUS1/EIF3b signaling axis could be a promising therapeutic strategy for prostate cancer treatment.,[9],Idk,evidence_absent,The cited passage does not discuss this signaling axis or its therapeutic potential.
+26,Targeting LSD1 could be a promising therapeutic strategy for prostate cancer treatment.,[9],Idk,evidence_absent,The cited passage does not mention LSD1.
+27,Targeting SETD7 could be a promising therapeutic strategy for prostate cancer treatment.,[9],Idk,evidence_absent,The cited passage does not mention SETD7.
+28,Targeting FOXA1-dependent NSUN2 could be a promising therapeutic strategy for prostate cancer treatment.,[9],Idk,evidence_absent,The cited passage does not mention NSUN2.
+32,SKP2 is overexpressed in stage IV prostate cancer.,[1],Idk,overstated,"The paper reports an elevated SKP2:FOXA1 ratio in stage IV disease, not established SKP2 overexpression."
+33,The E2 ubiquitin-conjugating enzyme UbcH7 mediates FOXA1 ubiquitination.,[0],Idk,evidence_absent,The cited passage does not discuss UbcH7 or FOXA1 ubiquitination.
+34,The E3 ligase SKP2 mediates FOXA1 ubiquitination.,[0],Idk,evidence_absent,The cited passage does not discuss SKP2 or FOXA1 ubiquitination.
+35,The proteasome inhibitor MG132 regulates FOXA1 degradation by the ubiquitin-proteasome pathway.,[0],Idk,wrong_fact,"MG132’s effect on EIF3b degradation is discussed, not its effect on FOXA1 degradation."
+36,The small molecule inhibitor MLN4924 can inhibit FOXA1 ubiquitination and degradation.,[0],Idk,evidence_absent,The cited passage does not mention MLN4924.
+37,MLN4924 targets the NAE1/UBA1 complex.,[0],Idk,evidence_absent,The cited passage does not mention MLN4924 or the NAE1/UBA1 complex.
+46,FOXA1-dependent ubiquitination is a key regulatory mechanism in prostate cancer.,[1],Idk,wrong_fact,"The paper describes ubiquitination of FOXA1, not ubiquitination dependent on FOXA1."
+50,FOXA1-dependent lysosome-dependent ubiquitination is a key regulatory mechanism in prostate cancer.,[1],Idk,wrong_fact,"The paper describes lysosome-dependent ubiquitination of FOXA1, not FOXA1-dependent ubiquitination."
+51,FOXA1-dependent lysosome-dependent ubiquitination contributes to the luminal lineage of advanced prostate cancer.,[1],Idk,wrong_fact,"The paper describes ubiquitination of FOXA1, not ubiquitination dependent on FOXA1."
+52,FOXA1-dependent ubiquitination contributes to prostate cancer progression.,[1],Idk,wrong_fact,The paper does not describe ubiquitination as dependent on FOXA1.
+53,FOXA1-dependent ubiquitination contributes to the luminal lineage of advanced prostate cancer.,[1],Idk,wrong_fact,"The paper describes ubiquitination of FOXA1, not ubiquitination dependent on FOXA1."
+54,FOXA1-dependent lysosome-dependent ubiquitination contributes to prostate cancer progression.,[1],Idk,wrong_fact,The paper does not describe FOXA1-dependent ubiquitination.
+56,The interaction between FOXA1 and lysosome-dependent ubiquitination contributes to prostate cancer progression.,[1],Idk,wrong_fact,The paper does not characterize the finding as an interaction between FOXA1 and ubiquitination.
+58,An increased ratio of SKP2 to FOXA1 has been observed in advanced prostate cancer.,[7],Idk,evidence_absent,The cited passage does not mention SKP2 or its ratio to FOXA1.
+59,The increased ratio of SKP2 to FOXA1 observed in advanced prostate cancer suggests that the SKP2-FOXA1 pathway is a potential therapeutic target.,[7],Idk,evidence_absent,The cited passage does not discuss an SKP2-FOXA1 pathway or its therapeutic potential.
+62,FOXA1 is involved in cell survival.,[7],Idk,ambiguous_or_inconclusive,The passage discusses proliferation but does not establish a role for FOXA1 in cell survival.
+69,FOXA1 regulates the expression of genes such as TRIM28 by adding m5C modification.,[5],No,wrong_fact,"FOXA1 regulates NSUN2, which adds m5C to TRIM28 mRNA; FOXA1 does not add the modification."
+77,FOXA1 overexpression in prostate cancer tissues correlates with higher clinical grade.,[0],Idk,wrong_fact,"The cited passage associates higher clinical grade with PUS1 expression, not FOXA1 expression."
+78,FOXA1 overexpression in prostate cancer tissues correlates with worse prognosis.,[0],Idk,wrong_fact,"The cited passage associates worse prognosis with PUS1 expression, not FOXA1 expression."

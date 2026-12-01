@@ -1,0 +1,19 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,MYOD1 is a central myogenic regulator.,[1],Is MYOD1 a central myogenic regulator?,Yes,Yes,
+2,MYOD1 helps commit myoblasts to differentiation.,[1],Does MYOD1 help commit myoblasts to differentiation?,Yes,Yes,
+3,MYOD1 helps commit myoblasts to cell-cycle exit.,[1],Does MYOD1 help commit myoblasts to cell-cycle exit?,Yes,Idk,"The passage describes prevention of S-phase entry, not cell-cycle exit."
+4,"In mouse muscle progenitors and stem cells, MyoD directly promotes Dll1 transcription.",[2],Does MyoD directly promote Dll1 transcription in mouse muscle progenitors and stem cells?,Yes,Yes,
+5,"In mouse muscle progenitors and stem cells, MyoD's direct promotion of Dll1 transcription connects the myogenic program with Notch-mediated control of stem-cell self-renewal and differentiation.",[2],Does MyoD's direct promotion of Dll1 connect myogenesis with Notch-mediated stem-cell regulation in mice?,Yes,Yes,
+6,The reported Dll1 oscillations in mouse muscle progenitors and stem cells depend chiefly on Hes1.,[2],Do reported Dll1 oscillations in mouse muscle progenitors and stem cells depend chiefly on Hes1?,Yes,Yes,
+7,Loss of TAFAZZIN in C2C12 myoblasts reduced MyoD1.,[1],Did TAFAZZIN loss reduce MyoD1 in C2C12 myoblasts?,Yes,Yes,
+8,Loss of TAFAZZIN in C2C12 myoblasts blocked myogenesis.,[1],Did TAFAZZIN loss block myogenesis in C2C12 myoblasts?,Yes,Yes,
+9,Exogenous MyoD1 restored the MHC readout following loss of TAFAZZIN in C2C12 myoblasts.,[1],Did exogenous MyoD1 restore the MHC readout after TAFAZZIN loss in C2C12 myoblasts?,Yes,Yes,
+10,The rescue of the MHC readout by exogenous MyoD1 following loss of TAFAZZIN is specific to the C2C12 in-vitro model.,[1],Is the MyoD1 rescue of the MHC readout after TAFAZZIN loss specific to the C2C12 in-vitro model?,Yes,Idk,The passage does not establish whether the rescue is exclusive to C2C12 cells.
+11,"In C2C12 experiments, Myod1 levels were linked with differentiation outcomes.",[3];[4],Were Myod1 levels linked with differentiation outcomes in C2C12 experiments?,Yes,Yes,
+12,"In C2C12 experiments, Myod1 was reduced after Foxo3 knockdown.",[3];[4],Was Myod1 reduced after Foxo3 knockdown in C2C12 experiments?,Yes,Yes,
+13,"In C2C12 experiments, MyoD1 was increased after keratocan overexpression.",[3];[4],Was MyoD1 increased after keratocan overexpression in C2C12 experiments?,Yes,Yes,
+14,The C2C12 experiments do not by themselves show that MYOD1 mediates the effects of Foxo3 knockdown.,[3];[4],Do the C2C12 experiments alone fail to show that MYOD1 mediates Foxo3-knockdown effects?,Yes,Yes,
+15,The C2C12 experiments do not by themselves show that MYOD1 mediates the effects of keratocan overexpression.,[3];[4],Do the C2C12 experiments alone fail to show that MYOD1 mediates keratocan-overexpression effects?,Yes,Yes,
+16,Forced MyoD1 expression shifted BC3H-1 mouse muscle cells toward long multinucleated myotubes.,[5],Did forced MyoD1 expression shift BC3H-1 mouse muscle cells toward long multinucleated myotubes?,Yes,Yes,
+17,The sarcomeric myosin heavy-chain isoform pattern remained unchanged after forced MyoD1 expression in BC3H-1 mouse muscle cells.,[5],Did the sarcomeric myosin heavy-chain isoform pattern remain unchanged after forced MyoD1 expression in BC3H-1 cells?,Yes,Yes,
+18,Morphology and contractile-protein isoform pattern can be distinct outcomes.,[5],Can morphology and contractile-protein isoform pattern be distinct outcomes?,Yes,Yes,

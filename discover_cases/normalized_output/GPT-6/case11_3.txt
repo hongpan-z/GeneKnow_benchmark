@@ -1,0 +1,22 @@
+## Synopsis
+
+NOTCH1 has experimentally demonstrated roles in leukemia development, proliferation, and survival, with distinct effects across leukemia subtypes. In human T-cell acute lymphoblastic leukemia (T-ALL), activating NOTCH1 mutations affecting the heterodimerization or PEST domains were identified in more than 50% of cases examined (Weng et al., 2004).
+
+Transplantation of murine bone marrow cells expressing truncated, activated NOTCH1 induced clonal immature T-cell leukemia in approximately half of recipient mice, demonstrating its oncogenic activity in this experimental model (Pear et al., 1996).
+
+In T-ALL cells, NOTCH1 directly regulates MYC transcription and promotes leukemic cell growth through a transcriptional regulatory network involving MYC (Palomero et al., 2006).
+
+Furthermore, experimental restoration of MYC expression rescued multiple NOTCH1-dependent T-ALL cell lines from the effects of NOTCH signaling withdrawal (Weng et al., 2006).
+
+In chronic lymphocytic leukemia (CLL), silencing NOTCH1 increased apoptosis and reduced levels of the antiapoptotic protein MCL-1 (Rosati et al., 2015).
+
+Conversely, in acute myeloid leukemia (AML), experimental expression of activated intracellular NOTCH1 inhibited cellular proliferation and induced apoptosis, accompanied by decreased BCL-2 and increased p53 protein levels. Activated NOTCH1 also suppressed AML growth in an in vivo experimental model (Kannan et al., 2013).
+
+## References
+
+- De Falco, F., Sabatini, R., Del Papa, B., Falzetti, F., Di Ianni, M., Sportoletti, P., Baldoni, S., Screpanti, I., Marconi, P., & Rosati, E. (2015). Notch signaling sustains the expression of Mcl-1 and the activity of eIF4E to promote cell survival in CLL. *Oncotarget, 6*(18), 16559–16572. [https://doi.org/10.18632/oncotarget.4116](https://doi.org/10.18632/oncotarget.4116?utm_source=chatgpt.com)
+- Kannan, S., Sutphin, R. M., Hall, M. G., Golfman, L. S., Fang, W., Nolo, R. M., Akers, L. J., Hammitt, R. A., McMurray, J. S., Kornblau, S. M., Melnick, A. M., Figueroa, M. E., & Zweidler-McKay, P. A. (2013). Notch activation inhibits AML growth and survival: A potential therapeutic approach. *Journal of Experimental Medicine, 210*(2), 321–337. [https://doi.org/10.1084/jem.20121527](https://doi.org/10.1084/jem.20121527?utm_source=chatgpt.com)
+- Palomero, T., Lim, W. K., Odom, D. T., Sulis, M. L., Real, P. J., Margolin, A., Barnes, K. C., O’Neil, J., Neuberg, D., Weng, A. P., Aster, J. C., Sigaux, F., Soulier, J., Look, A. T., Young, R. A., Califano, A., & Ferrando, A. A. (2006). NOTCH1 directly regulates c-MYC and activates a feed-forward-loop transcriptional network promoting leukemic cell growth. *Proceedings of the National Academy of Sciences, 103*(48), 18261–18266. [https://doi.org/10.1073/pnas.0606108103](https://doi.org/10.1073/pnas.0606108103?utm_source=chatgpt.com)
+- Pear, W. S., Aster, J. C., Scott, M. L., Hasserjian, R. P., Soffer, B., Sklar, J., & Baltimore, D. (1996). Exclusive development of T cell neoplasms in mice transplanted with bone marrow expressing activated Notch alleles. *Journal of Experimental Medicine, 183*(5), 2283–2291. [https://doi.org/10.1084/jem.183.5.2283](https://doi.org/10.1084/jem.183.5.2283?utm_source=chatgpt.com)
+- Weng, A. P., Ferrando, A. A., Lee, W., Morris, J. P., IV, Silverman, L. B., Sanchez-Irizarry, C., Blacklow, S. C., Look, A. T., & Aster, J. C. (2004). Activating mutations of NOTCH1 in human T cell acute lymphoblastic leukemia. *Science, 306*(5694), 269–271. [https://doi.org/10.1126/science.1102160](https://doi.org/10.1126/science.1102160?utm_source=chatgpt.com)
+- Weng, A. P., Millholland, J. M., Yashiro-Ohtani, Y., Arcangeli, M. L., Lau, A., Wai, C., Del Bianco, C., Rodriguez, C. G., Sai, H., Tobias, J., Li, Y., Wolfe, M. S., Shachaf, C., Felsher, D., Blacklow, S. C., Pear, W. S., & Aster, J. C. (2006). c-Myc is an important direct target of Notch1 in T-cell acute lymphoblastic leukemia/lymphoma. *Genes & Development, 20*(15), 2096–2109. [https://doi.org/10.1101/gad.1450406](https://doi.org/10.1101/gad.1450406?utm_source=chatgpt.com)

@@ -1,0 +1,14 @@
+Krüppel-like factor 4 (KLF4) functions as a crucial tumor suppressor in colorectal cancer (CRC) by regulating cell proliferation, metastasis, and intestinal homeostasis. In the context of CRC, KLF4 actively inhibits cancer cell proliferation, a physiological process demonstrated to be dependent on NDRG2 signaling pathways (Ma et al., 2017). Furthermore, KLF4 negatively interacts with β-catenin to maintain normal intestinal homeostasis and functionally repress tumor formation (Zhang et al., 2006). The loss of KLF4 expression in colorectal cancer is clinically significant; it is directly associated with the promotion of epithelial-mesenchymal transition (EMT), a primary cellular mechanism driving cancer cell metastasis (Agbo et al., 2019). Consequently, diminished KLF4 expression serves as a robust and independent prognostic predictor of poor overall survival and increased rates of disease recurrence in colon cancer patients (Patel et al., 2010). Together, these clinical and molecular findings explicitly establish KLF4 as a negative regulator of colorectal tumorigenesis and a critical biomarker for assessing CRC progression.
+
+**References**
+Agbo, K. C., Huang, J. Z., Ghaleb, A. M., Williams, J. L., Shroyer, K. R., Bialkowska, A. B., & Yang, V. W. (2019). Loss of the Krüppel-like factor 4 tumor suppressor is associated with epithelial-mesenchymal transition in colorectal cancer. *Journal of Cancer Metastasis and Treatment*, *2019*. [https://doi.org/10.20517/2394-4722.2019.35](https://doi.org/10.20517/2394-4722.2019.35)
+Cited by: 18
+
+Ma, Y., Wu, L., Liu, X., Xu, Y., Shi, W., Liang, Y., Yao, L., Zheng, J., & Zhang, J. (2017). KLF4 inhibits colorectal cancer cell proliferation dependent on NDRG2 signaling. *Oncology Reports*, *38*, 975–984. [https://doi.org/10.3892/or.2017.5736](https://doi.org/10.3892/or.2017.5736)
+Cited by: 69
+
+Patel, N. V., Ghaleb, A. M., Nandan, M. O., & Yang, V. W. (2010). Expression of the Tumor Suppressor Krüppel-Like Factor 4 as a Prognostic Predictor for Colon Cancer. *Cancer Epidemiology, Biomarkers & Prevention*, *19*, 2631–2638. [https://doi.org/10.1158/1055-9965.epi-10-0677](https://doi.org/10.1158/1055-9965.epi-10-0677)
+Cited by: 101
+
+Zhang, W., Chen, X., Kato, Y., Evans, P. M., Yuan, S., Yang, J., Rychahou, P. G., Yang, V. W., He, X., Evers, B. M., & Liu, C. (2006). Novel Cross Talk of Krüppel-Like Factor 4 and β-Catenin Regulates Normal Intestinal Homeostasis and Tumor Repression. *Molecular and Cellular Biology*, *26*(6), 2055–2064. [https://doi.org/10.1128/mcb.26.6.2055-2064.2006](https://doi.org/10.1128/mcb.26.6.2055-2064.2006)
+Cited by: 187

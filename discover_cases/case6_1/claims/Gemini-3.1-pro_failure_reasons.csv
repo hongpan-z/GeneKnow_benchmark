@@ -1,0 +1,4 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+8,Direct in vivo astrocyte-to-neuron conversion induced by ectopic AAV-mediated NEUROD1 expression following ischemic injury promotes functional recovery by generating new neurons capable of extending long-range axon projections along preexisting pathways.,"(Chen et al., 2020)",Idk,overstated,The paper does not establish that long-range projections caused functional recovery.
+10,The neurogenic properties of NEUROD1 are extensively leveraged for brain repair.,"(Huang et al., 2011)",Idk,evidence_absent,The cited passage does not discuss brain repair applications.
+12,"In neuroblastoma tumorigenesis, NEUROD1 downregulates the neuronal repellent factor Slit2 to promote tumor formation.","(Huang et al., 2011)",Idk,overstated,The paper does not establish that Slit2 suppression promotes tumor formation.

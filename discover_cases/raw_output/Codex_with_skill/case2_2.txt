@@ -1,0 +1,9 @@
+# PU.1 in macrophage biology
+
+## Synopsis
+
+No supported synthesis could be established from the available evidence. No claim is included because no full-text passages could be retrieved and inspected. Five PMC candidates were selected, but all fetches failed technically (PMC S3 tunnel 403; Europe PMC HTTP 500); abstract-level search results suggested a macrophage lineage and state-regulatory role for PU.1, but abstracts were not accepted as evidence under this run's declared access policy.
+
+## References
+
+No references were cited.

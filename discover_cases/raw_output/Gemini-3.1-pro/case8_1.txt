@@ -1,0 +1,12 @@
+Forced expression of the transcription factor RUNX2 in non-osteoblastic cells is sufficient to induce the expression of principal osteoblast-specific genes, establishing its direct role as a primary transcriptional activator of osteoblast differentiation (Ducy et al., 1997). In addition to initiating cellular maturation, RUNX2 is also required for the proliferation of osteoblast progenitors; it drives this expansion by regulating the expression of specific fibroblast growth factor receptors, notably Fgfr2 and Fgfr3 (Kawane et al., 2018). Furthermore, maintaining the full genetic dosage of RUNX2 is strictly essential for preserving normal osteoblast activity and bone formation *in vivo*, as demonstrated when mechanical unloading stimuli suppress osteoblast function and bone formation in deficient models (Salingcarnboriboon et al., 2006). For further molecular mapping of these osteogenic pathways, please refer to the Gene-context relationship file.
+
+**References**
+
+Ducy, P., Zhang, R., Geoffroy, V., Ridall, A. L., & Karsenty, G. (1997). Osf2/Cbfa1: A transcriptional activator of osteoblast differentiation. *Cell*, *89*(5), 747–754. [https://doi.org/10.1016/s0092-8674(00)80257-3](https://doi.org/10.1016/s0092-8674(00)80257-3)
+Cited by: 5662
+
+Kawane, T., Qin, X., Jiang, Q., Miyazaki, T., Komori, H., Yoshida, C. A., Matsuura-Kawata, V. K. d. S., Sakane, C., Matsuo, Y., Nagai, K., Maeno, T., Date, Y., Nishimura, R., & Komori, T. (2018). Runx2 is required for the proliferation of osteoblast progenitors and induces proliferation by regulating Fgfr2 and Fgfr3. *Scientific Reports*, *8*. [https://doi.org/10.1038/s41598-018-31853-0](https://doi.org/10.1038/s41598-018-31853-0)
+Cited by: 235
+
+Salingcarnboriboon, R., Tsuji, K., Komori, T., Nakashima, K., Ezura, Y., & Noda, M. (2006). Runx2 Is a Target of Mechanical Unloading to Alter Osteoblastic Activity and Bone Formation in Vivo. *Endocrinology*, *147*(5), 2296–2305. [https://doi.org/10.1210/en.2005-1020](https://doi.org/10.1210/en.2005-1020)
+Cited by: 75

@@ -1,0 +1,19 @@
+## Synopsis
+
+Forkhead box A1 (FOXA1) regulates androgen receptor (AR) signaling, proliferation, and metastatic behavior in prostate cancer experimental models. In LNCaP-1F5 and VCaP prostate cancer cells, FOXA1 depletion redistributed AR-binding sites across chromatin, demonstrating that FOXA1 facilitates AR recruitment to certain genomic regions while restricting it at others (Sahu et al., 2011).
+
+In LNCaP cells, FOXA1 knockdown reduced AR transcriptional activity, suppressed proliferation, and induced G0/G1 cell-cycle arrest (Imamura et al., 2012).
+
+FOXA1 depletion also increased insulin-like growth factor binding protein 3 (IGFBP-3) expression, reduced MAPK and AKT phosphorylation, and increased p21 and p27 expression; simultaneous IGFBP-3 depletion significantly reversed the antiproliferative effect (Imamura et al., 2012).
+
+Jin et al. (2013) demonstrated that FOXA1 promoted AR-dependent cellular proliferation while suppressing cellular motility and epithelial-to-mesenchymal transition independently of AR signaling. Furthermore, FOXA1 inhibited metastasis in orthotopic prostate cancer mouse models, whereas recurrent FOXA1 mutants exhibited reduced capacity to suppress cellular motility (Jin et al., 2013).
+
+Clinical tissue analyses identified significantly higher FOXA1 expression in prostate tumors than in normal prostate tissues, with expression correlating with Gleason scores and prostate-specific antigen levels (Imamura et al., 2012).
+
+Elevated FOXA1 protein expression in primary prostate tumors was also associated with unfavorable disease outcomes in an independently examined patient cohort (Sahu et al., 2011).
+
+## References
+
+- Imamura, Y., Sakamoto, S., Endo, T., Utsumi, T., Fuse, M., Suyama, T., Kawamura, K., Imamoto, T., Yano, K., Uzawa, K., Nihei, N., Suzuki, H., Mizokami, A., Ueda, T., Seki, N., Tanzawa, H., & Ichikawa, T. (2012). FOXA1 promotes tumor progression in prostate cancer via the insulin-like growth factor binding protein 3 pathway. *PLOS ONE, 7*(8), e42456. [https://doi.org/10.1371/journal.pone.0042456](https://doi.org/10.1371/journal.pone.0042456?utm_source=chatgpt.com)
+- Jin, H.-J., Zhao, J. C., Ogden, I., Bergan, R. C., & Yu, J. (2013). Androgen receptor-independent function of FoxA1 in prostate cancer metastasis. *Cancer Research, 73*(12), 3725–3736. [https://doi.org/10.1158/0008-5472.CAN-12-3468](https://doi.org/10.1158/0008-5472.CAN-12-3468?utm_source=chatgpt.com)
+- Sahu, B., Laakso, M., Ovaska, K., Mirtti, T., Lundin, J., Rannikko, A., Sankila, A., Turunen, J.-P., Lundin, M., Konsti, J., Vesterinen, T., Nordling, S., Kallioniemi, O., Hautaniemi, S., & Jänne, O. A. (2011). Dual role of FoxA1 in androgen receptor binding to chromatin, androgen signalling and prostate cancer. *The EMBO Journal, 30*(19), 3962–3976. [https://doi.org/10.1038/emboj.2011.328](https://doi.org/10.1038/emboj.2011.328?utm_source=chatgpt.com)

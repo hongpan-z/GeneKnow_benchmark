@@ -1,0 +1,20 @@
+## Synopsis
+
+NEUROD1 (NeuroD1) is a basic helix-loop-helix transcription factor experimentally demonstrated to regulate neuronal differentiation, maturation, and survival in specific vertebrate models. In *Xenopus* embryos, ectopic NeuroD expression induced premature differentiation of neuronal precursors and converted presumptive epidermal cells into neurons (Lee et al., 1995).
+
+In adult mice, conditional deletion of Neurod1 in neural stem cells significantly reduced the number of newly generated neurons in the hippocampus and olfactory bulb, demonstrating its requirement for neuronal survival and maturation in these populations (Gao et al., 2009).
+
+Additionally, Neurod1 overexpression in cultured neural progenitors increased the proportion of cells expressing the neuronal marker Tuj1 (Gao et al., 2009).
+
+During postnatal mouse olfactory neurogenesis, NeuroD1 overexpression induced neuronal branching and increased the expression of neuronal markers NeuN and MAP2, whereas NeuroD1 knockdown impaired terminal differentiation of periglomerular interneurons (Boutin et al., 2010).
+
+Mechanistically, NeuroD1 was demonstrated to bind regulatory regions of epigenetically silenced neuronal genes, increase chromatin accessibility, and activate their transcription during experimentally induced neuronal differentiation (Pataskar et al., 2016). Furthermore, transient NeuroD1 expression produced sustained activation of target neuronal genes through persistent epigenetic modifications (Pataskar et al., 2016).
+
+These findings establish functional roles for NEUROD1 in the experimentally examined neuronal populations without establishing a universal requirement across all neuronal subtypes.
+
+## References
+
+- Boutin, C., Hardt, O., de Chevigny, A., Coré, N., Goebbels, S., Seidenfaden, R., Bosio, A., & Cremer, H. (2010). NeuroD1 induces terminal neuronal differentiation in olfactory neurogenesis. *Proceedings of the National Academy of Sciences, 107*(3), 1201–1206. [https://doi.org/10.1073/pnas.0909015107](https://doi.org/10.1073/pnas.0909015107?utm_source=chatgpt.com)
+- Gao, Z., Ure, K., Ables, J. L., Lagace, D. C., Nave, K.-A., Goebbels, S., Eisch, A. J., & Hsieh, J. (2009). Neurod1 is essential for the survival and maturation of adult-born neurons. *Nature Neuroscience, 12*(9), 1090–1092. [https://doi.org/10.1038/nn.2385](https://doi.org/10.1038/nn.2385?utm_source=chatgpt.com)
+- Lee, J. E., Hollenberg, S. M., Snider, L., Turner, D. L., Lipnick, N., & Weintraub, H. (1995). Conversion of Xenopus ectoderm into neurons by NeuroD, a basic helix-loop-helix protein. *Science, 268*(5212), 836–844. [https://doi.org/10.1126/science.7754368](https://doi.org/10.1126/science.7754368?utm_source=chatgpt.com)
+- Pataskar, A., Jung, J., Smialowski, P., Noack, F., Calegari, F., Straub, T., & Tiwari, V. K. (2016). NeuroD1 reprograms chromatin and transcription factor landscapes to induce the neuronal program. *The EMBO Journal, 35*(1), 24–45. [https://doi.org/10.15252/embj.201591206](https://doi.org/10.15252/embj.201591206?utm_source=chatgpt.com)

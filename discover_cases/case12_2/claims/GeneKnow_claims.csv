@@ -1,0 +1,17 @@
+id,claim,citation,question,claim_answer,paper_answer,answer_note
+1,PD-1 serves as an immune checkpoint in melanoma.,[1];[2];[3];[4],Does PD-1 serve as an immune checkpoint in melanoma?,Yes,Yes,
+2,PD-1 serves as a therapeutic target in melanoma.,[1];[2];[3];[4],Does PD-1 serve as a therapeutic target in melanoma?,Yes,Yes,
+3,"In melanoma, exosomal PD-L1 binds PD-1.",[1],Does exosomal PD-L1 bind PD-1 in melanoma?,Yes,Yes,
+4,"In melanoma, early changes in circulating exosomal PD-L1 distinguish anti-PD-1 responders.",[1],Can early changes in circulating exosomal PD-L1 distinguish anti-PD-1 responders in melanoma?,Yes,Yes,
+5,IFN-γ upregulates vesicular PD-L1.,[1],Does IFN-γ upregulate vesicular PD-L1?,Yes,Yes,
+6,Vesicular PD-L1 suppresses CD8 T-cell function.,[1],Does vesicular PD-L1 suppress CD8 T-cell function?,Yes,Yes,
+7,Disrupting the interaction of vesicular PD-L1 with PD-1 may contribute to antibody therapy.,[1],May disrupting vesicular PD-L1's interaction with PD-1 contribute to antibody therapy?,Yes,Yes,
+8,"In human melanoma and murine tumor models, anti-PD-1 predominantly induces expansion of tumor-infiltrating PD-1-positive CD8 T cells with an exhausted-like, terminally differentiated phenotype.",[2],"Does anti-PD-1 predominantly expand exhausted-like, terminally differentiated, tumor-infiltrating PD-1-positive CD8 T cells in human melanoma and murine tumor models?",Yes,Idk,The passage does not establish that predominantly expanded exhausted-like cells are terminally differentiated.
+9,PD-1 blockade indirectly increases tumor Tregs in melanoma.,[3],Does PD-1 blockade indirectly increase tumor Tregs in melanoma?,Yes,Yes,
+10,Activated CD8 T cells produce IL-2.,[3],Do activated CD8 T cells produce IL-2?,Yes,Yes,
+11,IL-2 upregulates anti-apoptotic ICOS on Tregs.,[3],Does IL-2 upregulate anti-apoptotic ICOS on Tregs?,Yes,Yes,
+12,IL-2 promotes Treg accumulation.,[3],Does IL-2 promote Treg accumulation?,Yes,Yes,
+13,Blocking ICOS before PD-1 therapy improves control of immunogenic melanoma.,[3],Does blocking ICOS before PD-1 therapy improve control of immunogenic melanoma?,Yes,Yes,
+14,"In melanoma mice, adding a miR-146a antagomir to anti-PD-1 therapy increased survival, potentially by enhancing antitumor immunity.",[4],Did adding a miR-146a antagomir to anti-PD-1 therapy increase survival in melanoma mice?,Yes,Yes,
+15,"In anti-PD-1-resistant melanoma, ipilimumab plus nivolumab improved response rates.",[4],Did ipilimumab plus nivolumab improve response rates in anti-PD-1-resistant melanoma?,Yes,Yes,
+16,SWOG-S1616 reported longer progression-free survival with ipilimumab plus nivolumab than with ipilimumab alone.,[4],Did SWOG-S1616 report longer progression-free survival with ipilimumab plus nivolumab than with ipilimumab alone?,Yes,Yes,

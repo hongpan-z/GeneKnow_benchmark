@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+7,Akbay et al. (2013) found that expression of mutant EGFR in bronchial epithelial cells induced PD-L1.,"(Reck et al., 2016)",Idk,evidence_absent,The cited passage does not mention Akbay et al. or the claimed finding.
+9,Clinical trials report different links between PD-L1 levels and drug benefit.,"(Reck et al., 2016)",Idk,evidence_absent,The cited passage does not report differing links between PD-L1 levels and drug benefit.

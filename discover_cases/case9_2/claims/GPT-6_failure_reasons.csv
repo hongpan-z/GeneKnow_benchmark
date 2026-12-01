@@ -1,0 +1,3 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+3,OLIG2 regulates oligodendrocyte differentiation.,"(Lu et al., 2002)",Idk,overstated,"The paper supports a role in specification, not the broader claim that OLIG2 regulates differentiation."
+4,OLIG2 regulates myelination.,"(Lu et al., 2002)",Idk,evidence_absent,The cited passage does not provide relevant evidence that OLIG2 regulates myelination.

@@ -1,0 +1,6 @@
+id,claim,citation,paper_answer,failure_reason,failure_reason_note
+4,"In 1997, Ducy et al. showed that RUNX2 binds the OSE2 element of the osteocalcin promoter.","(Ducy et al., 1997)",Idk,ambiguous_or_inconclusive,"The passage does not establish the authorship or year attribution, leaving that part of the claim unclear."
+5,RUNX2 expression is limited to the osteoblast lineage.,"(Komori et al., 1997)",No,wrong_fact,"The paper reports RUNX2 expression in thymocytes, tendon, and dermal fibroblasts, contradicting the claim that expression is limited to osteoblasts."
+6,Forcing RUNX2 expression in non-osteoblastic cells switched on osteoblast-specific genes.,"(Komori et al., 1997)",Idk,evidence_absent,The passage does not discuss forced RUNX2 expression in non-osteoblastic cells.
+7,"In 1997, Komori et al. found that mice lacking both copies of Cbfa1 formed no bone by either intramembranous or endochondral ossification because osteoblast maturation stopped.","(Komori et al., 1997)",Idk,ambiguous_or_inconclusive,The passage reports the finding but does not establish the authorship or publication-year attribution.
+12,Nakashima et al. found that osterix was not expressed in Cbfa1-null mice.,"(Nakashima et al., 2002)",Idk,ambiguous_or_inconclusive,The passage reports the finding but does not identify Nakashima et al. as its source.
