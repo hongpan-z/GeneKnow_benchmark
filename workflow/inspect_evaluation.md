@@ -56,7 +56,7 @@ Targeted paper inspection and alignment evaluation. This workflow evaluates how 
 GENE="FOXA1"
 CONTEXTS=("prostate cancer")
 PMID=32946061
-MODEL="gpt-6.1-terra"
+MODEL="gpt-5-mini"
 
 # For cases with aliases, pass the gene as GENE:ALIAS (e.g. MYOD1:MYOD, PAX3-FOXO1:P3F).
 { time geneknow inspect -g $GENE -c "${CONTEXTS[@]}" -o . -n GeneKnow_inspect --model $MODEL --max-passages 5 --pmid $PMID --save-xml; } &> geneknow_inspect.log
